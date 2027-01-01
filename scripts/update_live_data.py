@@ -45,7 +45,7 @@ STATES = [
 ]
 
 GOVERNORS = {
-    "Alabama":"Kay Ivey","Alaska":"Mike Dunleavy","Arizona":"Katie Hobbs","Arkansas":"Sarah Huckabee Sanders",
+    "Alabama":"Kay Ivey","Alaska":"Jonathan Kreiss-Tomkins","Arizona":"Katie Hobbs","Arkansas":"Sarah Huckabee Sanders",
     "California":"Gavin Newsom","Colorado":"Jared Polis","Connecticut":"Ned Lamont","Delaware":"Matt Meyer",
     "Florida":"Ron DeSantis","Georgia":"Brian Kemp","Hawaii":"Josh Green","Idaho":"Brad Little","Illinois":"JB Pritzker",
     "Indiana":"Mike Braun","Iowa":"Kim Reynolds","Kansas":"Laura Kelly","Kentucky":"Andy Beshear","Louisiana":"Jeff Landry",
