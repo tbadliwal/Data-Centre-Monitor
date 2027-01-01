@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2027-01-01T02:33:57.555904+00:00",
-    "generated_at_display": "Jan 01, 2027 02:33 UTC",
+    "generated_at": "2027-01-01T06:47:05.518827+00:00",
+    "generated_at_display": "Jan 01, 2027 06:47 UTC",
     "lookback_days": 15,
     "stale": false,
     "source": "Google News RSS with Bing News RSS fallback via scheduled GitHub Actions",
@@ -11,6 +11,72 @@
   },
   "national": {
     "articles": [
+      {
+        "title": "No. 1 story of 2026: Angelina County data center proposals dominate Lufkin public discourse - The Lufkin Daily News",
+        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQdHZGZHZ4ZnVyRksxWjJrTWhwa0plRGlDbnpDWmVRYk9ka1RGa2hjMWlrTWk3TjU4M1dwUHVsNzc0WGFDa1ktUXdodHhOTFl3QzlRdTZHdXJBYm9YWTFfYldydVQtTHFnbjNJUzNwVXZWQUtUSFNBdUJ5QkdseUNkb3JXNmxycDNXYW1xM3dYSy05MlFPVVR5V0ZCamdqUkFHc0VpaEpLeVg1UmItb2d0RkZLQmptUWUxX0pZUElpQkh6dEtTQlF1UlNaNElIdC01NXAwZ3BkVExwQjBiek80YzdJa0hkUHpyRUpzTjFkWWhySU43Y3lHWXhVbk5sOG1KUkNtcW9wNS1sZw?oc=5",
+        "description": "No. 1 story of 2026: Angelina County data center proposals dominate Lufkin public discourse The Lufkin Daily News",
+        "domain": "lufkindailynews.com",
+        "publisher": "The Lufkin Daily News",
+        "published_at": "2027-01-01T06:00:00+00:00",
+        "provider": "Google News RSS",
+        "score": 7.0,
+        "tags": [],
+        "tier": "Discovery",
+        "date_display": "Jan 01, 2027",
+        "age_days": 0,
+        "summary": "No. 1 story of 2026: Angelina County data center proposals dominate Lufkin public discourse The Lufkin Daily News"
+      },
+      {
+        "title": "Benton Township residents want longer data center moratorium, more transparency - News/Talk/Sports 94.9 WSJM",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTGlMRDEzN2hQRUJWcm9jdWtUYi1Lejh6LUhjSnhnUzhEN1Y2Y0N4WnNKMVJ5U1VlNHdPREw2SkM4QTZfR1NxSXRuOHhvb3hleXlkWDNaQ2lnZDMtR21aYnIzLUk0Mk1CZm9ZYkxIWmJ3d3VraVA1ODlFcnNUNUdHenFPanBlVWNDcW1WN1pHMWtOYlIyMHBOWmVEZWJFMFd2WENDTExETFB4SzdyNmtPRQ?oc=5",
+        "description": "Benton Township residents want longer data center moratorium, more transparency News/Talk/Sports 94.9 WSJM",
+        "domain": "wsjm.com",
+        "publisher": "News/Talk/Sports 94.9 WSJM",
+        "published_at": "2027-01-01T05:00:58+00:00",
+        "provider": "Google News RSS",
+        "score": 8.5,
+        "tags": [
+          "Pause / Ban"
+        ],
+        "tier": "Discovery",
+        "date_display": "Jan 01, 2027",
+        "age_days": 0,
+        "summary": "Benton Township residents want longer data center moratorium, more transparency News/Talk/Sports 94.9 WSJM"
+      },
+      {
+        "title": "Neighbors file class action lawsuit against Virginia data center - NBC4 Washington",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSl95ZXBQUC1uVWxueEM0b0RyeG1ldTVidzJ3enowcEllWE5lUFN6RmVVN2dDZW5qVmdoaHdJbUlnbzhIY25JOVBkY1lyOHFrWWt0cjd6dFZXYlVDM0V0UGo3WDRjdzQ0c3htU2NsNFZHSEgwM1lSZC0wNFF0RTdockNuU1UxUmx5c004dzdRUzJfaFZOMnlCUThTTHpEdS1nLW5velFSSmZ1djEyUlNRYnk3UjM1ekMtYUw1LVRHY1J2RU5SdmU3bkp4cG4yTHY2MHBRTDYyaGNYUERweTlCa2pfZ9IB6wFBVV95cUxPbHhjaHlkdEJMRFVOa3lxT09rQnBTbVVMSVhUSDZxeGZiRnBxdEh1REg3d3dRZ2ljY21Tbm1naEJia2JNZ2Zya0xodzFfMEI3TURMaFYxemxPamJhNzhLeW5YWi1BeW9FNEpSSTR4X3NjaXBtSHQxT2JON0M3YWRXYkdWSGczTFUtQy1aakFVZC1mbWE4ZFh5S0R0SGJ4NjVJUG5WZmtKWlMzUkdkVnVTTHQxdFpLOHY0SDlRaXdkYjRDdjIyczVZbzNYUVcwVjFPM01OLU4xM1Q5d3ozanAtLTNLLUF5MzVWc1Qw?oc=5",
+        "description": "Neighbors file class action lawsuit against Virginia data center NBC4 Washington",
+        "domain": "nbcwashington.com",
+        "publisher": "NBC4 Washington",
+        "published_at": "2027-01-01T04:02:16+00:00",
+        "provider": "Google News RSS",
+        "score": 6.5,
+        "tags": [
+          "Litigation"
+        ],
+        "tier": "Discovery",
+        "date_display": "Jan 01, 2027",
+        "age_days": 0,
+        "summary": "Neighbors file class action lawsuit against Virginia data center NBC4 Washington"
+      },
+      {
+        "title": "One Virginia county accounts for a third of US data center permits as board pauses new project votes - The Cool Down",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZlpjQnUyTV9nRGlIZ2dZNXlULUhoUG5PUmJlQnA0TV9FQ19ZdTdSS2tlSkU4TFRDX25zQVRFVXptckd3aHdxaHEzeElGQUVpczdOQTBQeWM5M1BfMTRwZEtEc3ptLVFUSGVyVUIzX3RJVkd5ZXo5TDdlVjlybDBSemlUUV82UQ?oc=5",
+        "description": "One Virginia county accounts for a third of US data center permits as board pauses new project votes The Cool Down",
+        "domain": "thecooldown.com",
+        "publisher": "The Cool Down",
+        "published_at": "2027-01-01T03:48:00+00:00",
+        "provider": "Google News RSS",
+        "score": 8.5,
+        "tags": [
+          "Project"
+        ],
+        "tier": "Discovery",
+        "date_display": "Jan 01, 2027",
+        "age_days": 0,
+        "summary": "One Virginia county accounts for a third of US data center permits as board pauses new project votes The Cool Down"
+      },
       {
         "title": "Texas Data Center Property Taxes: How They’re Valued And How Owners Appeal (2027) - Canyon News",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUE9OUHpDRDVScXotY2F4czI4NEYzLTJ6YUdqVU54UW13Wmo0cno0alJEQ0VJMXJNQURaZ0pQTm9qa0VFV1FJelo4eUZZVzF3eElVcWFpSkNGYk9OeEZjcllPNTkxREh5czFIUWduNm5ycFZkZVdDWDF5NkpSN3hpWWlyVVAzRXRIcDR6OHR2MDh3WjU0MV9HUjdlSWdYcHhpV1dOLUh5djhWUQ?oc=5",
@@ -46,6 +112,21 @@
         "age_days": 0,
         "summary": "American Electric Power Company (AEP) Heads To Ohio Supreme Court Over Data Center Tariff Simply Wall St",
         "_state": "Ohio"
+      },
+      {
+        "title": "About three dozen Iowa counties have or have had data center moratoriums - Sioux County Radio",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ29TMTBsR21KVHVVWHZuem5JQnptUk5TME85TEJlMmc1VTFCNmxkOW1qNDAya0pwMHZaNndFUU5SRmN4YVIyT3hNdVJGQ256a2tQbHhibHllMmkxWFJKTEYzcjFLS2t1VDBDbjJHU052MEl6UXlZMEdqTExKcGh6cVBEZTVNeGZ1OFNvTjZmNUJtREY3UDBsU0htYnp1b1ZibTE4Mzhsd1Z3UXpvVmJIa0dHMA?oc=5",
+        "description": "About three dozen Iowa counties have or have had data center moratoriums Sioux County Radio",
+        "domain": "siouxcountyradio.com",
+        "publisher": "Sioux County Radio",
+        "published_at": "2027-01-01T01:07:30+00:00",
+        "provider": "Google News RSS",
+        "score": 7.0,
+        "tags": [],
+        "tier": "Discovery",
+        "date_display": "Jan 01, 2027",
+        "age_days": 0,
+        "summary": "About three dozen Iowa counties have or have had data center moratoriums Sioux County Radio"
       },
       {
         "title": "DeWine signs data center bill as Ohio awaits Democratic governor - Politico",
@@ -99,6 +180,40 @@
         "summary": "Google’s Botetourt County data center: A 2026 recap of the project and debate WSLS"
       },
       {
+        "title": "US to set 15% tariff on refined copper imports - Data Center Dynamics",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS0R6WmFnMFdZcVlPMUNqZlBiTHJtT0hwUFVTdV81U0kwUHNzVzd6SXotd214NGkzVkpkc0t4VVA0QnhSbWszZF8yWGVQLUc0a0RNcWY1b3E4RVd1WXVfd0p2bHBVdldTTFAyU0xEbVFYWWM2aWlMTzY3Q0RHT1l2SmhFaGFySnlqR1dHNzNycTJJZnc?oc=5",
+        "description": "US to set 15% tariff on refined copper imports Data Center Dynamics",
+        "domain": "datacenterdynamics.com",
+        "publisher": "Data Center Dynamics",
+        "published_at": "2027-01-01T00:09:47+00:00",
+        "provider": "Google News RSS",
+        "score": 8.5,
+        "tags": [
+          "Power"
+        ],
+        "tier": "Discovery",
+        "date_display": "Jan 01, 2027",
+        "age_days": 0,
+        "summary": "US to set 15% tariff on refined copper imports Data Center Dynamics"
+      },
+      {
+        "title": "San Angelo Mayor discusses data center regulations - ConchoValleyHomepage.com",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeXJZZlhjSEZRTmdDbGZUY0lRUWQ0Z21MY1NWTnd3bHNaSUZWNVQ1UW5yRXV5QV9pSXZneWhvb0xKSTBLYUNwZHlkbW1hRzk2R2hCalUyZDJFaENfLVN2VElaUVBPNVR3YWJvYS1mQXBIaV81bG1DWjRvUWFFbXc0c1AxQzBYOTVJME5IT01vclJ6YVJrR3VGZnAyR3pkQ0ljWFp1QUJqald4SUFQNUE?oc=5",
+        "description": "San Angelo Mayor discusses data center regulations ConchoValleyHomepage.com",
+        "domain": "conchovalleyhomepage.com",
+        "publisher": "ConchoValleyHomepage.com",
+        "published_at": "2027-01-01T00:05:25+00:00",
+        "provider": "Google News RSS",
+        "score": 6.5,
+        "tags": [
+          "Politics"
+        ],
+        "tier": "Discovery",
+        "date_display": "Jan 01, 2027",
+        "age_days": 0,
+        "summary": "San Angelo Mayor discusses data center regulations ConchoValleyHomepage.com"
+      },
+      {
         "title": "Ohio HB 176 Data Center Law: What DeWine Signed (2027) - explainx.ai",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ3pxY0NBRVJSX2c2eUFIVG16VGRjYXpGXzdaNXZwV2IzbE4wVnNjU2d6RzdoaGtiaEUzdmI0TlNPZXhwWkNWaVc3TjVPNldKby1jS05ERmg5MHI2OU1oWUpuX1VzUUt3am01d2JIdlRaRFJEemhydzNMbE1rNEtfRHpOT3JCdGg1VVRoTlVYU3FpX0tfUUpNQ1praV8yb1Zld29QM1JzaG1WaEk?oc=5",
         "description": "Ohio HB 176 Data Center Law: What DeWine Signed (2027) explainx.ai",
@@ -113,6 +228,21 @@
         "age_days": 0,
         "summary": "Ohio HB 176 Data Center Law: What DeWine Signed (2027) explainx.ai",
         "_state": "Ohio"
+      },
+      {
+        "title": "New Allen County commissioners discuss data center rules, transparency - WPTA | 21Alive | Fort Wayne, IN",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbkNNbUZMdWRsajRwZnkzR2RPZ0pydFViUmlKMm90d0hDbGpLeVFDdHB0ZTBWQXBYV0tieG5FQkR2RFg4b254T0NOaUItVk12cjgxZXZab2pBdGJwVUpVZjZtNVpVUkZOcUcyU3g5Zm45djlWcnJ2M3dkWGVZSUhhREU4dzJMTDlSUlM0UkpTVWNqVHNHM1I0M19QUzA5NjVMS3RibVFTb1k4SUNuZVlKSnlNTE5uZw?oc=5",
+        "description": "New Allen County commissioners discuss data center rules, transparency WPTA | 21Alive | Fort Wayne, IN",
+        "domain": "21alivenews.com",
+        "publisher": "WPTA | 21Alive | Fort Wayne, IN",
+        "published_at": "2026-12-31T23:52:00+00:00",
+        "provider": "Google News RSS",
+        "score": 7.0,
+        "tags": [],
+        "tier": "Discovery",
+        "date_display": "Dec 31, 2026",
+        "age_days": 1,
+        "summary": "New Allen County commissioners discuss data center rules, transparency WPTA | 21Alive | Fort Wayne, IN"
       },
       {
         "title": "Inside the big, blue power plant at Vantage's Sterling data center - The Frederick News-Post",
@@ -132,19 +262,21 @@
         "summary": "Inside the big, blue power plant at Vantage's Sterling data center The Frederick News-Post"
       },
       {
-        "title": "New Allen County commissioners discuss data center rules, transparency - WPTA | 21Alive | Fort Wayne, IN",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQXowN25LY29Nam54VDRqSUJBaFdkbW5oR3BLVk1hZnNFSTFDdGN5a3BBdkRsY20xTXlNWVBOZVdUcUhQVHlPR2dwUS1EQ1ZYaFhiR0gtUF90TzZRY1JUUGxmZW9JNl8yUWYwRExralU1Mk90QTZROTY5eWFSbWRTajkzbWNGWTZ6VGpxUGczWXN3OHVTMmluY2FSc3JqdG9vaTFSbDZCcHNMSTF2dlHSAcIBQVVfeXFMT0hWVm51QzcwbklEMWZDNVdyVnY1a0ZUbjl5N29KdU5XMEVWZWVhaUdkOUNqUFJXTjFEdDZ4T2ZFZWlIUm96RWM5NFZnck8wM0Y1cDJEbmdGLVBLMDhjOVpmQXB6U1BuRDQwcm1oZ2tndWRtb0pyNUJ5Yk9vWWZWa2RJRDJjaVVEczlFV1BpN04tdzBLY09Mc3U2VVlDNmx5dVN5WVJUeDdSdjU0TS1YOEN1VE52RVE4Q0xkQVJhNUlZeVE?oc=5",
-        "description": "New Allen County commissioners discuss data center rules, transparency WPTA | 21Alive | Fort Wayne, IN",
-        "domain": "21alivenews.com",
-        "publisher": "WPTA | 21Alive | Fort Wayne, IN",
-        "published_at": "2026-12-31T23:35:00+00:00",
+        "title": "DeWine signs data center, teen driver bills in final days as Ohio governor - WTAP",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVVFiXzJUQUhZdlNuT3pqaXpsVXdjckF2eUFuZVlzcnI4dk9nb0NGb1A3M2VDSUo1QklQOVV2WVhmOHpxWXZJWE5XeTEzUlRNNmNVdWZRaURSR1JuanYyOW5uUFNfaV9jVFBMS2JWM3hBeS12SlR6R240U3NfNldFYlhVbk5IbFVoTVNsOUtOZXF0cDZmNXo0SEJ4WTZOUFdvMkHSAbYBQVVfeXFMTlEyYUVLc2stR2NzWVNVemx2ZWw3dDlxRC1BM0NpTnlKVS04aWJoR2w1VXY1enhxU1BnMjRiemEtZWRhRGttQ1dFSFROalEzMG5IZUFMQkZ1VE9SWnBNYnR5LWxIN2EzUFI2TndKRFN3aVMtM0tYXzlfLUZlQlBwM0hkZGdVek9CRERuMVFfTXBReU9KYTBrSzE4UzRZaWdhQ2FXN2lLeEdtNXdpLWo3OVhZU3ZCdnc?oc=5",
+        "description": "DeWine signs data center, teen driver bills in final days as Ohio governor WTAP",
+        "domain": "wtap.com",
+        "publisher": "WTAP",
+        "published_at": "2026-12-31T23:34:00+00:00",
         "provider": "Google News RSS",
-        "score": 7.0,
-        "tags": [],
+        "score": 6.5,
+        "tags": [
+          "Politics"
+        ],
         "tier": "Discovery",
         "date_display": "Dec 31, 2026",
         "age_days": 1,
-        "summary": "New Allen County commissioners discuss data center rules, transparency WPTA | 21Alive | Fort Wayne, IN"
+        "summary": "DeWine signs data center, teen driver bills in final days as Ohio governor WTAP"
       },
       {
         "title": "DeWine Signs Data Center Law Requiring Operators to Cover Their Own Power Costs - NewsBreak: Local News & Alerts",
@@ -161,7 +293,25 @@
         "tier": "Discovery",
         "date_display": "Dec 31, 2026",
         "age_days": 1,
-        "summary": "DeWine Signs Data Center Law Requiring Operators to Cover Their Own Power Costs NewsBreak: Local News & Alerts"
+        "summary": "DeWine Signs Data Center Law Requiring Operators to Cover Their Own Power Costs NewsBreak: Local News & Alerts",
+        "_state": "Ohio"
+      },
+      {
+        "title": "Helena approves six-month data center moratorium, questions remain over previous research - WBMA",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY1IzR3diZV93WjcxbHlnOV9HZGFoRHZza3lBSE9QenVqWWVOdzRVOWVRdWFlOFZOWm1GV0NnNjNKaGRKZEZxMU9lWjRMd0xNTldVdnNTZl94ak50a2lDemdNc0pITmFqb2FjUEI5LUIzYUN3aVVGUHRJZTBfblJLQWQyM1N3Vk00NGE2U1poVHpQWGVaUjNCWmxHSUxoX3BGMVItUmFZSjUzckRBcG9IdG13Q1J2czlzTkhz?oc=5",
+        "description": "Helena approves six-month data center moratorium, questions remain over previous research WBMA",
+        "domain": "abc3340.com",
+        "publisher": "WBMA",
+        "published_at": "2026-12-31T23:28:15+00:00",
+        "provider": "Google News RSS",
+        "score": 8.5,
+        "tags": [
+          "Pause / Ban"
+        ],
+        "tier": "Discovery",
+        "date_display": "Dec 31, 2026",
+        "age_days": 1,
+        "summary": "Helena approves six-month data center moratorium, questions remain over previous research WBMA"
       },
       {
         "title": "Grayslake Data Center Lawsuit Survives, but Judge Tosses Three of Four Counts - Hoodline",
@@ -182,40 +332,6 @@
         "_state": "Indiana"
       },
       {
-        "title": "Helena approves six-month data center moratorium, questions remain over previous research - WBMA",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY1IzR3diZV93WjcxbHlnOV9HZGFoRHZza3lBSE9QenVqWWVOdzRVOWVRdWFlOFZOWm1GV0NnNjNKaGRKZEZxMU9lWjRMd0xNTldVdnNTZl94ak50a2lDemdNc0pITmFqb2FjUEI5LUIzYUN3aVVGUHRJZTBfblJLQWQyM1N3Vk00NGE2U1poVHpQWGVaUjNCWmxHSUxoX3BGMVItUmFZSjUzckRBcG9IdG13Q1J2czlzTkhz?oc=5",
-        "description": "Helena approves six-month data center moratorium, questions remain over previous research WBMA",
-        "domain": "abc3340.com",
-        "publisher": "WBMA",
-        "published_at": "2026-12-31T23:21:25+00:00",
-        "provider": "Google News RSS",
-        "score": 8.5,
-        "tags": [
-          "Pause / Ban"
-        ],
-        "tier": "Discovery",
-        "date_display": "Dec 31, 2026",
-        "age_days": 1,
-        "summary": "Helena approves six-month data center moratorium, questions remain over previous research WBMA"
-      },
-      {
-        "title": "News | Microsoft, Google reach deals for Western US expansion; Energy firms boost data center stakes; Underwater building project draws flak - CoStar",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWFlTY1ktQl9PQWVNSGVHYTFQTFBKODQ1dzV4U2VTZmxoblNRcllDanVFTXJTelVKWWJ4aDZoUkw0SFpGQkx6SUdRNUdRT0xJazdXYzUydWtvZ0V6NEV0UXlnRUpxNzlSMXNKZEh0aHIyLUZUeWJIci00dTR0ZzRnLXRBLTFqd01yelZkeDZ4bkFVdUFJYWVZaWJMWDFiRmhOVHFmR25nVjNkOThKSWMwTHJnSzZhVzNKZXl3dzlqMlFHaXJSZG1IWFZWRzYxcW9oUGxuZGhBVG1Wdw?oc=5",
-        "description": "News | Microsoft, Google reach deals for Western US expansion; Energy firms boost data center stakes; Underwater building project draws flak CoStar",
-        "domain": "costar.com",
-        "publisher": "CoStar",
-        "published_at": "2026-12-31T23:18:46+00:00",
-        "provider": "Google News RSS",
-        "score": 8.5,
-        "tags": [
-          "Project"
-        ],
-        "tier": "Discovery",
-        "date_display": "Dec 31, 2026",
-        "age_days": 1,
-        "summary": "News | Microsoft, Google reach deals for Western US expansion; Energy firms boost data center stakes; Underwater building project draws flak CoStar"
-      },
-      {
         "title": "DeWine signs law regulating Ohio data centers - WLIO",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZDRILThVZEY1VlpUX0VXNU5NMGpjVmw2NU11VFpsLXBHb0lBZGhfakZVUHBjTmFaWDN1RS05aWlPYTlFNGpYazZyWDI4d1VCaUpVSThFWnQxTkdTUkJFdUxBczdEVFZOTVd2MVFVTDJQemJvalJjZVJQdnhyd3Q5TUh3QkVHSUk1a0o1R29wcG1OSkxY0gGoAUFVX3lxTE81c0t2UnVZR04yS29ybXozWTY2WVdZYnA1X0duOGFWX0pINkNzQ3ZBNnN3MmNfd0cxUXl4UVdkRHRwRlg2RmJPaGZub2N5TFVDRUdfMTNabmdHNnFWMkdvSE1yQ1FJRl9aSHVhbVFMaTFEazNOMEdYMGg1WUM0aGl4WGtWMklWcjRIeHNYMVNiNWcxck5zRWQ5SnZycWk2cTVQa2JGSW9ZVQ?oc=5",
         "description": "DeWine signs law regulating Ohio data centers WLIO",
@@ -233,7 +349,7 @@
       },
       {
         "title": "Nevada regulators approve NV Energy expansion amid data center boom - Las Vegas Review-Journal",
-        "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxOVDlGcUFPbFdtUFRQa0RoZG1TZ2FtSC1ncXh4RURnbUxQNzh1dk5CMVMyYjAwY3FIVFZET3pibGRNSFpZTmQtSkRKRXprT0ZNWV84SDQwd3pIYUI3ek5WbWJfUXh4d3pjaTZvZDE5UThYRk9lcEhMSFZacVBkTnJadjRhSnlMYm02ZTJ5c1ZiX1paRlVJVkpuenFPc2Zsd0lrYjJHUkR5LXdFUjI2eTBsd01rZ0ZEdzU3bVZjRE45eldrc2ExUG9LRm5Ka3pPUEk3ZHZSU0tfLThlNzdkNG1HZTFLdTRUZHZveWQ3eGV4R1p1Yl9lZWtFb1hRdzFVZVdVR1ZKbjZEYk4yUXhEMEU4UDRvUWwtZzV2U0hnMk55TFpIc1JFaHJnMXpZV2N4bkhkakhVVk9fazRBek9lTlZSSGpoQ01mOHVCcmtkXy1PVE5hcWR4VXV4WjlRcnNpemFlQ2p6ZHRWdTlxUTMwNnhHUG1DMFVyeTZZb1h5X0dfMzYycm5OMm1YYXBBUUtnRzI4cWZtT19oSzE?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxPM3ZUMmZkU1FGZDdpVEcteks5T2Y3X3VlTWdlTmV2bmc3RXo1clBkM2ZodjBib3prVTJuUElIdFczLVJGMU1RaEZIVU1uZHBJSGdyakdpTkhUcGhtRGdBbllLb3JsZmV1dWE4dFc0bHVncFptZTk1UHIyRFdNZUNDNU9RX3RCUUhkdDZxbzJDQjdMZFg5U0pnWUJJckZwZWlCcnlhZ1V6Tm9oRjhFcjA3b3ViUEZPYllwNkhMZ2FXTk1nRTc1dFVDWWktbTlxV3NCUTYwcTgxU0tkWXhFM0NHMjNfS1NZLU4xR3ZGSGRNQ3hxOFFvRzJtdkxCMmxIMjRXcUt6X3ZPMGJyb3RZR19GSThUQnFyVmV5RVpaQ3ZNTTAycGtZalZBRjlzTmRnUGZrYl9yRkJWVE5sdFdBUU94Z1VrZ1NveC11OW5USjQ4U0JxRVp4TVNEUGVOVzJEdEFxOUY1bE1lZGlMZ1dNYmpZWGE4YWxKRlJVaTRUT2dIYUJZa2ZjZzBJVQ?oc=5",
         "description": "Nevada regulators approve NV Energy expansion amid data center boom Las Vegas Review-Journal",
         "domain": "reviewjournal.com",
         "publisher": "Las Vegas Review-Journal",
@@ -298,131 +414,75 @@
         "date_display": "Dec 31, 2026",
         "age_days": 1,
         "summary": "Camas to host data center workshops after passing 182-day moratorium Twin Falls Times-News"
-      },
+      }
+    ],
+    "high_signal_articles": [
       {
-        "title": "US to set 15% tariff on refined copper imports - Data Center Dynamics",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS0R6WmFnMFdZcVlPMUNqZlBiTHJtT0hwUFVTdV81U0kwUHNzVzd6SXotd214NGkzVkpkc0t4VVA0QnhSbWszZF8yWGVQLUc0a0RNcWY1b3E4RVd1WXVfd0p2bHBVdldTTFAyU0xEbVFYWWM2aWlMTzY3Q0RHT1l2SmhFaGFySnlqR1dHNzNycTJJZnc?oc=5",
-        "description": "US to set 15% tariff on refined copper imports Data Center Dynamics",
-        "domain": "datacenterdynamics.com",
-        "publisher": "Data Center Dynamics",
-        "published_at": "2026-12-31T22:37:33+00:00",
-        "provider": "Google News RSS",
-        "score": 8.5,
-        "tags": [
-          "Power"
-        ],
-        "tier": "Discovery",
-        "date_display": "Dec 31, 2026",
-        "age_days": 1,
-        "summary": "US to set 15% tariff on refined copper imports Data Center Dynamics"
-      },
-      {
-        "title": "Ohio Governor Cuts Sales Tax Exemption Cap for Future Data Centers by Half - TradingView",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQUdFbnhsUjNuRE00cXdNTjV2OVdUV2l3OXNLcVAtYk9TVDRaang4MzhLeHh5QXotZjFURXdwY2t2RXVUOVBrOFB4THZOMktmTXhpdnVGR182cURBMUlIMHBVWXhvY1RTWHIySnlEbWtJYUs1MGVXZGdnX3RJelBudEJIREo4VmRlRUtXb2FqZ1R2ZjdhN1c0TVdSbGpKWFpIYXo3Q0xnOGdOMWtsTlI5WUo2N0lTX3gzQkZfaC1vZzBHNVJHMzZfaElUeGlmSm81T05Z?oc=5",
-        "description": "Ohio Governor Cuts Sales Tax Exemption Cap for Future Data Centers by Half TradingView",
-        "domain": "tradingview.com",
-        "publisher": "TradingView",
-        "published_at": "2026-12-31T22:23:56+00:00",
-        "provider": "Google News RSS",
-        "score": 10.0,
-        "tags": [
-          "Economics",
-          "Politics"
-        ],
-        "tier": "Discovery",
-        "date_display": "Dec 31, 2026",
-        "age_days": 1,
-        "summary": "Ohio Governor Cuts Sales Tax Exemption Cap for Future Data Centers by Half TradingView",
-        "_state": "Ohio"
-      },
-      {
-        "title": "Dowagiac Clears Permit for Hyperscale's AI Data Center, $100M Loan Talks Underway - Hoodline",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTW44aGhCMDJiWFh2RmtUaHhsVGkyZ3VrWDIzeDhtdmRZN1RmbEc4UWM3NkRNT2FILUM4RHk1WXdldzk4RXFWZFNDaGxLeXJwSldYYXUwdDd4QlRjLUgzcjJBblJPalphVDY5WjhMcHBiSTMtc2JKb21lTV9KVFlETFVHdzZMd0Frc3BXQzBnSEh6UkRmVHNlTGViYnJUVHdiX0dYaFVidV9RNVlIMEE?oc=5",
-        "description": "Dowagiac Clears Permit for Hyperscale's AI Data Center, $100M Loan Talks Underway Hoodline",
-        "domain": "hoodline.com",
-        "publisher": "Hoodline",
-        "published_at": "2026-12-31T22:23:52+00:00",
-        "provider": "Google News RSS",
-        "score": 8.5,
-        "tags": [
-          "Permitting"
-        ],
-        "tier": "Discovery",
-        "date_display": "Dec 31, 2026",
-        "age_days": 1,
-        "summary": "Dowagiac Clears Permit for Hyperscale's AI Data Center, $100M Loan Talks Underway Hoodline",
-        "_state": "Michigan"
-      },
-      {
-        "title": "China's largest-ever AI data center is already suffering from bottlenecks, despite 300 gigawatts of power capacity - TechRadar",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQ3hSeGdDbzYtMGppcVlIRDhQZDNhcjNaLUZOVWx0XzRMWUhMTDZBaXc4N2dGRUdOcjRzVUdVWndIWFZES2VmYW5vVjRRS2NZT1FrcXFKeHN4SEhTbUJtVzB3cU9LcVBSVVVUeDMyOG9VWXpkUU9LY0RjbS1oY0xSZTNjZUREajltN3VJb2cwaVNCb3YtaDk0Xy1EcFgyZ2VMQmVxUnZMb1VhazZtZndpenNQem1NUVNqZWVnQ2p6VTVIaVFySGJlb2JoYzdFc1lvaGxQdVdLWlhaQQ?oc=5",
-        "description": "China's largest-ever AI data center is already suffering from bottlenecks, despite 300 gigawatts of power capacity TechRadar",
-        "domain": "techradar.com",
-        "publisher": "TechRadar",
-        "published_at": "2026-12-31T22:20:00+00:00",
-        "provider": "Google News RSS",
-        "score": 8.5,
-        "tags": [
-          "Power"
-        ],
-        "tier": "Discovery",
-        "date_display": "Dec 31, 2026",
-        "age_days": 1,
-        "summary": "China's largest-ever AI data center is already suffering from bottlenecks, despite 300 gigawatts of power capacity TechRadar"
-      },
-      {
-        "title": "ICYMI: You Asked: Two large data centers are coming to Kuna. How much water will they use? - Boise Dev",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4NW5fR2V3U1pVdHlUeGVhWFZQdkRSYmhwU0tPNE41Tl92WmxQZU81SGhPYnhCNDJZT1ctdFEzZEl1UUhETG5LRGdXUWhfVmVXU0R2aE1WNmY3N2dxUHRzdkVyaUZwb0VuOWpHOV9n?oc=5",
-        "description": "ICYMI: You Asked: Two large data centers are coming to Kuna. How much water will they use? Boise Dev",
-        "domain": "boisedev.com",
-        "publisher": "Boise Dev",
-        "published_at": "2026-12-31T22:00:00+00:00",
-        "provider": "Google News RSS",
-        "score": 8.5,
-        "tags": [
-          "Water"
-        ],
-        "tier": "Discovery",
-        "date_display": "Dec 31, 2026",
-        "age_days": 1,
-        "summary": "ICYMI: You Asked: Two large data centers are coming to Kuna. How much water will they use? Boise Dev"
-      },
-      {
-        "title": "Gordon Announces Recommendations for Advancing Data Centers in Wyoming - Sheridan Media",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX2RFbEE1eU1pbjAtNV81RVpodzBhNnRsVldUWVhKX1VfdFc3LWhIc1I1SnlqQjlCV2NJN3NvSS1mdHgwWE1iWWdkdXZPQ0FVWjlmODJVLUgxR05mWDVHUkJtOVZEdEJ1RzI4dVNZdzlBUUpvZGFHQlF3TjY0YmRPWXctdEtlY0dzazVGeUFTWGlUdnphU29BZHNITkt1Q0k4OGRSekVldmlaU2hOSlE?oc=5",
-        "description": "Gordon Announces Recommendations for Advancing Data Centers in Wyoming Sheridan Media",
-        "domain": "sheridanmedia.com",
-        "publisher": "Sheridan Media",
-        "published_at": "2026-12-31T21:44:03+00:00",
+        "title": "No. 1 story of 2026: Angelina County data center proposals dominate Lufkin public discourse - The Lufkin Daily News",
+        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQdHZGZHZ4ZnVyRksxWjJrTWhwa0plRGlDbnpDWmVRYk9ka1RGa2hjMWlrTWk3TjU4M1dwUHVsNzc0WGFDa1ktUXdodHhOTFl3QzlRdTZHdXJBYm9YWTFfYldydVQtTHFnbjNJUzNwVXZWQUtUSFNBdUJ5QkdseUNkb3JXNmxycDNXYW1xM3dYSy05MlFPVVR5V0ZCamdqUkFHc0VpaEpLeVg1UmItb2d0RkZLQmptUWUxX0pZUElpQkh6dEtTQlF1UlNaNElIdC01NXAwZ3BkVExwQjBiek80YzdJa0hkUHpyRUpzTjFkWWhySU43Y3lHWXhVbk5sOG1KUkNtcW9wNS1sZw?oc=5",
+        "description": "No. 1 story of 2026: Angelina County data center proposals dominate Lufkin public discourse The Lufkin Daily News",
+        "domain": "lufkindailynews.com",
+        "publisher": "The Lufkin Daily News",
+        "published_at": "2027-01-01T06:00:00+00:00",
         "provider": "Google News RSS",
         "score": 7.0,
         "tags": [],
         "tier": "Discovery",
-        "date_display": "Dec 31, 2026",
-        "age_days": 1,
-        "summary": "Gordon Announces Recommendations for Advancing Data Centers in Wyoming Sheridan Media",
-        "_state": "Wyoming"
+        "date_display": "Jan 01, 2027",
+        "age_days": 0,
+        "summary": "No. 1 story of 2026: Angelina County data center proposals dominate Lufkin public discourse The Lufkin Daily News"
       },
       {
-        "title": "New Mexico Supreme Court freezes transactions around Lea County Data Center - Yahoo",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdDlvVnBudUYwWUJQRVZOeEVVSnhfX1UtcWt5dzVRXzRRb0o0aGdLQkl5djNibmlKdms4ZkVnSTJINDRHUWlkX0NleENSVDhYeUZ6U0lyNFlsQUlPcDlmaFRlbENlT3RjSEZsZ2MwUExlZEF1OF9yekRZVGw1RkFidlVpUEJxS1ZQMzJLbmZwSHNYRW5IZnJmSE5zQVRCdk5JRjNR?oc=5",
-        "description": "New Mexico Supreme Court freezes transactions around Lea County Data Center Yahoo",
-        "domain": "yahoo.com",
-        "publisher": "Yahoo",
-        "published_at": "2026-12-31T21:41:33+00:00",
+        "title": "Benton Township residents want longer data center moratorium, more transparency - News/Talk/Sports 94.9 WSJM",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTGlMRDEzN2hQRUJWcm9jdWtUYi1Lejh6LUhjSnhnUzhEN1Y2Y0N4WnNKMVJ5U1VlNHdPREw2SkM4QTZfR1NxSXRuOHhvb3hleXlkWDNaQ2lnZDMtR21aYnIzLUk0Mk1CZm9ZYkxIWmJ3d3VraVA1ODlFcnNUNUdHenFPanBlVWNDcW1WN1pHMWtOYlIyMHBOWmVEZWJFMFd2WENDTExETFB4SzdyNmtPRQ?oc=5",
+        "description": "Benton Township residents want longer data center moratorium, more transparency News/Talk/Sports 94.9 WSJM",
+        "domain": "wsjm.com",
+        "publisher": "News/Talk/Sports 94.9 WSJM",
+        "published_at": "2027-01-01T05:00:58+00:00",
         "provider": "Google News RSS",
-        "score": 10.5,
+        "score": 8.5,
+        "tags": [
+          "Pause / Ban"
+        ],
+        "tier": "Discovery",
+        "date_display": "Jan 01, 2027",
+        "age_days": 0,
+        "summary": "Benton Township residents want longer data center moratorium, more transparency News/Talk/Sports 94.9 WSJM"
+      },
+      {
+        "title": "Neighbors file class action lawsuit against Virginia data center - NBC4 Washington",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSl95ZXBQUC1uVWxueEM0b0RyeG1ldTVidzJ3enowcEllWE5lUFN6RmVVN2dDZW5qVmdoaHdJbUlnbzhIY25JOVBkY1lyOHFrWWt0cjd6dFZXYlVDM0V0UGo3WDRjdzQ0c3htU2NsNFZHSEgwM1lSZC0wNFF0RTdockNuU1UxUmx5c004dzdRUzJfaFZOMnlCUThTTHpEdS1nLW5velFSSmZ1djEyUlNRYnk3UjM1ekMtYUw1LVRHY1J2RU5SdmU3bkp4cG4yTHY2MHBRTDYyaGNYUERweTlCa2pfZ9IB6wFBVV95cUxPbHhjaHlkdEJMRFVOa3lxT09rQnBTbVVMSVhUSDZxeGZiRnBxdEh1REg3d3dRZ2ljY21Tbm1naEJia2JNZ2Zya0xodzFfMEI3TURMaFYxemxPamJhNzhLeW5YWi1BeW9FNEpSSTR4X3NjaXBtSHQxT2JON0M3YWRXYkdWSGczTFUtQy1aakFVZC1mbWE4ZFh5S0R0SGJ4NjVJUG5WZmtKWlMzUkdkVnVTTHQxdFpLOHY0SDlRaXdkYjRDdjIyczVZbzNYUVcwVjFPM01OLU4xM1Q5d3ozanAtLTNLLUF5MzVWc1Qw?oc=5",
+        "description": "Neighbors file class action lawsuit against Virginia data center NBC4 Washington",
+        "domain": "nbcwashington.com",
+        "publisher": "NBC4 Washington",
+        "published_at": "2027-01-01T04:02:16+00:00",
+        "provider": "Google News RSS",
+        "score": 6.5,
         "tags": [
           "Litigation"
         ],
         "tier": "Discovery",
-        "date_display": "Dec 31, 2026",
-        "age_days": 1,
-        "summary": "New Mexico Supreme Court freezes transactions around Lea County Data Center Yahoo",
-        "_state": "New Mexico"
-      }
-    ],
-    "high_signal_articles": [
+        "date_display": "Jan 01, 2027",
+        "age_days": 0,
+        "summary": "Neighbors file class action lawsuit against Virginia data center NBC4 Washington"
+      },
+      {
+        "title": "One Virginia county accounts for a third of US data center permits as board pauses new project votes - The Cool Down",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZlpjQnUyTV9nRGlIZ2dZNXlULUhoUG5PUmJlQnA0TV9FQ19ZdTdSS2tlSkU4TFRDX25zQVRFVXptckd3aHdxaHEzeElGQUVpczdOQTBQeWM5M1BfMTRwZEtEc3ptLVFUSGVyVUIzX3RJVkd5ZXo5TDdlVjlybDBSemlUUV82UQ?oc=5",
+        "description": "One Virginia county accounts for a third of US data center permits as board pauses new project votes The Cool Down",
+        "domain": "thecooldown.com",
+        "publisher": "The Cool Down",
+        "published_at": "2027-01-01T03:48:00+00:00",
+        "provider": "Google News RSS",
+        "score": 8.5,
+        "tags": [
+          "Project"
+        ],
+        "tier": "Discovery",
+        "date_display": "Jan 01, 2027",
+        "age_days": 0,
+        "summary": "One Virginia county accounts for a third of US data center permits as board pauses new project votes The Cool Down"
+      },
       {
         "title": "Texas Data Center Property Taxes: How They’re Valued And How Owners Appeal (2027) - Canyon News",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUE9OUHpDRDVScXotY2F4czI4NEYzLTJ6YUdqVU54UW13Wmo0cno0alJEQ0VJMXJNQURaZ0pQTm9qa0VFV1FJelo4eUZZVzF3eElVcWFpSkNGYk9OeEZjcllPNTkxREh5czFIUWduNm5ycFZkZVdDWDF5NkpSN3hpWWlyVVAzRXRIcDR6OHR2MDh3WjU0MV9HUjdlSWdYcHhpV1dOLUh5djhWUQ?oc=5",
@@ -458,6 +518,21 @@
         "age_days": 0,
         "summary": "American Electric Power Company (AEP) Heads To Ohio Supreme Court Over Data Center Tariff Simply Wall St",
         "_state": "Ohio"
+      },
+      {
+        "title": "About three dozen Iowa counties have or have had data center moratoriums - Sioux County Radio",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ29TMTBsR21KVHVVWHZuem5JQnptUk5TME85TEJlMmc1VTFCNmxkOW1qNDAya0pwMHZaNndFUU5SRmN4YVIyT3hNdVJGQ256a2tQbHhibHllMmkxWFJKTEYzcjFLS2t1VDBDbjJHU052MEl6UXlZMEdqTExKcGh6cVBEZTVNeGZ1OFNvTjZmNUJtREY3UDBsU0htYnp1b1ZibTE4Mzhsd1Z3UXpvVmJIa0dHMA?oc=5",
+        "description": "About three dozen Iowa counties have or have had data center moratoriums Sioux County Radio",
+        "domain": "siouxcountyradio.com",
+        "publisher": "Sioux County Radio",
+        "published_at": "2027-01-01T01:07:30+00:00",
+        "provider": "Google News RSS",
+        "score": 7.0,
+        "tags": [],
+        "tier": "Discovery",
+        "date_display": "Jan 01, 2027",
+        "age_days": 0,
+        "summary": "About three dozen Iowa counties have or have had data center moratoriums Sioux County Radio"
       },
       {
         "title": "DeWine signs data center bill as Ohio awaits Democratic governor - Politico",
@@ -511,6 +586,40 @@
         "summary": "Google’s Botetourt County data center: A 2026 recap of the project and debate WSLS"
       },
       {
+        "title": "US to set 15% tariff on refined copper imports - Data Center Dynamics",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS0R6WmFnMFdZcVlPMUNqZlBiTHJtT0hwUFVTdV81U0kwUHNzVzd6SXotd214NGkzVkpkc0t4VVA0QnhSbWszZF8yWGVQLUc0a0RNcWY1b3E4RVd1WXVfd0p2bHBVdldTTFAyU0xEbVFYWWM2aWlMTzY3Q0RHT1l2SmhFaGFySnlqR1dHNzNycTJJZnc?oc=5",
+        "description": "US to set 15% tariff on refined copper imports Data Center Dynamics",
+        "domain": "datacenterdynamics.com",
+        "publisher": "Data Center Dynamics",
+        "published_at": "2027-01-01T00:09:47+00:00",
+        "provider": "Google News RSS",
+        "score": 8.5,
+        "tags": [
+          "Power"
+        ],
+        "tier": "Discovery",
+        "date_display": "Jan 01, 2027",
+        "age_days": 0,
+        "summary": "US to set 15% tariff on refined copper imports Data Center Dynamics"
+      },
+      {
+        "title": "San Angelo Mayor discusses data center regulations - ConchoValleyHomepage.com",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeXJZZlhjSEZRTmdDbGZUY0lRUWQ0Z21MY1NWTnd3bHNaSUZWNVQ1UW5yRXV5QV9pSXZneWhvb0xKSTBLYUNwZHlkbW1hRzk2R2hCalUyZDJFaENfLVN2VElaUVBPNVR3YWJvYS1mQXBIaV81bG1DWjRvUWFFbXc0c1AxQzBYOTVJME5IT01vclJ6YVJrR3VGZnAyR3pkQ0ljWFp1QUJqald4SUFQNUE?oc=5",
+        "description": "San Angelo Mayor discusses data center regulations ConchoValleyHomepage.com",
+        "domain": "conchovalleyhomepage.com",
+        "publisher": "ConchoValleyHomepage.com",
+        "published_at": "2027-01-01T00:05:25+00:00",
+        "provider": "Google News RSS",
+        "score": 6.5,
+        "tags": [
+          "Politics"
+        ],
+        "tier": "Discovery",
+        "date_display": "Jan 01, 2027",
+        "age_days": 0,
+        "summary": "San Angelo Mayor discusses data center regulations ConchoValleyHomepage.com"
+      },
+      {
         "title": "Ohio HB 176 Data Center Law: What DeWine Signed (2027) - explainx.ai",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ3pxY0NBRVJSX2c2eUFIVG16VGRjYXpGXzdaNXZwV2IzbE4wVnNjU2d6RzdoaGtiaEUzdmI0TlNPZXhwWkNWaVc3TjVPNldKby1jS05ERmg5MHI2OU1oWUpuX1VzUUt3am01d2JIdlRaRFJEemhydzNMbE1rNEtfRHpOT3JCdGg1VVRoTlVYU3FpX0tfUUpNQ1praV8yb1Zld29QM1JzaG1WaEk?oc=5",
         "description": "Ohio HB 176 Data Center Law: What DeWine Signed (2027) explainx.ai",
@@ -525,6 +634,21 @@
         "age_days": 0,
         "summary": "Ohio HB 176 Data Center Law: What DeWine Signed (2027) explainx.ai",
         "_state": "Ohio"
+      },
+      {
+        "title": "New Allen County commissioners discuss data center rules, transparency - WPTA | 21Alive | Fort Wayne, IN",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbkNNbUZMdWRsajRwZnkzR2RPZ0pydFViUmlKMm90d0hDbGpLeVFDdHB0ZTBWQXBYV0tieG5FQkR2RFg4b254T0NOaUItVk12cjgxZXZab2pBdGJwVUpVZjZtNVpVUkZOcUcyU3g5Zm45djlWcnJ2M3dkWGVZSUhhREU4dzJMTDlSUlM0UkpTVWNqVHNHM1I0M19QUzA5NjVMS3RibVFTb1k4SUNuZVlKSnlNTE5uZw?oc=5",
+        "description": "New Allen County commissioners discuss data center rules, transparency WPTA | 21Alive | Fort Wayne, IN",
+        "domain": "21alivenews.com",
+        "publisher": "WPTA | 21Alive | Fort Wayne, IN",
+        "published_at": "2026-12-31T23:52:00+00:00",
+        "provider": "Google News RSS",
+        "score": 7.0,
+        "tags": [],
+        "tier": "Discovery",
+        "date_display": "Dec 31, 2026",
+        "age_days": 1,
+        "summary": "New Allen County commissioners discuss data center rules, transparency WPTA | 21Alive | Fort Wayne, IN"
       },
       {
         "title": "Inside the big, blue power plant at Vantage's Sterling data center - The Frederick News-Post",
@@ -544,171 +668,37 @@
         "summary": "Inside the big, blue power plant at Vantage's Sterling data center The Frederick News-Post"
       },
       {
-        "title": "New Allen County commissioners discuss data center rules, transparency - WPTA | 21Alive | Fort Wayne, IN",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQXowN25LY29Nam54VDRqSUJBaFdkbW5oR3BLVk1hZnNFSTFDdGN5a3BBdkRsY20xTXlNWVBOZVdUcUhQVHlPR2dwUS1EQ1ZYaFhiR0gtUF90TzZRY1JUUGxmZW9JNl8yUWYwRExralU1Mk90QTZROTY5eWFSbWRTajkzbWNGWTZ6VGpxUGczWXN3OHVTMmluY2FSc3JqdG9vaTFSbDZCcHNMSTF2dlHSAcIBQVVfeXFMT0hWVm51QzcwbklEMWZDNVdyVnY1a0ZUbjl5N29KdU5XMEVWZWVhaUdkOUNqUFJXTjFEdDZ4T2ZFZWlIUm96RWM5NFZnck8wM0Y1cDJEbmdGLVBLMDhjOVpmQXB6U1BuRDQwcm1oZ2tndWRtb0pyNUJ5Yk9vWWZWa2RJRDJjaVVEczlFV1BpN04tdzBLY09Mc3U2VVlDNmx5dVN5WVJUeDdSdjU0TS1YOEN1VE52RVE4Q0xkQVJhNUlZeVE?oc=5",
-        "description": "New Allen County commissioners discuss data center rules, transparency WPTA | 21Alive | Fort Wayne, IN",
-        "domain": "21alivenews.com",
-        "publisher": "WPTA | 21Alive | Fort Wayne, IN",
-        "published_at": "2026-12-31T23:35:00+00:00",
-        "provider": "Google News RSS",
-        "score": 7.0,
-        "tags": [],
-        "tier": "Discovery",
-        "date_display": "Dec 31, 2026",
-        "age_days": 1,
-        "summary": "New Allen County commissioners discuss data center rules, transparency WPTA | 21Alive | Fort Wayne, IN"
-      },
-      {
-        "title": "DeWine Signs Data Center Law Requiring Operators to Cover Their Own Power Costs - NewsBreak: Local News & Alerts",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTXpraE14alc3WFVVNW52UE5jZ3Bhc0Q5WUVvMzZoeEg4N2FWWHVxQk9RSmhyU1RHUVFfazdkMEo0NVNHTDR6VjVycWxIYlR4WkZOSFkyTWtHTlBuNFJJTDRLOEJjbzNiV3VqWklEaXdKMllkRDFZdmNTVDZ6VXlxdnFCSjFoZ1NNT24zUUY2VlpoTFotUFc0R19RNW9xRXlDSkxhZUhYSnZMWmxUZUNYMkxEckkzckltOHZRczNvd2oyUWJ0ZVZHRU95R2NXSkVHQVZCemJKWkx1bTh5?oc=5",
-        "description": "DeWine Signs Data Center Law Requiring Operators to Cover Their Own Power Costs NewsBreak: Local News & Alerts",
-        "domain": "newsbreak.com",
-        "publisher": "NewsBreak: Local News & Alerts",
-        "published_at": "2026-12-31T23:31:28+00:00",
-        "provider": "Google News RSS",
-        "score": 8.5,
-        "tags": [
-          "Power"
-        ],
-        "tier": "Discovery",
-        "date_display": "Dec 31, 2026",
-        "age_days": 1,
-        "summary": "DeWine Signs Data Center Law Requiring Operators to Cover Their Own Power Costs NewsBreak: Local News & Alerts"
-      },
-      {
-        "title": "Grayslake Data Center Lawsuit Survives, but Judge Tosses Three of Four Counts - Hoodline",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR3htX1VSWFpFQ3JhUDlWdC1yU0VVODVRSGROTDZqM09IX1Qtb1BJakM5Q1A3cG42djFsX1JORU9iNFlZUUs1MWg2T2lmTXJVUXFwUVJzUmxxaVFfLUJGSUEydVp6NWgzU2thTldLQUlyamREaTV5WG4xQmthbDQ2dTMxVjc5SnBSaXdNeUlpdk82ZDl5a2tJWmVmN2FIcXVkdVI1QmpBbkNMdw?oc=5",
-        "description": "Grayslake Data Center Lawsuit Survives, but Judge Tosses Three of Four Counts Hoodline",
-        "domain": "hoodline.com",
-        "publisher": "Hoodline",
-        "published_at": "2026-12-31T23:23:52+00:00",
+        "title": "DeWine signs data center, teen driver bills in final days as Ohio governor - WTAP",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVVFiXzJUQUhZdlNuT3pqaXpsVXdjckF2eUFuZVlzcnI4dk9nb0NGb1A3M2VDSUo1QklQOVV2WVhmOHpxWXZJWE5XeTEzUlRNNmNVdWZRaURSR1JuanYyOW5uUFNfaV9jVFBMS2JWM3hBeS12SlR6R240U3NfNldFYlhVbk5IbFVoTVNsOUtOZXF0cDZmNXo0SEJ4WTZOUFdvMkHSAbYBQVVfeXFMTlEyYUVLc2stR2NzWVNVemx2ZWw3dDlxRC1BM0NpTnlKVS04aWJoR2w1VXY1enhxU1BnMjRiemEtZWRhRGttQ1dFSFROalEzMG5IZUFMQkZ1VE9SWnBNYnR5LWxIN2EzUFI2TndKRFN3aVMtM0tYXzlfLUZlQlBwM0hkZGdVek9CRERuMVFfTXBReU9KYTBrSzE4UzRZaWdhQ2FXN2lLeEdtNXdpLWo3OVhZU3ZCdnc?oc=5",
+        "description": "DeWine signs data center, teen driver bills in final days as Ohio governor WTAP",
+        "domain": "wtap.com",
+        "publisher": "WTAP",
+        "published_at": "2026-12-31T23:34:00+00:00",
         "provider": "Google News RSS",
         "score": 6.5,
         "tags": [
-          "Litigation"
+          "Politics"
         ],
         "tier": "Discovery",
         "date_display": "Dec 31, 2026",
         "age_days": 1,
-        "summary": "Grayslake Data Center Lawsuit Survives, but Judge Tosses Three of Four Counts Hoodline",
-        "_state": "Indiana"
-      },
-      {
-        "title": "Helena approves six-month data center moratorium, questions remain over previous research - WBMA",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY1IzR3diZV93WjcxbHlnOV9HZGFoRHZza3lBSE9QenVqWWVOdzRVOWVRdWFlOFZOWm1GV0NnNjNKaGRKZEZxMU9lWjRMd0xNTldVdnNTZl94ak50a2lDemdNc0pITmFqb2FjUEI5LUIzYUN3aVVGUHRJZTBfblJLQWQyM1N3Vk00NGE2U1poVHpQWGVaUjNCWmxHSUxoX3BGMVItUmFZSjUzckRBcG9IdG13Q1J2czlzTkhz?oc=5",
-        "description": "Helena approves six-month data center moratorium, questions remain over previous research WBMA",
-        "domain": "abc3340.com",
-        "publisher": "WBMA",
-        "published_at": "2026-12-31T23:21:25+00:00",
-        "provider": "Google News RSS",
-        "score": 8.5,
-        "tags": [
-          "Pause / Ban"
-        ],
-        "tier": "Discovery",
-        "date_display": "Dec 31, 2026",
-        "age_days": 1,
-        "summary": "Helena approves six-month data center moratorium, questions remain over previous research WBMA"
-      },
-      {
-        "title": "News | Microsoft, Google reach deals for Western US expansion; Energy firms boost data center stakes; Underwater building project draws flak - CoStar",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWFlTY1ktQl9PQWVNSGVHYTFQTFBKODQ1dzV4U2VTZmxoblNRcllDanVFTXJTelVKWWJ4aDZoUkw0SFpGQkx6SUdRNUdRT0xJazdXYzUydWtvZ0V6NEV0UXlnRUpxNzlSMXNKZEh0aHIyLUZUeWJIci00dTR0ZzRnLXRBLTFqd01yelZkeDZ4bkFVdUFJYWVZaWJMWDFiRmhOVHFmR25nVjNkOThKSWMwTHJnSzZhVzNKZXl3dzlqMlFHaXJSZG1IWFZWRzYxcW9oUGxuZGhBVG1Wdw?oc=5",
-        "description": "News | Microsoft, Google reach deals for Western US expansion; Energy firms boost data center stakes; Underwater building project draws flak CoStar",
-        "domain": "costar.com",
-        "publisher": "CoStar",
-        "published_at": "2026-12-31T23:18:46+00:00",
-        "provider": "Google News RSS",
-        "score": 8.5,
-        "tags": [
-          "Project"
-        ],
-        "tier": "Discovery",
-        "date_display": "Dec 31, 2026",
-        "age_days": 1,
-        "summary": "News | Microsoft, Google reach deals for Western US expansion; Energy firms boost data center stakes; Underwater building project draws flak CoStar"
-      },
-      {
-        "title": "DeWine signs law regulating Ohio data centers - WLIO",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZDRILThVZEY1VlpUX0VXNU5NMGpjVmw2NU11VFpsLXBHb0lBZGhfakZVUHBjTmFaWDN1RS05aWlPYTlFNGpYazZyWDI4d1VCaUpVSThFWnQxTkdTUkJFdUxBczdEVFZOTVd2MVFVTDJQemJvalJjZVJQdnhyd3Q5TUh3QkVHSUk1a0o1R29wcG1OSkxY0gGoAUFVX3lxTE81c0t2UnVZR04yS29ybXozWTY2WVdZYnA1X0duOGFWX0pINkNzQ3ZBNnN3MmNfd0cxUXl4UVdkRHRwRlg2RmJPaGZub2N5TFVDRUdfMTNabmdHNnFWMkdvSE1yQ1FJRl9aSHVhbVFMaTFEazNOMEdYMGg1WUM0aGl4WGtWMklWcjRIeHNYMVNiNWcxck5zRWQ5SnZycWk2cTVQa2JGSW9ZVQ?oc=5",
-        "description": "DeWine signs law regulating Ohio data centers WLIO",
-        "domain": "hometownstations.com",
-        "publisher": "WLIO",
-        "published_at": "2026-12-31T23:14:00+00:00",
-        "provider": "Google News RSS",
-        "score": 7.0,
-        "tags": [],
-        "tier": "Discovery",
-        "date_display": "Dec 31, 2026",
-        "age_days": 1,
-        "summary": "DeWine signs law regulating Ohio data centers WLIO",
-        "_state": "Ohio"
-      },
-      {
-        "title": "Nevada regulators approve NV Energy expansion amid data center boom - Las Vegas Review-Journal",
-        "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxOVDlGcUFPbFdtUFRQa0RoZG1TZ2FtSC1ncXh4RURnbUxQNzh1dk5CMVMyYjAwY3FIVFZET3pibGRNSFpZTmQtSkRKRXprT0ZNWV84SDQwd3pIYUI3ek5WbWJfUXh4d3pjaTZvZDE5UThYRk9lcEhMSFZacVBkTnJadjRhSnlMYm02ZTJ5c1ZiX1paRlVJVkpuenFPc2Zsd0lrYjJHUkR5LXdFUjI2eTBsd01rZ0ZEdzU3bVZjRE45eldrc2ExUG9LRm5Ka3pPUEk3ZHZSU0tfLThlNzdkNG1HZTFLdTRUZHZveWQ3eGV4R1p1Yl9lZWtFb1hRdzFVZVdVR1ZKbjZEYk4yUXhEMEU4UDRvUWwtZzV2U0hnMk55TFpIc1JFaHJnMXpZV2N4bkhkakhVVk9fazRBek9lTlZSSGpoQ01mOHVCcmtkXy1PVE5hcWR4VXV4WjlRcnNpemFlQ2p6ZHRWdTlxUTMwNnhHUG1DMFVyeTZZb1h5X0dfMzYycm5OMm1YYXBBUUtnRzI4cWZtT19oSzE?oc=5",
-        "description": "Nevada regulators approve NV Energy expansion amid data center boom Las Vegas Review-Journal",
-        "domain": "reviewjournal.com",
-        "publisher": "Las Vegas Review-Journal",
-        "published_at": "2026-12-31T23:05:00+00:00",
-        "provider": "Google News RSS",
-        "score": 7.0,
-        "tags": [],
-        "tier": "Discovery",
-        "date_display": "Dec 31, 2026",
-        "age_days": 1,
-        "summary": "Nevada regulators approve NV Energy expansion amid data center boom Las Vegas Review-Journal",
-        "_state": "Nevada"
-      },
-      {
-        "title": "MV to hold first reading of data center zoning ordinance - Centralia Sentinel",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc0tWRmMtU2dvVHpNTXRyaFBVOEE5RWFpSktvSjFmamtxRVlKNklkNElDSU9UaXpmcVBfdktDSUVRLVZ4VXVyQkE4RkM2a2lXZ1pBZkt1bm03Tk9yQXVZd3lJUjBLLVZnZ2ZJanpDYVFBMFRKVmpRMUJrWlJhazlrTkdWeGR2eU11TmhnT0padmRBdnN2UDItLW1pN1ZsQnV3dnlUbg?oc=5",
-        "description": "MV to hold first reading of data center zoning ordinance Centralia Sentinel",
-        "domain": "morningsentinel.com",
-        "publisher": "Centralia Sentinel",
-        "published_at": "2026-12-31T23:02:31+00:00",
-        "provider": "Google News RSS",
-        "score": 8.5,
-        "tags": [
-          "Permitting"
-        ],
-        "tier": "Discovery",
-        "date_display": "Dec 31, 2026",
-        "age_days": 1,
-        "summary": "MV to hold first reading of data center zoning ordinance Centralia Sentinel"
-      },
-      {
-        "title": "City of Brownsville, TX - Municipal Government. . What could Brownsville’s continued growth mean for your family? From new job opportunities at Port Alpha to another $30 million toward securing our water supply, investments are shaping our community’s future. We also explore how data centers work and what they could mean for local jobs, water resources and electricity demand. Brownsville TV News Anchor Rudy Mireles takes a closer look. Learn More: https://vist.ly/63fy3 - Facebook",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaHA3dGpTczdmWF9kZGNwVlJva0p3dTF1bml6WlRJSXp0bzk0UXc0V2VZc2VlWTd0TkhkcWJpOUdXaE5uWVBxUXNZdUJ4dDg4QVcyVGkwZUQzWUIxam0zdHJHTlJEeHRscDh6YzNSeGllSEdiQXdQdlE2ZldLeUlxUGlydHk4SEpNOXhZb3dFMk5ydFFJb0FsZGI0WDRYc2E5TUhaWU5tRG1SaE1Va2hIOWpSZ0hEd1RF?oc=5",
-        "description": "City of Brownsville, TX - Municipal Government. . What could Brownsville’s continued growth mean for your family? From new job opportunities at Port Alpha to another $30 million toward securing our water supply, investments are shaping our community’s future. We also explore how data centers work and what they could mean for local jobs, water resources and electricity demand. Brownsville TV News Anchor Rudy Mireles takes a closer look. Learn More: https://vist.ly/63fy3 Facebook",
-        "domain": "facebook.com",
-        "publisher": "Facebook",
-        "published_at": "2026-12-31T23:01:35+00:00",
-        "provider": "Google News RSS",
-        "score": 10.0,
-        "tags": [
-          "Power",
-          "Water"
-        ],
-        "tier": "Discovery",
-        "date_display": "Dec 31, 2026",
-        "age_days": 1,
-        "summary": "City of Brownsville, TX - Municipal Government. . What could Brownsville’s continued growth mean for your family? From new job opportunities at Port Alpha to another $30 million toward securing our water supply, investments are shaping our community’s future. We also explore how data centers work and what they could mean for local jobs, water resources and electricity demand. Brownsville TV News Anchor Rudy Mireles takes a closer look. Learn More: https://vist.ly/63fy3 Facebook"
+        "summary": "DeWine signs data center, teen driver bills in final days as Ohio governor WTAP"
       }
     ],
     "top_states": [
       "Ohio",
+      "Virginia",
+      "Texas",
       "Iowa",
       "New Mexico",
-      "Texas",
-      "Nevada",
-      "Wyoming"
+      "Nevada"
     ],
     "top_themes": [
       "Power",
-      "Litigation",
-      "Pause / Ban",
       "Politics",
-      "Project"
+      "Pause / Ban",
+      "Litigation",
+      "Economics"
     ],
     "provider": "Google News RSS",
     "state_signal_counts": {
@@ -1114,8 +1104,8 @@
           "summary": "Trump wants more data centers in Alabama. Here's why Montgomery Advertiser"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -1191,8 +1181,8 @@
           "summary": "Southeast Alaska hydropower company declines sale to data center developer KTOO"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -1224,6 +1214,21 @@
     },
     "Arizona": {
       "articles": [
+        {
+          "title": "Arizona data center approvals surge, Texas stays selective: Arizona Land Consulting CEO - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZDQ5eFNxbjFjRURLNk91TWkzWWxLZVpXQXlVVkVYdjhNanZ3RFByRXRzLWl5UUdfU0RDaGM5LS05VHZxbW1nRHhyQVE5WkJKWjh0U2tBSEhvRzBBZ0V6NS1ZN29kY2R0TG5DOXN3Zk5RYzAwMlE5WFdnaEczaEluQ21jNlN4VlpESVg0Yk1LVTZJbG5ZOUpXSlE3UU5VR1JKYVhsbzRkZTEydUpYS2N5NjJfT29CMl9XTzczZzVidkJXZGc3N2xr?oc=5",
+          "description": "Arizona data center approvals surge, Texas stays selective: Arizona Land Consulting CEO CNBC",
+          "domain": "cnbc.com",
+          "publisher": "CNBC",
+          "published_at": "2026-12-29T12:29:00+00:00",
+          "provider": "Google News RSS",
+          "score": 7.0,
+          "tags": [],
+          "tier": "Discovery",
+          "date_display": "Dec 29, 2026",
+          "age_days": 3,
+          "summary": "Arizona data center approvals surge, Texas stays selective: Arizona Land Consulting CEO CNBC"
+        },
         {
           "title": "SpaceX $74B AI Data Center Plan: Texas and Arizona - shattered.io",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT1NWdWhsS0VzTm1rWVh2N0dscDIxLXhHUGxWUDVXZjgxMTVVc2lFdDJsR3hCZ2RGYk8wcHcxYnhnUlJ4Yk82dFBuQVVlczhDbzRVVkpwTk1lRlVfWExIQnhfaktZcDVqVi1oQ2FUYVg3cjdCVFNPWlZlRllDWDRjSHAtT2stQWNWR1RGUEJDTW1KX01IYUE?oc=5",
@@ -1365,6 +1370,21 @@
           "summary": "Sandhill cranes return to Arizona, wade into SpaceX data center debate azcentral.com and The Arizona Republic"
         },
         {
+          "title": "Phoenix Build Brief Maps 50 Arizona Data Center Campuses and 24 Chip Plant Sites From Public Records - St. Cloud Times",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOR0FYbThpTTRQQTdUU2gxcEZBdVB3NGRwUG02T2IxQUk5S2x1N2E2U0t0bHRWdWxtRXZjZ0NJZWNibzEwTWZ0RWZUR25PYW9qcW9KZjJEaldRMTJqV0FuSEpPSWl1djlHUWdOMFFMcE1hOUFHc3JLa3MwZE5wRVlycTBBYlROX2w5SkZVX2x2aEFVcjRjaEVRc2ROVlBIbG01M2VPN1RSX1FSRmhTQXRmSzkzdzlISnBqN0dsQ1hnUHRZSUFvdk50YzE5eE1rQlR2M3liY0RhbHJWbG92Nk5TdzE2dDVWV1U?oc=5",
+          "description": "Phoenix Build Brief Maps 50 Arizona Data Center Campuses and 24 Chip Plant Sites From Public Records St. Cloud Times",
+          "domain": "sctimes.com",
+          "publisher": "St. Cloud Times",
+          "published_at": "2026-12-17T08:00:00+00:00",
+          "provider": "Google News RSS",
+          "score": 7.0,
+          "tags": [],
+          "tier": "Discovery",
+          "date_display": "Dec 17, 2026",
+          "age_days": 15,
+          "summary": "Phoenix Build Brief Maps 50 Arizona Data Center Campuses and 24 Chip Plant Sites From Public Records St. Cloud Times"
+        },
+        {
           "title": "Phoenix Build Brief Maps 50 Arizona Data Center Campuses and 24 Chip Plant Sites From Public Records - The Jackson Sun",
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSjRwcjlxamItMDRMYllBZWVTTk5HT3ZadUhoeWd0eHJONmNvR1pKcFJFVTY0VFBJb2hJWDNlU09kTi1XYm9QY1IzTjBCMW5CbDk3aDEzSmowcUxZWGhlYkdqTU50bUlVU3VnNjFrYjBwaEEwbkVJd1FIci1STzBqdzctSXVWUEpMSmtRWjVIQjBiNlQ5cDU5ZUNpajhVNGNnRTluY010cWhyTFZ0RXdSa1AwTzFHRTV0RzhCTC05X3ZVOVY3bzVMdFpPRDdQSEMwRjlSUnhZSTR5VEFOX0FRZ0hheThBYWtHSXd3?oc=5",
           "description": "Phoenix Build Brief Maps 50 Arizona Data Center Campuses and 24 Chip Plant Sites From Public Records The Jackson Sun",
@@ -1380,8 +1400,8 @@
           "summary": "Phoenix Build Brief Maps 50 Arizona Data Center Campuses and 24 Chip Plant Sites From Public Records The Jackson Sun"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -1416,8 +1436,8 @@
         "confidence": "Low",
         "evidence": []
       },
-      "article_count": 10,
-      "latest_article_date": "2026-12-29T10:17:52+00:00"
+      "article_count": 12,
+      "latest_article_date": "2026-12-29T12:29:00+00:00"
     },
     "Arkansas": {
       "articles": [
@@ -1450,23 +1470,6 @@
           "date_display": "Dec 28, 2026",
           "age_days": 4,
           "summary": "Pulaski County, Clarksville data centers seek permits for backup generators The Arkansas Democrat-Gazette"
-        },
-        {
-          "title": "Data center company lists equipment, pollutants in air permit request - Arkansas Times",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOGE0SHJ4WkRsVWFKMFhOVnRUZ3gyVTY1Mko2TFpOaHB6RTlVdWVhcDdJb2x0T1pwSGNzZXhVc293SzJfU0NKeDNValdsa2FjM296Q3RiMzg5Uk92aFEzT3lWalhwQzNodndNcFVMN1Rfb195eF9pUFdKSktfZ2EyN1dCUjJZS1haOGZpajZDcU1kOC1sUzgxXzNLeTlaamtraTlnVzlVdnJrYm9pNXY4dVJpSHE?oc=5",
-          "description": "Data center company lists equipment, pollutants in air permit request Arkansas Times",
-          "domain": "arktimes.com",
-          "publisher": "Arkansas Times",
-          "published_at": "2026-12-28T06:10:48+00:00",
-          "provider": "Google News RSS",
-          "score": 10.5,
-          "tags": [
-            "Permitting"
-          ],
-          "tier": "Discovery",
-          "date_display": "Dec 28, 2026",
-          "age_days": 4,
-          "summary": "Data center company lists equipment, pollutants in air permit request Arkansas Times"
         },
         {
           "title": "A look into Arkansas's role in local data center regulations - THV11",
@@ -1502,8 +1505,8 @@
           "summary": "AVAIO Digital expands lawsuit, seeking to exempt its entire data center project from county regulations Arkansas Times"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -1513,7 +1516,6 @@
         "restrictive_points": 1.0,
         "supportive_points": 0.0,
         "dominant_themes": [
-          "Permitting",
           "Litigation",
           "Project"
         ],
@@ -1532,7 +1534,7 @@
         "confidence": "Low",
         "evidence": []
       },
-      "article_count": 5,
+      "article_count": 4,
       "latest_article_date": "2026-12-31T09:37:00+00:00"
     },
     "California": {
@@ -1572,6 +1574,23 @@
           "summary": "California Data Centers: 272 Facilities Across 25 Counties Electric Choice"
         },
         {
+          "title": "Customers as ‘Metaphorical Batteries’: CPUC Sets Stage for Data Center Tariff - RTO Insider",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWmNvei16VGVncm03RWFVZnNMWVh4RWFTSi1FMXBhbUYyNkFqNWs3aFVuNmYwNkxzbmU3djNmMHhDYkNWQnJTelMxbko4TW0zU21oeF9tUE4xVk9hVjZvTGJEdHpnYVBRNFlzUXdSbWpMUjhDNk03bzItajJHeTJ5NA?oc=5",
+          "description": "Customers as ‘Metaphorical Batteries’: CPUC Sets Stage for Data Center Tariff RTO Insider",
+          "domain": "rtoinsider.com",
+          "publisher": "RTO Insider",
+          "published_at": "2026-12-18T02:39:09+00:00",
+          "provider": "Google News RSS",
+          "score": 8.5,
+          "tags": [
+            "Power"
+          ],
+          "tier": "Discovery",
+          "date_display": "Dec 18, 2026",
+          "age_days": 14,
+          "summary": "Customers as ‘Metaphorical Batteries’: CPUC Sets Stage for Data Center Tariff RTO Insider"
+        },
+        {
           "title": "Victorville Exploring 400-Megawatt Data Center on 140 Acres at Southern California Logistics Airport - VVNG",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcHNMVTFCYy1MY0Vtd0FhSHJWVG1jUHZZUERyeldLMHBVYkpWTnppMXNkREp4ellhamRhMXBpNFNQVGdrbG51ZGpJQUdVcGhmN2h1QXFJd21HajVYWVFpdExzemhMMDdvZU9XaDVkeHBHa2psUmhZcHlaNmdQVWFfbWJhV3NBcWdFQlBvT1NwdVp5UzhqbXQ5RE9zTFRHSGpOWWstZi1CWlRLVDNCOWhoX21veW5iVFA1Y29Ndmwxbw?oc=5",
           "description": "Victorville Exploring 400-Megawatt Data Center on 140 Acres at Southern California Logistics Airport VVNG",
@@ -1587,8 +1606,8 @@
           "summary": "Victorville Exploring 400-Megawatt Data Center on 140 Acres at Southern California Logistics Airport VVNG"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -1598,8 +1617,8 @@
         "restrictive_points": 0.0,
         "supportive_points": 0.0,
         "dominant_themes": [
-          "Permitting",
-          "Power"
+          "Power",
+          "Permitting"
         ],
         "evidence": []
       },
@@ -1609,7 +1628,7 @@
         "confidence": "Low",
         "evidence": []
       },
-      "article_count": 3,
+      "article_count": 4,
       "latest_article_date": "2026-12-31T08:40:24+00:00"
     },
     "Colorado": {
@@ -1876,8 +1895,8 @@
           "summary": "Watts Township, Perry County, offered $125 million to allow Colorado company to build data center FOX43"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -2001,8 +2020,8 @@
           "summary": "Opinion: CT needs a data center moratorium now CT Mirror"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -2054,6 +2073,23 @@
     },
     "Delaware": {
       "articles": [
+        {
+          "title": "Data Center Moratoriums (2026) — Which States Are Restricting Data Centers? - Electric Choice",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50QXY4N21nUVZ3TEZKY0tSNVhvOGpGNkpyelNfNnl1S0pFNEVkNTVxTlpJMzZNYUp6REwzalNmOFo1RzQ5THVVRVJ4dDBaSVU3Znd2ejhsd2lnOGQwVWF0UlVmaXExdw?oc=5",
+          "description": "Data Center Moratoriums (2026) — Which States Are Restricting Data Centers? Electric Choice",
+          "domain": "electricchoice.com",
+          "publisher": "Electric Choice",
+          "published_at": "2026-12-29T22:31:33+00:00",
+          "provider": "Google News RSS",
+          "score": 8.5,
+          "tags": [
+            "Power"
+          ],
+          "tier": "Discovery",
+          "date_display": "Dec 29, 2026",
+          "age_days": 3,
+          "summary": "Data Center Moratoriums (2026) — Which States Are Restricting Data Centers? Electric Choice"
+        },
         {
           "title": "Plan commission sets Jan. 7 public hearing on data center moratorium - The Star Press",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeE9yRUtGRFh4VUhxSzYyRUIzZjNpM1JlQjBlYlhkSExVekh1VExmbEQtam4xTG1IbGsydEFveE5ET1I4SVpLdENRZEdOWkdzYkpscjVDbkhmTzdNUkRWbFdRUzFyZlQyV080S05wZ2lLVXNMZ3pUMTgtTGFoUDhLMUZXcEpZMzBjWHVWdGVXa1VsSi1qU1AzaVpYNFNmX1NyQUJNUXNpeFpjN05MZE5BczZMSFlqNGdidUVWZXNjaWo4a0FmdHZXRERHYjhrN0xlcmtMQXJn?oc=5",
@@ -2123,8 +2159,8 @@
           "summary": "Commissioners hear more demands for data-center moratorium The Star Press"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -2135,6 +2171,7 @@
         "supportive_points": 0.0,
         "dominant_themes": [
           "Pause / Ban",
+          "Power",
           "Permitting",
           "Politics"
         ],
@@ -2165,8 +2202,8 @@
         "confidence": "Low",
         "evidence": []
       },
-      "article_count": 4,
-      "latest_article_date": "2026-12-28T15:51:00+00:00"
+      "article_count": 5,
+      "latest_article_date": "2026-12-29T22:31:33+00:00"
     },
     "Florida": {
       "articles": [
@@ -2314,8 +2351,8 @@
           "summary": "Mark R. McNees: Florida’s data center cost protections leave Lakeland with a gap Florida Politics"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -2684,6 +2721,23 @@
           "summary": "First U.S. County Data Center Referendum Begins in Georgia DeSmog"
         },
         {
+          "title": "Georgia advocates say data center moratorium isn’t enough - 95.5 WSB",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ0ZEdk13azVjYzNSVVh2SktlMkExZ3RoS2NVdjg4N2hpRXI5WnNoMWo1ZDc2N21HQ0IxNHdMMF85QTB4STZYMUMtNk04UHItcVVhcmlfYS13aGRBRW5Na1RaUkxhLWZXY2NDUnpHcERuemxKS1o1d0FXQ1RXZGhMY1QtRFNFdWN2X29DZVBOcFNWWEMzRVNDTVJmdWNFSmFFRFhFUFM4UVlUeXBPQktDeFZrYTFBZFhuOWpWaNIB0AFBVV95cUxQeUp0bmJSZUhyVGRmeUFhY2VsWjZodjBtMTdJT1FaWThzQl9JNWw2VVRIUWoxX0tXcFJNZjRpNFdEYnJHQ1VtUFVDMjlJRTNGT2xQRE41WXF5aFhoR0p1TEhUTEtYQ0g5X284YnhOdHZsVHFDMldsYzd0eXFZYjFvMFBGWTRlQWdIZWZMRXNtWW5OMTBJTlBCVlB4RzFUQk91Z3R6OUJuanhJbnBaNFR5Z1pkVHdsQXc5ZnVkeFpYdjZ3MENZcVdQYmRYQkpBdnZX?oc=5",
+          "description": "Georgia advocates say data center moratorium isn’t enough 95.5 WSB",
+          "domain": "wsbradio.com",
+          "publisher": "95.5 WSB",
+          "published_at": "2026-12-18T23:11:28+00:00",
+          "provider": "Google News RSS",
+          "score": 10.5,
+          "tags": [
+            "Pause / Ban"
+          ],
+          "tier": "Discovery",
+          "date_display": "Dec 18, 2026",
+          "age_days": 14,
+          "summary": "Georgia advocates say data center moratorium isn’t enough 95.5 WSB"
+        },
+        {
           "title": "A possible pause on new data centers encourages Georgia environmental groups - Georgia Public Broadcasting",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTUdTSHRHUGlMZl9oRUF6bDB2cmVpeHBlLUJza2h5cHFEX2ZsSUFFSTNsVGJYZHktMHNXcEY0UXJ0Tk5WVzRDVHJRclkwb2dmQ1MyWVZuNk5qM2F1dU9najF5RW1TR1J4U2ZPODRzcnlCZHFodFVaMFgza1lZbHBMRTRPWVJ4Qjl6bWEzMWQzYW5uQ044R3oyaF9Ta3RGZllQRktHNDZIbEZZaGtKV0Vr?oc=5",
           "description": "A possible pause on new data centers encourages Georgia environmental groups Georgia Public Broadcasting",
@@ -2717,27 +2771,10 @@
           "date_display": "Dec 18, 2026",
           "age_days": 14,
           "summary": "How will new Georgia governor handle possible data center moratorium? Activists demand she fulfill... Columbus Ledger-Enquirer"
-        },
-        {
-          "title": "Georgia advocates say data center moratorium isn’t enough - 95.5 WSB",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ0ZEdk13azVjYzNSVVh2SktlMkExZ3RoS2NVdjg4N2hpRXI5WnNoMWo1ZDc2N21HQ0IxNHdMMF85QTB4STZYMUMtNk04UHItcVVhcmlfYS13aGRBRW5Na1RaUkxhLWZXY2NDUnpHcERuemxKS1o1d0FXQ1RXZGhMY1QtRFNFdWN2X29DZVBOcFNWWEMzRVNDTVJmdWNFSmFFRFhFUFM4UVlUeXBPQktDeFZrYTFBZFhuOWpWaNIB0AFBVV95cUxQeUp0bmJSZUhyVGRmeUFhY2VsWjZodjBtMTdJT1FaWThzQl9JNWw2VVRIUWoxX0tXcFJNZjRpNFdEYnJHQ1VtUFVDMjlJRTNGT2xQRE41WXF5aFhoR0p1TEhUTEtYQ0g5X284YnhOdHZsVHFDMldsYzd0eXFZYjFvMFBGWTRlQWdIZWZMRXNtWW5OMTBJTlBCVlB4RzFUQk91Z3R6OUJuanhJbnBaNFR5Z1pkVHdsQXc5ZnVkeFpYdjZ3MENZcVdQYmRYQkpBdnZX?oc=5",
-          "description": "Georgia advocates say data center moratorium isn’t enough 95.5 WSB",
-          "domain": "wsbradio.com",
-          "publisher": "95.5 WSB",
-          "published_at": "2026-12-18T08:00:00+00:00",
-          "provider": "Google News RSS",
-          "score": 10.5,
-          "tags": [
-            "Pause / Ban"
-          ],
-          "tier": "Discovery",
-          "date_display": "Dec 18, 2026",
-          "age_days": 14,
-          "summary": "Georgia advocates say data center moratorium isn’t enough 95.5 WSB"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -2772,9 +2809,9 @@
             "tier": "Discovery"
           },
           {
-            "title": "A possible pause on new data centers encourages Georgia environmental groups - Georgia Public Broadcasting",
-            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTUdTSHRHUGlMZl9oRUF6bDB2cmVpeHBlLUJza2h5cHFEX2ZsSUFFSTNsVGJYZHktMHNXcEY0UXJ0Tk5WVzRDVHJRclkwb2dmQ1MyWVZuNk5qM2F1dU9najF5RW1TR1J4U2ZPODRzcnlCZHFodFVaMFgza1lZbHBMRTRPWVJ4Qjl6bWEzMWQzYW5uQ044R3oyaF9Ta3RGZllQRktHNDZIbEZZaGtKV0Vr?oc=5",
-            "date": "2026-12-18T17:46:00+00:00",
+            "title": "Georgia advocates say data center moratorium isn’t enough - 95.5 WSB",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ0ZEdk13azVjYzNSVVh2SktlMkExZ3RoS2NVdjg4N2hpRXI5WnNoMWo1ZDc2N21HQ0IxNHdMMF85QTB4STZYMUMtNk04UHItcVVhcmlfYS13aGRBRW5Na1RaUkxhLWZXY2NDUnpHcERuemxKS1o1d0FXQ1RXZGhMY1QtRFNFdWN2X29DZVBOcFNWWEMzRVNDTVJmdWNFSmFFRFhFUFM4UVlUeXBPQktDeFZrYTFBZFhuOWpWaNIB0AFBVV95cUxQeUp0bmJSZUhyVGRmeUFhY2VsWjZodjBtMTdJT1FaWThzQl9JNWw2VVRIUWoxX0tXcFJNZjRpNFdEYnJHQ1VtUFVDMjlJRTNGT2xQRE41WXF5aFhoR0p1TEhUTEtYQ0g5X284YnhOdHZsVHFDMldsYzd0eXFZYjFvMFBGWTRlQWdIZWZMRXNtWW5OMTBJTlBCVlB4RzFUQk91Z3R6OUJuanhJbnBaNFR5Z1pkVHdsQXc5ZnVkeFpYdjZ3MENZcVdQYmRYQkpBdnZX?oc=5",
+            "date": "2026-12-18T23:11:28+00:00",
             "tier": "Discovery"
           }
         ]
@@ -2809,8 +2846,8 @@
           "summary": "Hawaii County Council approves ban on large data centers The Garden Island"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -2844,11 +2881,11 @@
     "Idaho": {
       "articles": [
         {
-          "title": "ICYMI: You Asked: Two large data centers are coming to Kuna. How much water will they use? - Boise Dev",
+          "title": "ICYMI: You Asked: Two large data centers are coming to Kuna. How much water will they use? - BoiseDev",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4NW5fR2V3U1pVdHlUeGVhWFZQdkRSYmhwU0tPNE41Tl92WmxQZU81SGhPYnhCNDJZT1ctdFEzZEl1UUhETG5LRGdXUWhfVmVXU0R2aE1WNmY3N2dxUHRzdkVyaUZwb0VuOWpHOV9n?oc=5",
-          "description": "ICYMI: You Asked: Two large data centers are coming to Kuna. How much water will they use? Boise Dev",
+          "description": "ICYMI: You Asked: Two large data centers are coming to Kuna. How much water will they use? BoiseDev",
           "domain": "boisedev.com",
-          "publisher": "Boise Dev",
+          "publisher": "BoiseDev",
           "published_at": "2026-12-31T22:00:00+00:00",
           "provider": "Google News RSS",
           "score": 8.5,
@@ -2858,7 +2895,7 @@
           "tier": "Discovery",
           "date_display": "Dec 31, 2026",
           "age_days": 1,
-          "summary": "ICYMI: You Asked: Two large data centers are coming to Kuna. How much water will they use? Boise Dev"
+          "summary": "ICYMI: You Asked: Two large data centers are coming to Kuna. How much water will they use? BoiseDev"
         },
         {
           "title": "Democrats' promises to get tough on data centers face a big test in booming Texas - Idaho State Journal",
@@ -2891,19 +2928,19 @@
           "summary": "A proposal for an undersea data center came to a tiny Maine city. Its residents are saying no Idaho State Journal"
         },
         {
-          "title": "Data center bills expected during 2027 Idaho session - Moscow-Pullman Daily News",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa3prS3lmdlBpOFVGTENuUlA1akx4QU1kUFgxVkNVVE8zaFpqVmJLX2RsYlRFT2g2NXczN0VBMjBCMVlFV24tOTVhalpJVHdMSHhDNFdwaXFtQUhSRV9mN0ZRT3hxMGVMRTBuRWJQTjRFaXdKaUQ4c3o3S05oZUtXN3lCalR2TGFSMmd6bWE0YjhJcWlacV9BcA?oc=5",
-          "description": "Data center bills expected during 2027 Idaho session Moscow-Pullman Daily News",
-          "domain": "dnews.com",
-          "publisher": "Moscow-Pullman Daily News",
-          "published_at": "2026-12-25T08:00:00+00:00",
+          "title": "Data center bills expected during 2027 Idaho legislative session - Idaho Capital Sun",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQa00wR3R3TUdleHpnbUwtUlktMF82OVI4c2s1a0xUel94b1V0R3BDRE5JWlBrZmhPQlFYdTMtaks2c0d0V3BtdDA1S05WdTd3SWhFY25kRGJDVFlqdDdEbWhVRVNId1hQNmNNQm5NZEJXUzBHR0dLTnFoTzJ3WnFFN2dmdmZJcjRvczI4RGRqekJLZnByN1V4VmotWnItOXFlNU0wMHhMVQ?oc=5",
+          "description": "Data center bills expected during 2027 Idaho legislative session Idaho Capital Sun",
+          "domain": "idahocapitalsun.com",
+          "publisher": "Idaho Capital Sun",
+          "published_at": "2026-12-23T18:37:48+00:00",
           "provider": "Google News RSS",
           "score": 7.0,
           "tags": [],
           "tier": "Discovery",
-          "date_display": "Dec 25, 2026",
-          "age_days": 7,
-          "summary": "Data center bills expected during 2027 Idaho session Moscow-Pullman Daily News"
+          "date_display": "Dec 23, 2026",
+          "age_days": 9,
+          "summary": "Data center bills expected during 2027 Idaho legislative session Idaho Capital Sun"
         },
         {
           "title": "Data center bills expected during 2027 Idaho legislative session - Coeur d'Alene Press",
@@ -3039,8 +3076,8 @@
           "summary": "Company: Proposed Lewiston project isn’t a data center The Lewiston Tribune"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -3157,6 +3194,23 @@
           "date_display": "Dec 28, 2026",
           "age_days": 4,
           "summary": "Illinois watchdog warns households could cover $2 billion gap in data center hookup costs The Cool Down"
+        },
+        {
+          "title": "Illinois POWER Act: 6 Data Center Impact Areas, Not Law - shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN2xPand0UERpOGwtdDFZNmpIZFZrdEFrR09mN2VYRlBUS0Y0blh1WmZLMjRxR1JLb0NBOUg4MjUtT0RkdWwwVG5kbGwzeUo4UnNZXzYtb3BySWptNFA5bFZCeDNZTWQzYXBjNXd5ZHVoSEwzYldzZ2xKRHFNaEJIZUVVVlBRY2NyUUE?oc=5",
+          "description": "Illinois POWER Act: 6 Data Center Impact Areas, Not Law shattered.io",
+          "domain": "shattered.io",
+          "publisher": "shattered.io",
+          "published_at": "2026-12-28T04:13:50+00:00",
+          "provider": "Google News RSS",
+          "score": 10.5,
+          "tags": [
+            "Power"
+          ],
+          "tier": "Discovery",
+          "date_display": "Dec 28, 2026",
+          "age_days": 4,
+          "summary": "Illinois POWER Act: 6 Data Center Impact Areas, Not Law shattered.io"
         },
         {
           "title": "Another try for Logan County data center developer - Illinois Times",
@@ -3319,8 +3373,8 @@
           "summary": "Illinois Rep. Brad Schneider Files AI Data Center Accountability Measure Patch"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -3356,7 +3410,7 @@
         "confidence": "Low",
         "evidence": []
       },
-      "article_count": 15,
+      "article_count": 16,
       "latest_article_date": "2026-12-31T17:00:00+00:00"
     },
     "Indiana": {
@@ -3377,6 +3431,23 @@
           "date_display": "Dec 31, 2026",
           "age_days": 1,
           "summary": "Grayslake Data Center Lawsuit Survives, but Judge Tosses Three of Four Counts Hoodline"
+        },
+        {
+          "title": "Dowagiac Clears Permit for Hyperscale's AI Data Center, $100M Loan Talks Underway - Hoodline",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTW44aGhCMDJiWFh2RmtUaHhsVGkyZ3VrWDIzeDhtdmRZN1RmbEc4UWM3NkRNT2FILUM4RHk1WXdldzk4RXFWZFNDaGxLeXJwSldYYXUwdDd4QlRjLUgzcjJBblJPalphVDY5WjhMcHBiSTMtc2JKb21lTV9KVFlETFVHdzZMd0Frc3BXQzBnSEh6UkRmVHNlTGViYnJUVHdiX0dYaFVidV9RNVlIMEE?oc=5",
+          "description": "Dowagiac Clears Permit for Hyperscale's AI Data Center, $100M Loan Talks Underway Hoodline",
+          "domain": "hoodline.com",
+          "publisher": "Hoodline",
+          "published_at": "2026-12-31T22:23:52+00:00",
+          "provider": "Google News RSS",
+          "score": 8.5,
+          "tags": [
+            "Permitting"
+          ],
+          "tier": "Discovery",
+          "date_display": "Dec 31, 2026",
+          "age_days": 1,
+          "summary": "Dowagiac Clears Permit for Hyperscale's AI Data Center, $100M Loan Talks Underway Hoodline"
         },
         {
           "title": "Amid scrutiny of data center incentives, lawmakers push to end 7% tax on household utility bills - The Cool Down",
@@ -3445,6 +3516,23 @@
           "date_display": "Dec 29, 2026",
           "age_days": 3,
           "summary": "Pike County Data Center Exempt From Ohio's HB 176 Hoodline"
+        },
+        {
+          "title": "Zachary Mayor Plans Growth Near Hut 8 Data Center - Hoodline",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeWtwV3B6ck13LTc2VTloMXhXUlNlX2lfZWZSeFhwdElrTUdZMlA2WTZrXzdjT1dSeHdEOWZDNy00SERWM2lEN1g4bGFoSUFyUjhaQlBDWmZOaml3cV8tMEh3cEFIWXVBbjVGdUpIeXZFeFRKUFh5SEFKVHJQeFUzaWVzYXdwaTNzNUlPd2FGSjJYQkFoY21QN1JSV0tXbFdEX01ONm45elFKQQ?oc=5",
+          "description": "Zachary Mayor Plans Growth Near Hut 8 Data Center Hoodline",
+          "domain": "hoodline.com",
+          "publisher": "Hoodline",
+          "published_at": "2026-12-29T16:39:12+00:00",
+          "provider": "Google News RSS",
+          "score": 6.5,
+          "tags": [
+            "Politics"
+          ],
+          "tier": "Discovery",
+          "date_display": "Dec 29, 2026",
+          "age_days": 3,
+          "summary": "Zachary Mayor Plans Growth Near Hut 8 Data Center Hoodline"
         },
         {
           "title": "Another multibillion-dollar data center campus proposed in St. Joseph County - WRTV",
@@ -3526,8 +3614,8 @@
           "summary": "$13 billion data center project stopped after opposition in Indiana county Yahoo"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -3538,9 +3626,9 @@
         "supportive_points": 0.0,
         "dominant_themes": [
           "Power",
+          "Permitting",
           "Project",
-          "Litigation",
-          "Economics"
+          "Litigation"
         ],
         "evidence": [
           {
@@ -3563,11 +3651,26 @@
         "confidence": "Low",
         "evidence": []
       },
-      "article_count": 10,
+      "article_count": 12,
       "latest_article_date": "2026-12-31T23:23:52+00:00"
     },
     "Iowa": {
       "articles": [
+        {
+          "title": "About three dozen Iowa counties have or have had data center moratoriums - Sioux County Radio",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ29TMTBsR21KVHVVWHZuem5JQnptUk5TME85TEJlMmc1VTFCNmxkOW1qNDAya0pwMHZaNndFUU5SRmN4YVIyT3hNdVJGQ256a2tQbHhibHllMmkxWFJKTEYzcjFLS2t1VDBDbjJHU052MEl6UXlZMEdqTExKcGh6cVBEZTVNeGZ1OFNvTjZmNUJtREY3UDBsU0htYnp1b1ZibTE4Mzhsd1Z3UXpvVmJIa0dHMA?oc=5",
+          "description": "About three dozen Iowa counties have or have had data center moratoriums Sioux County Radio",
+          "domain": "siouxcountyradio.com",
+          "publisher": "Sioux County Radio",
+          "published_at": "2027-01-01T01:07:30+00:00",
+          "provider": "Google News RSS",
+          "score": 9.0,
+          "tags": [],
+          "tier": "Discovery",
+          "date_display": "Jan 01, 2027",
+          "age_days": 0,
+          "summary": "About three dozen Iowa counties have or have had data center moratoriums Sioux County Radio"
+        },
         {
           "title": "Data centers in 2026: Regulations take shape across Iowa - Business Record",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ21Zb1BJc0Z4LUxsaVRnNFpOZkplOV9mTGdXdEtFZGp0OGVlN1lSUG5mQjJmMVRRRndyS1o4NWpjbElWazRyTElkdktLTm43WUMtWGpLaXVVZXdFWGJrQW1NZk1YZi14V1lua3VLZVJkOEpZaVJaUGxHTDBVdFZ6UHJzUUlBUmNpcjg4SEFRWU8?oc=5",
@@ -3582,21 +3685,6 @@
           "date_display": "Dec 31, 2026",
           "age_days": 1,
           "summary": "Data centers in 2026: Regulations take shape across Iowa Business Record"
-        },
-        {
-          "title": "Iowa Data Center Moratoriums: County Regulations Update - Storm Lake Radio",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWHljeUMyNFFpckNlSGJQY0dBeFJzbVFwTG9veVMzanE3MHJqaXktV1RDV1ZjQ3Z6YjhNYUhZekJTdDY0VHpfN0tySl9oTEQ4UFhBZlo0SC1IemxMVzEzTjd3SXV1OTBqYjVzOEtJVzF5MmZhNmZnOTBOdVhaS05WTndwMkNBcnVPUU1uQVRfcnlDbEIxN0E1U2o4TW5XQXhvYlppRjIzcVVyWGh4dUVGWA?oc=5",
-          "description": "Iowa Data Center Moratoriums: County Regulations Update Storm Lake Radio",
-          "domain": "stormlakeradio.com",
-          "publisher": "Storm Lake Radio",
-          "published_at": "2026-12-31T19:42:39+00:00",
-          "provider": "Google News RSS",
-          "score": 9.0,
-          "tags": [],
-          "tier": "Discovery",
-          "date_display": "Dec 31, 2026",
-          "age_days": 1,
-          "summary": "Iowa Data Center Moratoriums: County Regulations Update Storm Lake Radio"
         },
         {
           "title": "About three dozen Iowa counties have or have had data center moratoriums - Radio Iowa",
@@ -3678,6 +3766,23 @@
           "summary": "Iowa data center experience offered as lesson for northeast Missouri communities Kirksville Daily Express"
         },
         {
+          "title": "The Tax Impact of Data Centers in Iowa: New Revenue for Communities, Relief for Taxpayers - Common Sense Institute",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNi1aV2pIZU1VX0hkb1QzTVlHYXlMb05BNlVscWUxYVlwS2oxUDZCNnJybG1Yb2FmQ2x1Tjd6eElwWVc1WWc1a3c3MG45RXdwYVhKdEFZUWc4SFduSTV2dDJ5cmp1TVdEVVBsY0tVb3luSHhwdkhVczE1VHQ0akJsUjM0NnN0dkxJbWNlZGJVWThxS0IxcS0tSGRxWGJaU212SDh6RVNYQmN5QjNmSjBYMVd2MkFNenMzVEZ2LXdjS0NvV0t6YzFzMDdTeDRQcUUtS1ktUUJtWjFQdDV2XzY4eTJ5cEp4bjg?oc=5",
+          "description": "The Tax Impact of Data Centers in Iowa: New Revenue for Communities, Relief for Taxpayers Common Sense Institute",
+          "domain": "commonsenseinstituteus.org",
+          "publisher": "Common Sense Institute",
+          "published_at": "2026-12-23T01:42:59+00:00",
+          "provider": "Google News RSS",
+          "score": 8.5,
+          "tags": [
+            "Economics"
+          ],
+          "tier": "Discovery",
+          "date_display": "Dec 23, 2026",
+          "age_days": 9,
+          "summary": "The Tax Impact of Data Centers in Iowa: New Revenue for Communities, Relief for Taxpayers Common Sense Institute"
+        },
+        {
           "title": "The who and how behind Linn County's data center panel - The Gazette",
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLVZmSTFGbzVFM0Q2TFpXNGtWbXlGTzFLaEtFaGRoVFl4MF9fSEp3SDlWTnZudU1Ob1RZY21BQ1VZWFFJU0JkZ2Q4amQzVkRCVW4zeTFjXzNUVWNaUXFTbjZxdEc0T3p3VXkxaE0xeGZTYW4xS0s5YWNfUnlZNl9DYVV3WmVDWFl2TU1sNE1Bdk9jcTNNLW1LZEJFVnJ0VTBjVjhGWTdsT0JIZTF3dUNaYWJRMDFIQ3hYR2w5Zzl3dVY1clMtMnNxQkQzcTFVY2VCT1FxTndOTXQ?oc=5",
           "description": "The who and how behind Linn County's data center panel The Gazette",
@@ -3693,8 +3798,8 @@
           "summary": "The who and how behind Linn County's data center panel The Gazette"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -3705,7 +3810,8 @@
         "supportive_points": 0.0,
         "dominant_themes": [
           "Politics",
-          "Power"
+          "Power",
+          "Economics"
         ],
         "evidence": []
       },
@@ -3715,8 +3821,8 @@
         "confidence": "Low",
         "evidence": []
       },
-      "article_count": 8,
-      "latest_article_date": "2026-12-31T20:24:55+00:00"
+      "article_count": 9,
+      "latest_article_date": "2027-01-01T01:07:30+00:00"
     },
     "Kansas": {
       "articles": [
@@ -3821,21 +3927,21 @@
           "summary": "De Soto mayor speaks after data center petition rejected FOX4KC.com"
         },
         {
-          "title": "Leavenworth County commissioners reject rezoning for proposed 1,000-acre data center - KSHB 41 Kansas City",
+          "title": "Leavenworth County data center fight to continue into 2027 after commission vote - KSHB 41 Kansas City",
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTHphckx4a2MtdVUzenFpQzh2cEp6ZVcxcDRxbjZmeThYSWJpZndxNmRSZUdoOWhNLUFqUGp0NnZFVi04TzU2aW1jNkhiUXVlLUVSTTZ3M1ZRYlp0d2pzZy12TWF1bUFYWnlHVTBrM3NBTXoybjBvOEZ0eTNabjR6NVhhNUJyWHpzdGE0NVRqWVR6dlVGUFI4R2x3WENMenUyVmkxNmh6TUtQcDZndGxrN0lZVDhKMy1ORUY0RHFxNjdOS2NTUHNTMThaNEpDMVdaUmhBMkpSaC1yYkhrRVE?oc=5",
-          "description": "Leavenworth County commissioners reject rezoning for proposed 1,000-acre data center KSHB 41 Kansas City",
+          "description": "Leavenworth County data center fight to continue into 2027 after commission vote KSHB 41 Kansas City",
           "domain": "kshb.com",
           "publisher": "KSHB 41 Kansas City",
-          "published_at": "2026-12-30T20:14:11+00:00",
+          "published_at": "2026-12-30T18:14:00+00:00",
           "provider": "Google News RSS",
           "score": 10.5,
           "tags": [
-            "Project"
+            "Politics"
           ],
           "tier": "Discovery",
           "date_display": "Dec 30, 2026",
           "age_days": 2,
-          "summary": "Leavenworth County commissioners reject rezoning for proposed 1,000-acre data center KSHB 41 Kansas City"
+          "summary": "Leavenworth County data center fight to continue into 2027 after commission vote KSHB 41 Kansas City"
         },
         {
           "title": "Leavenworth County Commission to make decision on data center rezoning request - FOX4KC.com",
@@ -3972,15 +4078,15 @@
           "summary": "Springfield releases proposed data center regulations, seeks feedback Kansas City Star"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
         "direction": "Friction rising",
         "tone": "rising",
         "confidence": "High",
-        "restrictive_points": 8.0,
+        "restrictive_points": 7.0,
         "supportive_points": 1.0,
         "dominant_themes": [
           "Project",
@@ -4001,15 +4107,15 @@
             "tier": "Discovery"
           },
           {
-            "title": "Leavenworth County commissioners reject rezoning for proposed 1,000-acre data center - KSHB 41 Kansas City",
-            "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTHphckx4a2MtdVUzenFpQzh2cEp6ZVcxcDRxbjZmeThYSWJpZndxNmRSZUdoOWhNLUFqUGp0NnZFVi04TzU2aW1jNkhiUXVlLUVSTTZ3M1ZRYlp0d2pzZy12TWF1bUFYWnlHVTBrM3NBTXoybjBvOEZ0eTNabjR6NVhhNUJyWHpzdGE0NVRqWVR6dlVGUFI4R2x3WENMenUyVmkxNmh6TUtQcDZndGxrN0lZVDhKMy1ORUY0RHFxNjdOS2NTUHNTMThaNEpDMVdaUmhBMkpSaC1yYkhrRVE?oc=5",
-            "date": "2026-12-30T20:14:11+00:00",
-            "tier": "Discovery"
-          },
-          {
             "title": "De Soto council rejects data center petition despite county signature count - KCTV",
             "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRWpmemt2SldGVEpyd09iajFzOXdnYTFyT0oxUlZiTklaXzJtMGxic0gzR25IVXR0YWhQZ0lKOHN2cUVzczJtQ3RWR1QtMDNDODlNbXBMeXZtbTlfcUJGTDRHTmtxd0hXMzBkOE05NlBZXzFXR3N3SGRhWFFmTG95WmNCdzNaZGwwOU05dERmakExY0xPRzFCbHV2Z3gyLUtQNWdHSlpOdmNiVTZMMGfSAcIBQVVfeXFMTldLNkJmejdhS3B1UnZnd01Pa3FaTXJ2WDhUelJ1ZlNENXE4S0tYMm9EcEdYMk9IdFJ2WnFSclRUMFRfc2E3OEx2aWFpRU1WWUlPQk56UW1rbGJ6dC1KVHp4LXZKWlRkVG9OR2oweXFRME16T0lXVlpFSHQzSElndGQ4anlBc3lGRkpfQ0JnYjhXLWNKSEJWdG1jVDhQNU1GRVRNX3d6Ny1jdi1PMUl1WWZNRGNtaUJaSWdJMVhQakZVVmc?oc=5",
             "date": "2026-12-30T13:25:00+00:00",
+            "tier": "Discovery"
+          },
+          {
+            "title": "De Soto City Council declares citizen-led petition to ban data centers invalid - Lawrence Journal-World",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVUV1VU9vSVlNN0trVTI1eWRpWnlTOEJMRklpUUhJRDUwcUsxalAxUjhheFhSNlNZZWdWaEtJSDczUVg5QkJISmtVYzBpQkl2Mjk2OG9QSHBDWl9RcUI3emRlbnhnanBDT0RKbGt2VW95Q0U4VWViVmNqU0IxbHdOaEJpZkFlaklxbkRuazFRblRmUVFjdWlscS13cVFZUGVlS2dxRkE3NDRmNDZjaFJnUlhwbFhzOG9HOUEzNXp5UmJKNGxpcXoySENaSjBPQQ?oc=5",
+            "date": "2026-12-30T02:56:00+00:00",
             "tier": "Discovery"
           }
         ]
@@ -4195,8 +4301,8 @@
           "summary": "Proposed data center in Barren County is met with multiple obstacles Spectrum News"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -4297,6 +4403,23 @@
           "summary": "Louisiana family rejected Entergy's $2K offer for power lines to Meta's $50B data center — now they're being sued Yahoo Finance"
         },
         {
+          "title": "Family sued over Meta data center power line - MoneyWise.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUZOR3BBT0FFRXpOMVdjbkNXM2k0cXJXR3NSVGhKZWxzWkliNC1LRWZTREpfTmUtdUNkME10cm1oUVM2TEhmTmdWSFotYkVIazMxa0hSUUMtMGxMaGxxZE5CZElfeVF1M0pFVFBiZDZFMGg2ZDViV0tZSUV0SEE5T0wxX3l0dDQ3Y2lvbGNvX2hUWGdRcFo5YU9iVmtDOEU?oc=5",
+          "description": "Family sued over Meta data center power line MoneyWise.com",
+          "domain": "moneywise.com",
+          "publisher": "MoneyWise.com",
+          "published_at": "2026-12-24T13:00:12+00:00",
+          "provider": "Google News RSS",
+          "score": 8.5,
+          "tags": [
+            "Power"
+          ],
+          "tier": "Discovery",
+          "date_display": "Dec 24, 2026",
+          "age_days": 8,
+          "summary": "Family sued over Meta data center power line MoneyWise.com"
+        },
+        {
           "title": "Homeowners fight to keep data center power lines off their land - The Independent",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTlh0ZnZJVG5uX1FhcS1lV0FzYlFWNExGb3dWR0QyVkllUzFJNk1vRW1jd2Q5MnlxMEhrWHczd1lsaVA5VjJpODNEbWNFTEk2cGxkaTh0c0dLWWpzT3lPM283MFMyX1d0UUwtdjZmbkVTNVJiektkWEQ4UlRPSUU2c2Z6a2VHTE16UFYzajBzZkplQnVOZzFQektMcDc0UVFxYkJkSXNmNWx3X3hvRGZkNUNBNG5WZw?oc=5",
           "description": "Homeowners fight to keep data center power lines off their land The Independent",
@@ -4362,6 +4485,23 @@
           "summary": "Regulators Approve Almost 8 GW of New Gas Plants for Data Centers in Louisiana and Texas Industrial Info Resources"
         },
         {
+          "title": "Fights over building power lines to data centers could test the question of who benefits from AI - AP News",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT0RaU1hLdUk1clZNVFUyYzU0RzJhbUFmTng3eXhVUXVLcDVPUXdSZ3FnUW8yNUtiRS0tUWtPaVVUdEFTUWt4bE9pcnY2MXFGd2JGWTdWREF3YzJtOVpCa01wc0RGZ21fY3hRaHdZY0gzRFhvOVNLOVFWaVJRU3Z2ZS1PNWJBWlJyWEVHeGo4bE53Wm9XMlljX0hldkpRdjc2cm90NA?oc=5",
+          "description": "Fights over building power lines to data centers could test the question of who benefits from AI AP News",
+          "domain": "apnews.com",
+          "publisher": "AP News",
+          "published_at": "2026-12-22T08:00:00+00:00",
+          "provider": "Google News RSS",
+          "score": 11.5,
+          "tags": [
+            "Power"
+          ],
+          "tier": "Credible reporting",
+          "date_display": "Dec 22, 2026",
+          "age_days": 10,
+          "summary": "Fights over building power lines to data centers could test the question of who benefits from AI AP News"
+        },
+        {
           "title": "Louisiana Approves Seven Generation Units for Meta Data Center Expansion - Broadband Breakfast",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM0lkMUNiZEtxWmgxY0RFSDEzd3lGR0xoODFXLS1aTzFWazhUSXJJaDNxVjlZM1pBSHRkNUdlRnBSN01rZklhV0JRdGdKSk81N05Ub1pZUWM5WVl5V0NUTE5lMTFsaDBaODJtVVdEZ2VMNEhWWkUwd1UyYlVlTVh6bk5uOUpiemt4V1pOeHh5NmV4dlI0aFE0Qm1uNWFHN1hHYWs4aWdUSQ?oc=5",
           "description": "Louisiana Approves Seven Generation Units for Meta Data Center Expansion Broadband Breakfast",
@@ -4377,46 +4517,12 @@
           "summary": "Louisiana Approves Seven Generation Units for Meta Data Center Expansion Broadband Breakfast"
         },
         {
-          "title": "Fights Over Building Power Lines to Data Centers Could Test the Question of Who Benefits From AI - U.S. News & World Report",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTDI3alF4UlBRTGpXSExCaGMwOVR5WjdXR3dSYm1JMnVUVTB0eEhtQkVOQnVqWTU2aDZlOGk0WXdSZlE3eFlvWUxaaDVZTnF6NE5yakdaNjZrbWFleGxnQV9iMVdRU2hTUGVTWml5X0J4V2V2enk4cXpzYVRXNVd2Nmt6MGU4cVJ4aXBDckVnT0kxNUFvVWpOWVY5Tm13UmpqMXBWVHB3UVA1M0xYdkhqSXQzaHRBNkpIZm5PSkxfcHNDY2pWcS1KYUFfVElGTnRZN1pXZlpCb1NqN0VNejA5WVdvMDJQcHB0LW5zLW13TEFlUUFYOUtYdTFn?oc=5",
-          "description": "Fights Over Building Power Lines to Data Centers Could Test the Question of Who Benefits From AI U.S. News & World Report",
-          "domain": "usnews.com",
-          "publisher": "U.S. News & World Report",
-          "published_at": "2026-12-21T08:00:00+00:00",
-          "provider": "Google News RSS",
-          "score": 8.5,
-          "tags": [
-            "Power"
-          ],
-          "tier": "Discovery",
-          "date_display": "Dec 21, 2026",
-          "age_days": 11,
-          "summary": "Fights Over Building Power Lines to Data Centers Could Test the Question of Who Benefits From AI U.S. News & World Report"
-        },
-        {
-          "title": "Louisiana Illuminator: Regulators advance Entergy’s expanded power plans for Meta data center - Magnolia Reporter",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaWZxNWJFSGxqWmxuTHhldUxpa0NmRGZUdVFLR295MUtjLURfdEJOODJPelJhYWMyenpMc2xqZ041NUFyaDUzUHNJMXNLd1ZEZktIVU03QmluOGNvYncxaUlLcnJ2b2xSSVhJTU02OUlUeF9fZ1ZFSUJIMERYaDItSVpyYTloeVhmcDA5RDlDUVZJc05fNktyRGk0YzUyNGV2bFlSdmUwUzQtSVl3MFhNd0Q0Zk9wQmc?oc=5",
-          "description": "Louisiana Illuminator: Regulators advance Entergy’s expanded power plans for Meta data center Magnolia Reporter",
-          "domain": "magnoliareporter.com",
-          "publisher": "Magnolia Reporter",
-          "published_at": "2026-12-19T12:23:00+00:00",
-          "provider": "Google News RSS",
-          "score": 10.5,
-          "tags": [
-            "Power"
-          ],
-          "tier": "Discovery",
-          "date_display": "Dec 19, 2026",
-          "age_days": 13,
-          "summary": "Louisiana Illuminator: Regulators advance Entergy’s expanded power plans for Meta data center Magnolia Reporter"
-        },
-        {
           "title": "Louisiana Approves 7 More Gas Plants for Meta Data Center, Leaving Louisianans to Bear the Consequences - Union of Concerned Scientists",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82dl9DeXhiV01TcF83TWh4dVhnN3ZEZXpLMjBKOHotYUFQZ0JZQVVvdWhtV3c4bEE4LVNTSmtwTGczNkxrT1R6blJhR3h2VF83LVVLbjN6V2Q3REZZelJBOWdhV1NqdHg1RWRVbnZOUk5OY001bEkxVUtHMG9tWlk?oc=5",
           "description": "Louisiana Approves 7 More Gas Plants for Meta Data Center, Leaving Louisianans to Bear the Consequences Union of Concerned Scientists",
           "domain": "ucs.org",
           "publisher": "Union of Concerned Scientists",
-          "published_at": "2026-12-18T08:00:00+00:00",
+          "published_at": "2026-12-18T19:10:34+00:00",
           "provider": "Google News RSS",
           "score": 7.0,
           "tags": [],
@@ -4424,6 +4530,23 @@
           "date_display": "Dec 18, 2026",
           "age_days": 14,
           "summary": "Louisiana Approves 7 More Gas Plants for Meta Data Center, Leaving Louisianans to Bear the Consequences Union of Concerned Scientists"
+        },
+        {
+          "title": "Entergy: Louisiana Regulators Sign Off on Plan to Power Meta's Hyperion Data Center Expansion - Morningstar",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPd09ab2hXRXg4LUVHc09yZ3dLX0NSa0NfMVNpUWtmUlJzU0R4Q2tJUlpVTzBzWFV5NHVsUm9jMmNxNktnaHgwQ2hHR0syRXpCRmFfQTZ1NjY3QzRjU3NlUUstejNCMUl3c214X2JZc1h5OGY4Nm1waFhtQ3A1U2o2S1htdW5VSlJiZHYtMEtBc3R1MXR4QkZjT2RmZzMyWmFSajRpdS0yRHQ0Ti1scThMMUN0cHQwWFN2dXptTkZfRXFkVnZUSnBpZDVNZGM5cjZ5LVZ5b0lfVFdzc28?oc=5",
+          "description": "Entergy: Louisiana Regulators Sign Off on Plan to Power Meta's Hyperion Data Center Expansion Morningstar",
+          "domain": "morningstar.com",
+          "publisher": "Morningstar",
+          "published_at": "2026-12-18T16:16:12+00:00",
+          "provider": "Google News RSS",
+          "score": 10.5,
+          "tags": [
+            "Power"
+          ],
+          "tier": "Discovery",
+          "date_display": "Dec 18, 2026",
+          "age_days": 14,
+          "summary": "Entergy: Louisiana Regulators Sign Off on Plan to Power Meta's Hyperion Data Center Expansion Morningstar"
         },
         {
           "title": "Louisiana approves about $15 billion Entergy plan to power Meta's biggest data center - Quartz",
@@ -4441,6 +4564,23 @@
           "date_display": "Dec 17, 2026",
           "age_days": 15,
           "summary": "Louisiana approves about $15 billion Entergy plan to power Meta's biggest data center Quartz"
+        },
+        {
+          "title": "Louisiana Approves New Power Plants for Meta Data Center - Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM3pWSDRHd2NaanJwdFV3QV9GOFNwaXBSWEVJeHRsRzJqbUpXeW5KSWplcWt3V29DYnhQZTMtQ1h0eHJSdFNudXhKZkh5bTN5ZjA0SzRZdVBIMjRDS09lV1FHMU10NUR1V3lia0t0QTQyMGhsUmZNdUtQN1ZONGZqakRsUVJuZ0phbTU2ZGpn?oc=5",
+          "description": "Louisiana Approves New Power Plants for Meta Data Center Yahoo",
+          "domain": "yahoo.com",
+          "publisher": "Yahoo",
+          "published_at": "2026-12-17T08:00:00+00:00",
+          "provider": "Google News RSS",
+          "score": 10.5,
+          "tags": [
+            "Power"
+          ],
+          "tier": "Discovery",
+          "date_display": "Dec 17, 2026",
+          "age_days": 15,
+          "summary": "Louisiana Approves New Power Plants for Meta Data Center Yahoo"
         },
         {
           "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test - The Verge",
@@ -4477,8 +4617,8 @@
           "summary": "Teachers land massive bonuses fueled by Meta data center project Shreveport Times"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -4486,7 +4626,7 @@
         "tone": "easing",
         "confidence": "High",
         "restrictive_points": 1.0,
-        "supportive_points": 4.0,
+        "supportive_points": 5.0,
         "dominant_themes": [
           "Power",
           "Project",
@@ -4514,7 +4654,7 @@
           {
             "title": "Louisiana Approves 7 More Gas Plants for Meta Data Center, Leaving Louisianans to Bear the Consequences - Union of Concerned Scientists",
             "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82dl9DeXhiV01TcF83TWh4dVhnN3ZEZXpLMjBKOHotYUFQZ0JZQVVvdWhtV3c4bEE4LVNTSmtwTGczNkxrT1R6blJhR3h2VF83LVVLbjN6V2Q3REZZelJBOWdhV1NqdHg1RWRVbnZOUk5OY001bEkxVUtHMG9tWlk?oc=5",
-            "date": "2026-12-18T08:00:00+00:00",
+            "date": "2026-12-18T19:10:34+00:00",
             "tier": "Discovery"
           }
         ]
@@ -4525,7 +4665,7 @@
         "confidence": "Low",
         "evidence": []
       },
-      "article_count": 15,
+      "article_count": 17,
       "latest_article_date": "2026-12-31T12:03:54+00:00"
     },
     "Maine": {
@@ -4621,19 +4761,19 @@
           "summary": "Tiny US city fights plans for underwater data center: ‘Greed is insatiable’ The Independent"
         },
         {
-          "title": "A proposal for an undersea data center came to a tiny Maine city. Its residents are saying no - ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRW9rMDRoWVR4ZDJMNGNsTldLVlQzelhiNGV6NzE4TXYwTm1qbTRGdXFIandsRHFNcFFGYTM2M0wxd1BaNHQ3Vi1jclBXMXZlNm9fT2c0MXUyZ29lYjVtYVd6bEJvaW5ET3hoT2lwTm1rQjlycVlPZzhCbWV2MHRIZXNqTnFDY0k1LUdYb0ZoWFdraVMyZ0tGckdaXzNCb2vSAaQBQVVfeXFMUFdlMk9nWEYyZHF6OHpZV21XY3pkaWxzdlcxSE1hamdRdWlRTjFxY0pMaG5WVk5KWjJEQ2t4b3J4UkNRZUxFNk53alBCcVJ6eXFOaDZEbjlxQnYtX0VTVms4aDdYbkFBX0F0MUNsSnY3dDd3ZkdSbDliSlZoNUlWUmQweENsVjFZcG9HWTFpZHlPVU41RGFCT2ZkYkhReDZObFF5WDU?oc=5",
-          "description": "A proposal for an undersea data center came to a tiny Maine city. Its residents are saying no ABC News - Breaking News, Latest News and Videos",
-          "domain": "abcnews.com",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "published_at": "2026-12-30T15:06:56+00:00",
+          "title": "A proposal for an undersea data center came to a tiny Maine city. Its residents are saying no - WHDH",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQamdMcjdYaHpqMzI0Z05SbkRoek5ESnd6dVd5QjBQM2xZRGI5MUoteE1FRFVfcGdmR0dMRUtNZ3NOVVFZXzdKN1dNTjVaa2ZPV0twMDlpdnhtVHdkM1R6RkRkdndhSXo4ZFNmc1FhelJwdE5kTXdPSVBadXNXVVVXblF3ZzVtcnlDNEVZektFNGt2Yml1MHc5Uk5TeDVGSVd4eV9ydkVISGZVNkhTbjJZT3dsVEdrdw?oc=5",
+          "description": "A proposal for an undersea data center came to a tiny Maine city. Its residents are saying no WHDH",
+          "domain": "whdh.com",
+          "publisher": "WHDH",
+          "published_at": "2026-12-30T15:16:07+00:00",
           "provider": "Google News RSS",
           "score": 7.0,
           "tags": [],
           "tier": "Discovery",
           "date_display": "Dec 30, 2026",
           "age_days": 2,
-          "summary": "A proposal for an undersea data center came to a tiny Maine city. Its residents are saying no ABC News - Breaking News, Latest News and Videos"
+          "summary": "A proposal for an undersea data center came to a tiny Maine city. Its residents are saying no WHDH"
         },
         {
           "title": "Proposed data center at former Jay paper mill gains support from local officials - newscentermaine.com",
@@ -4902,8 +5042,8 @@
           "summary": "Maine panel offers regulations for new Maine data centers Maine Public"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -5134,8 +5274,8 @@
           "summary": "Maryland isn’t charging data centers certain taxes. It could cost the state billions. Maryland Matters"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -5168,7 +5308,7 @@
           "description": "Massachusetts Will Require New Data Centers to Use Clean Energy EnergyNow.com",
           "domain": "energynow.com",
           "publisher": "EnergyNow.com",
-          "published_at": "2026-12-31T15:03:03+00:00",
+          "published_at": "2026-12-31T18:19:10+00:00",
           "provider": "Google News RSS",
           "score": 7.0,
           "tags": [],
@@ -5176,21 +5316,6 @@
           "date_display": "Dec 31, 2026",
           "age_days": 1,
           "summary": "Massachusetts Will Require New Data Centers to Use Clean Energy EnergyNow.com"
-        },
-        {
-          "title": "Kraft Group Contemplates Abandoning Proposed $16 Billion Sutton Data Center in Massachusetts - Construction Review",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMUs1eEk0bGV5dmxKcWstZndoYWJDMjZpSG9wVXI5MklQaEtFaFVUWUZZbGV3eGVYQkkxTlZNY2otb2NCcFpYZ1BlMHl5YVktU2o2bF9WRTE2R3dCenlUZXJDSDJCOWdWX1piR0FiWHRBcGN1Z2M2VFpIRXBONEl1Z0l2NkYwVVAwSE9Ed3A2cXVmYjB2TldKS3ZiQ0pJejNfNks4Y241OWRJazFuc2F1MjlyT1ExbG50dlpBUnFreXFFWlphb2dTdA?oc=5",
-          "description": "Kraft Group Contemplates Abandoning Proposed $16 Billion Sutton Data Center in Massachusetts Construction Review",
-          "domain": "constructionreviewonline.com",
-          "publisher": "Construction Review",
-          "published_at": "2026-12-23T16:41:25+00:00",
-          "provider": "Google News RSS",
-          "score": 7.0,
-          "tags": [],
-          "tier": "Discovery",
-          "date_display": "Dec 23, 2026",
-          "age_days": 9,
-          "summary": "Kraft Group Contemplates Abandoning Proposed $16 Billion Sutton Data Center in Massachusetts Construction Review"
         },
         {
           "title": "Marlborough Data Center Moratorium Proposal Advances - Hoodline",
@@ -5244,8 +5369,8 @@
           "summary": "Massachusetts has some of the nation's priciest power — and a $16 billion data center proposal backed by NFL owner Yahoo"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -5279,8 +5404,8 @@
         "confidence": "Low",
         "evidence": []
       },
-      "article_count": 5,
-      "latest_article_date": "2026-12-31T15:03:03+00:00"
+      "article_count": 4,
+      "latest_article_date": "2026-12-31T18:19:10+00:00"
     },
     "Michigan": {
       "articles": [
@@ -5382,6 +5507,23 @@
           "date_display": "Dec 30, 2026",
           "age_days": 2,
           "summary": "Why a woman fighting a tax break for Oracle, OpenAI data center sued Saline Township MLive.com"
+        },
+        {
+          "title": "Judge pauses tax break for $43B Oracle-OpenAI data center in Michigan - MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRHY1YjNyZ0ZPQ0ZOaTFJTHFTbnkxSEZUdjZzaTdJeFhaT2gzT3lrVkd6akRxcnBxN0JKVG9kdm1BMkpkOHIwb1RLMklCWHk5Rkl3WWxhZzVXRDVCcU5CRVQ0U3RoMEdmY0ltWXN2QkRFbDJsWGg4ODRJNEVDRnc5NUIyazNSdFBwcDdyY1F6ek41OTA?oc=5",
+          "description": "Judge pauses tax break for $43B Oracle-OpenAI data center in Michigan MLQ.ai",
+          "domain": "mlq.ai",
+          "publisher": "MLQ.ai",
+          "published_at": "2026-12-30T17:00:50+00:00",
+          "provider": "Google News RSS",
+          "score": 8.5,
+          "tags": [
+            "Economics"
+          ],
+          "tier": "Discovery",
+          "date_display": "Dec 30, 2026",
+          "age_days": 2,
+          "summary": "Judge pauses tax break for $43B Oracle-OpenAI data center in Michigan MLQ.ai"
         },
         {
           "title": "Hyperscale Data gets permit, eyes $100M financing for Michigan data center - StreetInsider",
@@ -5493,8 +5635,8 @@
           "summary": "Construction on massive Google data center can resume, Wayne County says Detroit Free Press"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -5504,8 +5646,8 @@
         "restrictive_points": 0.0,
         "supportive_points": 0.0,
         "dominant_themes": [
-          "Permitting",
           "Economics",
+          "Permitting",
           "Power"
         ],
         "evidence": []
@@ -5516,11 +5658,28 @@
         "confidence": "Low",
         "evidence": []
       },
-      "article_count": 13,
+      "article_count": 14,
       "latest_article_date": "2026-12-31T22:23:52+00:00"
     },
     "Minnesota": {
       "articles": [
+        {
+          "title": "Xcel Energy signs 20-year power deal for hyperscale data center requiring $8B in investment - The Business Journals",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSmNJeTdCNGZmNFFicENpd21xMldUY19waFEyUVpIajVJV2plVDFPYkd5X0NJdHFHY1ctV2VPMVhTMTgzeUIzQ0p2eVl0eUxCUWFaQ0xmdVpQeTBzeVRuVnZMd3JnWExBTmlGT3E4aTJicXlSdFI1RkFkemU4OWF6OUJ3SEJFVjBkRjBleFR5MXFjSmpQOUJmc0c3VlphLS05cmppZg?oc=5",
+          "description": "Xcel Energy signs 20-year power deal for hyperscale data center requiring $8B in investment The Business Journals",
+          "domain": "bizjournals.com",
+          "publisher": "The Business Journals",
+          "published_at": "2026-12-31T17:35:00+00:00",
+          "provider": "Google News RSS",
+          "score": 8.5,
+          "tags": [
+            "Power"
+          ],
+          "tier": "Discovery",
+          "date_display": "Dec 31, 2026",
+          "age_days": 1,
+          "summary": "Xcel Energy signs 20-year power deal for hyperscale data center requiring $8B in investment The Business Journals"
+        },
         {
           "title": "Xcel Energy Lands 20-Year Data Center Power Deal With Unnamed Hyperscaler, $8B Investment - BigGo Finance",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SdGJQZXpUbkdscFFsdDlvcHFwUDhyMmJhR2M3eUIza0NrZF9GcDVsUVpyZDBlOEFHRDBNT0pHWXlfbEFJSVR2ZE5mSmszNnRzejZjeVRwN056YUJuTkJYMXZIa0FQSk1XUEh0UGNiVTN3WUtDd2c?oc=5",
@@ -5653,6 +5812,23 @@
           "summary": "Minnesota Data Center Foes Tried Everything, Came Up Short GovTech"
         },
         {
+          "title": "Cologix gains approval for data center outside Minneapolis, Minnesota - Data Center Dynamics",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGphUkZGQ3ozaFJFTmtoQUY1M3Nyb1Zic0dvSXk3MlVVX3A0UGU0VXBqOXFRdzQtMmlnY3V0RkJONVUyRkstOVRoLVRWV1YtQUUwWXJ3ZlBSaHhxY05wMWZzNngyLU1BVDJQVkptOExfSW9nYUVzZ0JhWVg4YnlKNEY3MmNzbGh4RWRsOURJR1VOUGk2bkdqUU5xd1pqTXhPTksyYkl0RXlZYzd6bURpRWRn?oc=5",
+          "description": "Cologix gains approval for data center outside Minneapolis, Minnesota Data Center Dynamics",
+          "domain": "datacenterdynamics.com",
+          "publisher": "Data Center Dynamics",
+          "published_at": "2026-12-18T12:49:37+00:00",
+          "provider": "Google News RSS",
+          "score": 8.5,
+          "tags": [
+            "Project"
+          ],
+          "tier": "Discovery",
+          "date_display": "Dec 18, 2026",
+          "age_days": 14,
+          "summary": "Cologix gains approval for data center outside Minneapolis, Minnesota Data Center Dynamics"
+        },
+        {
           "title": "Monticello City Council votes to allow hyperscale data center to move forward - MPR News",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQTFiYVItRmk1TkptN3RsbnUxNGVqRXV3Q1Z2T2RGaGp4OTZJbXhKdXJvMDZ4bExCLTdmd3ZHelZoZW4tbkdtRjJKMkxDVHl4aGJISktMOXduVS1USlI0R0QzWFAxVThIY00zdVcyWXhVYndOTG1ZdDBqaXFBNXZXdVkyWWhnN3MzOUVMTmxZcjZvbTg?oc=5",
           "description": "Monticello City Council votes to allow hyperscale data center to move forward MPR News",
@@ -5707,7 +5883,7 @@
           "description": "How Minnesota’s Proposed Data Centers Picked Their Locations GovTech",
           "domain": "govtech.com",
           "publisher": "GovTech",
-          "published_at": "2026-12-17T08:00:00+00:00",
+          "published_at": "2026-12-17T19:15:39+00:00",
           "provider": "Google News RSS",
           "score": 7.0,
           "tags": [],
@@ -5717,8 +5893,8 @@
           "summary": "How Minnesota’s Proposed Data Centers Picked Their Locations GovTech"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -5730,7 +5906,8 @@
         "dominant_themes": [
           "Pause / Ban",
           "Power",
-          "Politics"
+          "Politics",
+          "Project"
         ],
         "evidence": [
           {
@@ -5765,8 +5942,8 @@
         "confidence": "Low",
         "evidence": []
       },
-      "article_count": 12,
-      "latest_article_date": "2026-12-31T17:05:00+00:00"
+      "article_count": 14,
+      "latest_article_date": "2026-12-31T17:35:00+00:00"
     },
     "Mississippi": {
       "articles": [
@@ -5900,11 +6077,11 @@
           "summary": "Amazon to deploy reclaimed wastewater cooling system at up to 1GW Mississippi data center campus Data Center Dynamics"
         },
         {
-          "title": "Mississippi man says data center power plant noise drove him to vote for the first time - The Cool Down",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLURyRXo0THp2bzBEQkRLaXVDSHYxYktpX2RfejlWd3hZZEV3dlk4RWVtRUladm9SdlVKeGVIVm9mVmpydURIWjF4amlNRlFMVUh0ZEthN0Nfc1VzRHBpVE1vZlFTM21nMTRkOFBrai1xQ2dYQzRCSlpkUDAyOXRRbEU4Wm51RV9F?oc=5",
-          "description": "Mississippi man says data center power plant noise drove him to vote for the first time The Cool Down",
-          "domain": "thecooldown.com",
-          "publisher": "The Cool Down",
+          "title": "Mississippi man says data center power plant noise drove him to vote for the first time - Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRlBuSE0xcHBjSS05Rkd3d3pnMnNGNGhaN3REVXpzWG1JNU9wQlQ0YjhRNVhaLUZzZDB5Vm10T0x5Wjd2TXM0TklHZ0lDVTJiWnZteTBmN3dNSHJpNnFqMUliQ01wbllYcDl0TDEyb1Y1Wk9zb0FLWkpRbXJFX3BmZ0VRLVZzTjY2enlBUnN5dw?oc=5",
+          "description": "Mississippi man says data center power plant noise drove him to vote for the first time Yahoo",
+          "domain": "yahoo.com",
+          "publisher": "Yahoo",
           "published_at": "2026-12-18T08:00:00+00:00",
           "provider": "Google News RSS",
           "score": 10.5,
@@ -5914,7 +6091,7 @@
           "tier": "Discovery",
           "date_display": "Dec 18, 2026",
           "age_days": 14,
-          "summary": "Mississippi man says data center power plant noise drove him to vote for the first time The Cool Down"
+          "summary": "Mississippi man says data center power plant noise drove him to vote for the first time Yahoo"
         },
         {
           "title": "As SpaceX’s Data Centers Multiply, Smog Returns to Memphis and North Mississippi - Mississippi Free Press",
@@ -5965,8 +6142,8 @@
           "summary": "CDM Smith and Amazon Advance Plans to Power Mississippi Data Center Cooling with 100% Reclaimed Water Yahoo Finance"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -6113,8 +6290,8 @@
           "summary": "Missouri Bill Would Scrap Grocery Tax, Use Data Center Break Repeal to Help Offset Cost Hoodline"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -6223,8 +6400,8 @@
           "summary": "Briefs: Data center ban; Transgender bathroom ban overturned; Poplar pharmacy closes Montana Public Radio"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -6315,8 +6492,8 @@
           "summary": "Gage County planning commission continues data center work Omaha World-Herald"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -6352,7 +6529,7 @@
       "articles": [
         {
           "title": "Nevada regulators approve NV Energy expansion amid data center boom - Las Vegas Review-Journal",
-          "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxOVDlGcUFPbFdtUFRQa0RoZG1TZ2FtSC1ncXh4RURnbUxQNzh1dk5CMVMyYjAwY3FIVFZET3pibGRNSFpZTmQtSkRKRXprT0ZNWV84SDQwd3pIYUI3ek5WbWJfUXh4d3pjaTZvZDE5UThYRk9lcEhMSFZacVBkTnJadjRhSnlMYm02ZTJ5c1ZiX1paRlVJVkpuenFPc2Zsd0lrYjJHUkR5LXdFUjI2eTBsd01rZ0ZEdzU3bVZjRE45eldrc2ExUG9LRm5Ka3pPUEk3ZHZSU0tfLThlNzdkNG1HZTFLdTRUZHZveWQ3eGV4R1p1Yl9lZWtFb1hRdzFVZVdVR1ZKbjZEYk4yUXhEMEU4UDRvUWwtZzV2U0hnMk55TFpIc1JFaHJnMXpZV2N4bkhkakhVVk9fazRBek9lTlZSSGpoQ01mOHVCcmtkXy1PVE5hcWR4VXV4WjlRcnNpemFlQ2p6ZHRWdTlxUTMwNnhHUG1DMFVyeTZZb1h5X0dfMzYycm5OMm1YYXBBUUtnRzI4cWZtT19oSzE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxPM3ZUMmZkU1FGZDdpVEcteks5T2Y3X3VlTWdlTmV2bmc3RXo1clBkM2ZodjBib3prVTJuUElIdFczLVJGMU1RaEZIVU1uZHBJSGdyakdpTkhUcGhtRGdBbllLb3JsZmV1dWE4dFc0bHVncFptZTk1UHIyRFdNZUNDNU9RX3RCUUhkdDZxbzJDQjdMZFg5U0pnWUJJckZwZWlCcnlhZ1V6Tm9oRjhFcjA3b3ViUEZPYllwNkhMZ2FXTk1nRTc1dFVDWWktbTlxV3NCUTYwcTgxU0tkWXhFM0NHMjNfS1NZLU4xR3ZGSGRNQ3hxOFFvRzJtdkxCMmxIMjRXcUt6X3ZPMGJyb3RZR19GSThUQnFyVmV5RVpaQ3ZNTTAycGtZalZBRjlzTmRnUGZrYl9yRkJWVE5sdFdBUU94Z1VrZ1NveC11OW5USjQ4U0JxRVp4TVNEUGVOVzJEdEFxOUY1bE1lZGlMZ1dNYmpZWGE4YWxKRlJVaTRUT2dIYUJZa2ZjZzBJVQ?oc=5",
           "description": "Nevada regulators approve NV Energy expansion amid data center boom Las Vegas Review-Journal",
           "domain": "reviewjournal.com",
           "publisher": "Las Vegas Review-Journal",
@@ -6563,8 +6740,8 @@
           "summary": "Ford’s Cabinet appointments, Nevada data center demands and EPA archive closure Nevada Public Radio"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -6582,7 +6759,7 @@
         "evidence": [
           {
             "title": "Nevada regulators approve NV Energy expansion amid data center boom - Las Vegas Review-Journal",
-            "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxOVDlGcUFPbFdtUFRQa0RoZG1TZ2FtSC1ncXh4RURnbUxQNzh1dk5CMVMyYjAwY3FIVFZET3pibGRNSFpZTmQtSkRKRXprT0ZNWV84SDQwd3pIYUI3ek5WbWJfUXh4d3pjaTZvZDE5UThYRk9lcEhMSFZacVBkTnJadjRhSnlMYm02ZTJ5c1ZiX1paRlVJVkpuenFPc2Zsd0lrYjJHUkR5LXdFUjI2eTBsd01rZ0ZEdzU3bVZjRE45eldrc2ExUG9LRm5Ka3pPUEk3ZHZSU0tfLThlNzdkNG1HZTFLdTRUZHZveWQ3eGV4R1p1Yl9lZWtFb1hRdzFVZVdVR1ZKbjZEYk4yUXhEMEU4UDRvUWwtZzV2U0hnMk55TFpIc1JFaHJnMXpZV2N4bkhkakhVVk9fazRBek9lTlZSSGpoQ01mOHVCcmtkXy1PVE5hcWR4VXV4WjlRcnNpemFlQ2p6ZHRWdTlxUTMwNnhHUG1DMFVyeTZZb1h5X0dfMzYycm5OMm1YYXBBUUtnRzI4cWZtT19oSzE?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxPM3ZUMmZkU1FGZDdpVEcteks5T2Y3X3VlTWdlTmV2bmc3RXo1clBkM2ZodjBib3prVTJuUElIdFczLVJGMU1RaEZIVU1uZHBJSGdyakdpTkhUcGhtRGdBbllLb3JsZmV1dWE4dFc0bHVncFptZTk1UHIyRFdNZUNDNU9RX3RCUUhkdDZxbzJDQjdMZFg5U0pnWUJJckZwZWlCcnlhZ1V6Tm9oRjhFcjA3b3ViUEZPYllwNkhMZ2FXTk1nRTc1dFVDWWktbTlxV3NCUTYwcTgxU0tkWXhFM0NHMjNfS1NZLU4xR3ZGSGRNQ3hxOFFvRzJtdkxCMmxIMjRXcUt6X3ZPMGJyb3RZR19GSThUQnFyVmV5RVpaQ3ZNTTAycGtZalZBRjlzTmRnUGZrYl9yRkJWVE5sdFdBUU94Z1VrZ1NveC11OW5USjQ4U0JxRVp4TVNEUGVOVzJEdEFxOUY1bE1lZGlMZ1dNYmpZWGE4YWxKRlJVaTRUT2dIYUJZa2ZjZzBJVQ?oc=5",
             "date": "2026-12-31T23:05:00+00:00",
             "tier": "Discovery"
           },
@@ -6683,8 +6860,8 @@
           "summary": "Ohio regulators OK two new data center tariffs News From The States"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -6983,8 +7160,8 @@
           "summary": "Microsoft data centers in New Jersey and France face lawsuits Data Center Dynamics"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -7047,23 +7224,6 @@
           "date_display": "Jan 01, 2027",
           "age_days": 0,
           "summary": "New Mexico Supreme Court freezes transactions around Lea County Data Center newswest9.com"
-        },
-        {
-          "title": "New Mexico Supreme Court freezes transactions around Lea County Data Center - Yahoo",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdDlvVnBudUYwWUJQRVZOeEVVSnhfX1UtcWt5dzVRXzRRb0o0aGdLQkl5djNibmlKdms4ZkVnSTJINDRHUWlkX0NleENSVDhYeUZ6U0lyNFlsQUlPcDlmaFRlbENlT3RjSEZsZ2MwUExlZEF1OF9yekRZVGw1RkFidlVpUEJxS1ZQMzJLbmZwSHNYRW5IZnJmSE5zQVRCdk5JRjNR?oc=5",
-          "description": "New Mexico Supreme Court freezes transactions around Lea County Data Center Yahoo",
-          "domain": "yahoo.com",
-          "publisher": "Yahoo",
-          "published_at": "2026-12-31T21:41:33+00:00",
-          "provider": "Google News RSS",
-          "score": 10.5,
-          "tags": [
-            "Litigation"
-          ],
-          "tier": "Discovery",
-          "date_display": "Dec 31, 2026",
-          "age_days": 1,
-          "summary": "New Mexico Supreme Court freezes transactions around Lea County Data Center Yahoo"
         },
         {
           "title": "Data centers and community pushback in New Mexico: top stories of 2026 - Source New Mexico",
@@ -7444,17 +7604,32 @@
           "date_display": "Dec 21, 2026",
           "age_days": 11,
           "summary": "New Mexico Sues Google and Lea County Over $135 Billion Data Center Deal Law Commentary"
+        },
+        {
+          "title": "Google data center vote violated state law, New Mexico AG says - Courthouse News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaGR3NkVYSjc5allHaGp4cHc3MDllMUJtZTRtVEREUzdLcnRab0IxQWxMamkxeDZfcVhybTdaWVlzaGpZVS1ENk13VnoyREZIQWZHa1NQMGR6cWJfQVUtQ2lRdEpIcnd0NDRUTnlsaXJGQXdCUVFfWDMwejBBVFRTdDNtUGQ0V054Mkd0aWFFbFM1TENxMUJZ?oc=5",
+          "description": "Google data center vote violated state law, New Mexico AG says Courthouse News",
+          "domain": "courthousenews.com",
+          "publisher": "Courthouse News",
+          "published_at": "2026-12-18T23:55:15+00:00",
+          "provider": "Google News RSS",
+          "score": 7.0,
+          "tags": [],
+          "tier": "Discovery",
+          "date_display": "Dec 18, 2026",
+          "age_days": 14,
+          "summary": "Google data center vote violated state law, New Mexico AG says Courthouse News"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
         "direction": "Friction rising",
         "tone": "rising",
         "confidence": "High",
-        "restrictive_points": 26.0,
+        "restrictive_points": 25.0,
         "supportive_points": 1.0,
         "dominant_themes": [
           "Litigation",
@@ -7470,12 +7645,6 @@
             "tier": "Discovery"
           },
           {
-            "title": "New Mexico Supreme Court freezes transactions around Lea County Data Center - Yahoo",
-            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdDlvVnBudUYwWUJQRVZOeEVVSnhfX1UtcWt5dzVRXzRRb0o0aGdLQkl5djNibmlKdms4ZkVnSTJINDRHUWlkX0NleENSVDhYeUZ6U0lyNFlsQUlPcDlmaFRlbENlT3RjSEZsZ2MwUExlZEF1OF9yekRZVGw1RkFidlVpUEJxS1ZQMzJLbmZwSHNYRW5IZnJmSE5zQVRCdk5JRjNR?oc=5",
-            "date": "2026-12-31T21:41:33+00:00",
-            "tier": "Discovery"
-          },
-          {
             "title": "New Mexico Supreme Court intervenes in massive Google data center project - Oklahoma Energy Today",
             "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeENmbDc4em5VWG9LYm9LdVI1dGdTV2xtdmNLOG1ld1Q3enhFeGFncUNmSk52Z1E3WlBYMFd2Ujd6TFV0ZHgtaDQxNWRFZDRBd1lVT1lpX29uUTR1SU1hazVtVzhaMDFBZ0cwc3g1WDRYRDZ2M1dQYlNtd1dWNmZGNFp2eTZMWjJfaFlKSjhIUnR3TTdZLTVoNVZZZURJS2VtYXZGd2FsVU9KZG1T?oc=5",
             "date": "2026-12-30T20:25:25+00:00",
@@ -7485,6 +7654,12 @@
             "title": "New Mexico Court Freezes $135B Google Data Center Bond Deal - Gadget Review",
             "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZEp4cVo2emRSWTdVNFhXMjQyWTY4cVdwTGx4Y3NHS3dzMTBybXlvMjBxU202RVAwYTEyR1hmMlNZZ19BUktYOHgyU2xfcENrY1RqRF9HUWxON050X0h3bDl6b0pFRnk0MUREbXQ2UFdhVDB3OUZPOHhpakZ0VDE2bHZRdERVZkhHWllRZjFFbXM?oc=5",
             "date": "2026-12-30T18:34:11+00:00",
+            "tier": "Discovery"
+          },
+          {
+            "title": "NM Supreme Court allows pause in Lea County Data Center project - 96.3 KKOB",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORjVxWTJqWEhoUjhXT0V3OGNzM3dkdl92WHFvcHFTSXZxSVo4bXprVFNnWUZITnI5a09kekxxYnljOU1DcTg3ZjZZN19KRGRid1J5SEdzT09WZlJKVFMtR1FMeFhmallHQ1MxcDR5RWEtVE5lMDNTNm9BTXBKODlJVDctTWVjTU9iVDl1QXc5Q1ZlZktDNUZjbkhFb0NwTE5Ob2xIQ0l6cGM?oc=5",
+            "date": "2026-12-30T17:43:44+00:00",
             "tier": "Discovery"
           }
         ]
@@ -7635,6 +7810,23 @@
           "summary": "Data Center Moratoriums (2026) — Which States Are Restricting Data Centers? Electric Choice"
         },
         {
+          "title": "New York Signs “the Nation’s Strongest Safeguards” Against Data Centers. Big Tech’s Power Bill Just Got Bigger - TIKR.com",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOd1hqcXZPaWl1Z2w1YWZlRGhGN1RfS0ZIM3lHMlcwTHRWUmNTcnlOSXU3SFJ5M2Q1d3dVSXMyWU1MLWJMWllEcm1Xc3JkR3g2U09FM1dlclRmdzlWUzdhbHpjVEJyX2E3d1dpRXNSdDZHRDBIZEZ1TFJCTlBBaWRSNHJjN3BKRXBiWDlJR0todzF6aUd4YXpxTE1HSnhjSGpLSUttYjR3MXhhMnpuajJENDk0ZjVRTzZaZU1VTXliMHlLRG4xbXc2ZUJmZw?oc=5",
+          "description": "New York Signs “the Nation’s Strongest Safeguards” Against Data Centers. Big Tech’s Power Bill Just Got Bigger TIKR.com",
+          "domain": "tikr.com",
+          "publisher": "TIKR.com",
+          "published_at": "2026-12-29T20:04:23+00:00",
+          "provider": "Google News RSS",
+          "score": 10.5,
+          "tags": [
+            "Power"
+          ],
+          "tier": "Discovery",
+          "date_display": "Dec 29, 2026",
+          "age_days": 3,
+          "summary": "New York Signs “the Nation’s Strongest Safeguards” Against Data Centers. Big Tech’s Power Bill Just Got Bigger TIKR.com"
+        },
+        {
           "title": "Supreme Court Begins New Year With Assessment of Charges to Data Center Developers - Court News Ohio (.gov)",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbk1zLUlneUx6X19Da3AxLWxySjRicVRjdWJYLU00NUJyNGJHQ0RzY1R5T0p2MGJxZ0J5clJUeDlha1NubjUxNHFIY2Y1Wlo0QjRGN09VN1FtUThFVXVMbFUyMDFnTTA0UE90M011YmVYZ1o2UkxlbXlIT0NsRHpnNFF2NA?oc=5",
           "description": "Supreme Court Begins New Year With Assessment of Charges to Data Center Developers Court News Ohio (.gov)",
@@ -7669,27 +7861,12 @@
           "summary": "New York enacts strictest US data center limits, moratorium runs to 2027 Dealroom"
         },
         {
-          "title": "New York Data Center Law Awaits Key Amendments as PJM Faces Capacity Shortfall - Windows Forum",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcWZpR29KMWptYWlzM1RRZGdzbThBOHpvLWpKaDE3SGt5RDNIT1RWdjhHQy1ueWptd2lXSXA0Y3hOZEtZRkFnV05hZ0syT0JRVmplcHdrdjNYUlgwak01RFA3V1d3Y3BfczZxYV8teVlFZG1nVGZEMnhBYkJJeWFvMGFIOHZJVzMzd1FYLVRYOW9ROFRuNXZDdUhRbnhuS1ExN3k5ekdyX2c5SWlwUVZ0aHh1NExoR1E?oc=5",
-          "description": "New York Data Center Law Awaits Key Amendments as PJM Faces Capacity Shortfall Windows Forum",
-          "domain": "windowsforum.com",
-          "publisher": "Windows Forum",
-          "published_at": "2026-12-29T16:35:51+00:00",
-          "provider": "Google News RSS",
-          "score": 7.0,
-          "tags": [],
-          "tier": "Discovery",
-          "date_display": "Dec 29, 2026",
-          "age_days": 3,
-          "summary": "New York Data Center Law Awaits Key Amendments as PJM Faces Capacity Shortfall Windows Forum"
-        },
-        {
           "title": "New York Executive Order Pauses Discretionary Data Center Permitting Pending Environmental Review And Grid Cost Mitigation Framework - Legal 500",
           "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOT0x0cDlxN0JjWXhiT0JyNEpEWFN2YWtJdTVGblB1U0syOFZMaFd6QzRpTFY2NU9CdWFyN2huZDQtN1g3aWVYUC1PTlVNWW91ZW9hWHRDdDBSS0U0cmgxNXBsdXk1N1hoMXRVN2trdEpoN1VFYTZzN0ktckJQZHBsTWl6dlJCUkJXZUhwRldTcmlNOW85MHJIT211UWhrMkF6NWNVZHE3a2o1cUxTN2w0S0MzYVNFRlcwQ3JLS09RZFVEN251dW5rSUg3WTNRNEt1akJoRkdoeHNqVGVFTXFEak9oR1p4V0VDMVdyaEEySWxwcVFiTmRBN2djSmp4ZlJUQUlva2lrWHRxdGlncDA3SUJJZU5fSTQ0UGJqekNvYVBrdw?oc=5",
           "description": "New York Executive Order Pauses Discretionary Data Center Permitting Pending Environmental Review And Grid Cost Mitigation Framework Legal 500",
           "domain": "legal500.com",
           "publisher": "Legal 500",
-          "published_at": "2026-12-29T07:04:25+00:00",
+          "published_at": "2026-12-29T07:04:26+00:00",
           "provider": "Google News RSS",
           "score": 12.0,
           "tags": [
@@ -7821,6 +7998,23 @@
           "summary": "Hochul signs law to extend data center ban, shift costs to developers Crain's New York Business"
         },
         {
+          "title": "Hochul signs law extending New York's hyperscale data center pause - MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaDVmbHl2Z3dIaUY5X1g1dGhEQUxSZ3ZHTDlKNlBtRDRzWm13UUx0Sm5DY0I1UFRWajFjUk9KSkZrSFEtTll2aTBOMHFaOFdLVjVPdTRrX1hReEZUaFpvWlBpYVRMQjJ6NmFTbXlNZWFuZ19ycGRfVWk2dEdTMEJqbElGOU1XWjAzTjNaNEpuaw?oc=5",
+          "description": "Hochul signs law extending New York's hyperscale data center pause MLQ.ai",
+          "domain": "mlq.ai",
+          "publisher": "MLQ.ai",
+          "published_at": "2026-12-24T17:59:22+00:00",
+          "provider": "Google News RSS",
+          "score": 8.5,
+          "tags": [
+            "Pause / Ban"
+          ],
+          "tier": "Discovery",
+          "date_display": "Dec 24, 2026",
+          "age_days": 8,
+          "summary": "Hochul signs law extending New York's hyperscale data center pause MLQ.ai"
+        },
+        {
           "title": "Hochul approves data center ban with last-minute bill signing - The Real Deal",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb1dVdHUzNndndDM1c1lUMVpaYndsR0NhWkpCTm9UakxsaUhFbDRmQWlpTUZNV0pYQVdnYkdqUjBTSWlITWtjbndQRWVXck9rcXhiNjZSd01yQnlvRTJNbUR1YTVrWnMxM2NNbktEWE03dFNXX3BvMVdtT2Q2S3NZaUtocjJvZ0dKQmNIQU5PNkxWb3VxazhOOE1GSQ?oc=5",
           "description": "Hochul approves data center ban with last-minute bill signing The Real Deal",
@@ -7870,47 +8064,32 @@
           "summary": "NY Gov. Hochul signs new data center protections into law ABC7 New York"
         },
         {
-          "title": "New York enacts data center law requiring renewable power, community payments - Washington Times",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNXFCdVo1N25TX0VhS05mdzJoczVyMHI4MGt0S1FkNEtrejRhWjZJRlk1VnRVOGRqSml2T0VRMmdjakFkbWtEOVEzbXY5THlzUFN1X0IyTERXcXFvbHpwckxRX0xnMnZNcDJaQVU0bVgycktXY0FEUUxyTnBacWVtZjJuRTRxVUlOWnJBb29WZjNzWlNLMFBvREgxLWJDS05NYVg2ZTJodHI3c0ZqZWlFZ1pjR2dBOFF2?oc=5",
-          "description": "New York enacts data center law requiring renewable power, community payments Washington Times",
-          "domain": "washingtontimes.com",
-          "publisher": "Washington Times",
-          "published_at": "2026-12-24T15:04:28+00:00",
+          "title": "New York Data Center Moratorium: No Kathy Hochul Signature or Veto Reported at Deadline - Tech Times",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY1V4SnhfNmZVaUFZb0NGbFA5RmpEWVJJam5pMl9KSGl0RzFkSmZXQWhXeV9ScGZUWEZqR1VEX1Mwcm42SXZ2anJXSWFtQk9sTEVHUnJpTWVuZUg3RUlGeFpZRG1KQlFacUY3bjdTZ3NNMWl3VDBwZmx1anV1U3FVcHJrbm4zX2xudnZsQ2Nyc1V2Y0tRRmFVOWw0SEx5MUJhaktGMngzcEFrQlJvNExtZHhxTHVxZ09wZGhtRE04MV9hTUFHUC1Lb1h3SlJsUjVM?oc=5",
+          "description": "New York Data Center Moratorium: No Kathy Hochul Signature or Veto Reported at Deadline Tech Times",
+          "domain": "techtimes.com",
+          "publisher": "Tech Times",
+          "published_at": "2026-12-24T15:05:32+00:00",
           "provider": "Google News RSS",
           "score": 10.5,
           "tags": [
-            "Power"
+            "Pause / Ban"
           ],
           "tier": "Discovery",
           "date_display": "Dec 24, 2026",
           "age_days": 8,
-          "summary": "New York enacts data center law requiring renewable power, community payments Washington Times"
-        },
-        {
-          "title": "Hochul signs new data center protections into law in New York - Spectrum News",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcC0yMWl0a1p4eGU4Ml9pek9jRXZrVlNuSVZNUWRhX2Q2d0ZSSUQtSnBkdWJtNlUtNGJ3VjRIYWdONEFjYTczV3YyWjQtMl9YQzl1MHpzczBEemVSN1BsUkJVaDRaQ19kVFBkZkNRcW5qMUFKWXRmd0RCMUxXbTRza1Q5NmROTmxQYkdSOW01RXZwb0Ffb0NsR2U4Mm5aSzZfcVNmTG5kNklSakluclFLTXdsaU9UWlRPV1VYY3BxUQ?oc=5",
-          "description": "Hochul signs new data center protections into law in New York Spectrum News",
-          "domain": "spectrumlocalnews.com",
-          "publisher": "Spectrum News",
-          "published_at": "2026-12-24T14:24:00+00:00",
-          "provider": "Google News RSS",
-          "score": 7.0,
-          "tags": [],
-          "tier": "Discovery",
-          "date_display": "Dec 24, 2026",
-          "age_days": 8,
-          "summary": "Hochul signs new data center protections into law in New York Spectrum News"
+          "summary": "New York Data Center Moratorium: No Kathy Hochul Signature or Veto Reported at Deadline Tech Times"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
         "direction": "Friction rising",
         "tone": "rising",
         "confidence": "High",
-        "restrictive_points": 11.5,
+        "restrictive_points": 13.5,
         "supportive_points": 1.0,
         "dominant_themes": [
           "Pause / Ban",
@@ -7993,8 +8172,8 @@
           "summary": "Another data center lawsuit Business North Carolina"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -8159,6 +8338,21 @@
           "summary": "North Dakota approves Applied Digital-funded $12 million substation and $249 million battery near proposed Geronimo data center Blockspace Media"
         },
         {
+          "title": "Beltrami County weighs data center impacts, despite no current proposal - Bemidji Pioneer",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcVlsWXA0SDBOX0lYTjl5TUlhTzB4Y3YtN3FvYXJHa3Z6VHVMUmZkVmltUE55Tng3ZWN3dHRsRFc4Y3RaQldneTgwY09kbzBwSnJjZlgyamY0VTZGcFdoWGg3djFpMUVDc1lKU1hiTVluT01BdnFOUDR4R2Zqd25xbTE5UV9KRTF6U3JCVGl6RXkzaHdxcEtLcXFyRUFRaU8tYjMxeThNWXlNYWVhT25MTWJ3?oc=5",
+          "description": "Beltrami County weighs data center impacts, despite no current proposal Bemidji Pioneer",
+          "domain": "bemidjipioneer.com",
+          "publisher": "Bemidji Pioneer",
+          "published_at": "2026-12-18T15:00:00+00:00",
+          "provider": "Google News RSS",
+          "score": 7.0,
+          "tags": [],
+          "tier": "Discovery",
+          "date_display": "Dec 18, 2026",
+          "age_days": 14,
+          "summary": "Beltrami County weighs data center impacts, despite no current proposal Bemidji Pioneer"
+        },
+        {
           "title": "North Dakota approves battery storage, wind farm, grid upgrade for data center - North Dakota Monitor",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdVJ0QmhGb2F3N2ZXMGtjd1BucExxMWNVNkFRZHZpN0xnNERvVjQwLTY0YldXUjJoVHJsM2hGc0pYTTRVU21JQXFKMTVzRHRwSVp6OUg3SUZ2MzdEMEdvMzBKdjJFZ1A1eWhsS2p6MjJtN2wwZzRtRUdjc0oxWEVyMXRUYi1Ec0c5Q21ZT295S040N1lqY2t5OWJSbU0tdHY1WlhhbHRzRWtkXzZvT3J0ZDhXSUUyUHZCOUtR?oc=5",
           "description": "North Dakota approves battery storage, wind farm, grid upgrade for data center North Dakota Monitor",
@@ -8174,25 +8368,10 @@
           "date_display": "Dec 18, 2026",
           "age_days": 14,
           "summary": "North Dakota approves battery storage, wind farm, grid upgrade for data center North Dakota Monitor"
-        },
-        {
-          "title": "Beltrami County weighs data center impacts, despite no current proposal - Bemidji Pioneer",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcVlsWXA0SDBOX0lYTjl5TUlhTzB4Y3YtN3FvYXJHa3Z6VHVMUmZkVmltUE55Tng3ZWN3dHRsRFc4Y3RaQldneTgwY09kbzBwSnJjZlgyamY0VTZGcFdoWGg3djFpMUVDc1lKU1hiTVluT01BdnFOUDR4R2Zqd25xbTE5UV9KRTF6U3JCVGl6RXkzaHdxcEtLcXFyRUFRaU8tYjMxeThNWXlNYWVhT25MTWJ3?oc=5",
-          "description": "Beltrami County weighs data center impacts, despite no current proposal Bemidji Pioneer",
-          "domain": "bemidjipioneer.com",
-          "publisher": "Bemidji Pioneer",
-          "published_at": "2026-12-18T08:00:00+00:00",
-          "provider": "Google News RSS",
-          "score": 7.0,
-          "tags": [],
-          "tier": "Discovery",
-          "date_display": "Dec 18, 2026",
-          "age_days": 14,
-          "summary": "Beltrami County weighs data center impacts, despite no current proposal Bemidji Pioneer"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -8296,6 +8475,23 @@
           "summary": "Ohio HB 176 Data Center Law: What DeWine Signed (2027) explainx.ai"
         },
         {
+          "title": "DeWine signs data center, teen driver bills in final days as Ohio governor - WTAP",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVVFiXzJUQUhZdlNuT3pqaXpsVXdjckF2eUFuZVlzcnI4dk9nb0NGb1A3M2VDSUo1QklQOVV2WVhmOHpxWXZJWE5XeTEzUlRNNmNVdWZRaURSR1JuanYyOW5uUFNfaV9jVFBMS2JWM3hBeS12SlR6R240U3NfNldFYlhVbk5IbFVoTVNsOUtOZXF0cDZmNXo0SEJ4WTZOUFdvMkHSAbYBQVVfeXFMTlEyYUVLc2stR2NzWVNVemx2ZWw3dDlxRC1BM0NpTnlKVS04aWJoR2w1VXY1enhxU1BnMjRiemEtZWRhRGttQ1dFSFROalEzMG5IZUFMQkZ1VE9SWnBNYnR5LWxIN2EzUFI2TndKRFN3aVMtM0tYXzlfLUZlQlBwM0hkZGdVek9CRERuMVFfTXBReU9KYTBrSzE4UzRZaWdhQ2FXN2lLeEdtNXdpLWo3OVhZU3ZCdnc?oc=5",
+          "description": "DeWine signs data center, teen driver bills in final days as Ohio governor WTAP",
+          "domain": "wtap.com",
+          "publisher": "WTAP",
+          "published_at": "2026-12-31T23:34:00+00:00",
+          "provider": "Google News RSS",
+          "score": 8.5,
+          "tags": [
+            "Politics"
+          ],
+          "tier": "Discovery",
+          "date_display": "Dec 31, 2026",
+          "age_days": 1,
+          "summary": "DeWine signs data center, teen driver bills in final days as Ohio governor WTAP"
+        },
+        {
           "title": "DeWine Signs Data Center Law Requiring Operators to Cover Their Own Power Costs - NewsBreak: Local News & Alerts",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTXpraE14alc3WFVVNW52UE5jZ3Bhc0Q5WUVvMzZoeEg4N2FWWHVxQk9RSmhyU1RHUVFfazdkMEo0NVNHTDR6VjVycWxIYlR4WkZOSFkyTWtHTlBuNFJJTDRLOEJjbzNiV3VqWklEaXdKMllkRDFZdmNTVDZ6VXlxdnFCSjFoZ1NNT24zUUY2VlpoTFotUFc0R19RNW9xRXlDSkxhZUhYSnZMWmxUZUNYMkxEckkzckltOHZRczNvd2oyUWJ0ZVZHRU95R2NXSkVHQVZCemJKWkx1bTh5?oc=5",
           "description": "DeWine Signs Data Center Law Requiring Operators to Cover Their Own Power Costs NewsBreak: Local News & Alerts",
@@ -8346,6 +8542,36 @@
           "summary": "Ohio Governor Cuts Sales Tax Exemption Cap for Future Data Centers by Half TradingView"
         },
         {
+          "title": "DeWine OKs major data center law. What it means for Ohioans, Big Tech - The Columbus Dispatch",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYlVhcldkVWYzNmtSZzVvRWNpZVZwMG9mTmJEYVE3N1I2YU9qbUxqR2p2Ml9xTFAtQUNCRy1ZQnAtSWpscEFDYU9CbDdKVGxwQnBDekR3cEdfbURyX3ZMMXI5SmQ3cjVNd2dkZHhEaExZYTBNQ3Q2S1d5NWtubXNXVVU1VHRwc2NWUnBhYWlNTC15dHZlQ0V3QTdjZ2xNXzQ2cHFsVEVBdzhJSTdmYS0zZXNWRi1uTXV5OERsWmFqNHRhTFdndEZ6d0FrV2J4N1VMWWNj?oc=5",
+          "description": "DeWine OKs major data center law. What it means for Ohioans, Big Tech The Columbus Dispatch",
+          "domain": "dispatch.com",
+          "publisher": "The Columbus Dispatch",
+          "published_at": "2026-12-31T22:22:00+00:00",
+          "provider": "Google News RSS",
+          "score": 7.0,
+          "tags": [],
+          "tier": "Discovery",
+          "date_display": "Dec 31, 2026",
+          "age_days": 1,
+          "summary": "DeWine OKs major data center law. What it means for Ohioans, Big Tech The Columbus Dispatch"
+        },
+        {
+          "title": "Ohio Gov. DeWine signs major data center regulations - FOX 8 News",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Md3pzckd1X2hEYy11YnJjOUEweXR3LW81OEhjOTdaNW9fUms5a1hqdTh6SEdpNHJMZUVsR1BESE9VaG9ETHg0UGJIc2QyTDJXYndWTHZQcUlZVkFWeHFnSjc4eWZucXlTa3R1X2hHZllZTUFpUnczY2xpWDR1Y0XSAYQBQVVfeXFMT1YwR1ZXRndER0Q2a2N6SWFVWGJJN013ZTgzQ2xVVDEtRjd2U0lRRTY5X2RhaDJYdDB2bjBCemQyMmt5bmt3TTFvQ2s4TTRrN19MRzAzLXF1WGRyVkp6MGlqbndJSnZUUVc0dE1KQlB1dGt5aS1mNjZwTmU2MTVQbkYzb2tN?oc=5",
+          "description": "Ohio Gov. DeWine signs major data center regulations FOX 8 News",
+          "domain": "fox8.com",
+          "publisher": "FOX 8 News",
+          "published_at": "2026-12-31T21:44:45+00:00",
+          "provider": "Google News RSS",
+          "score": 7.0,
+          "tags": [],
+          "tier": "Discovery",
+          "date_display": "Dec 31, 2026",
+          "age_days": 1,
+          "summary": "Ohio Gov. DeWine signs major data center regulations FOX 8 News"
+        },
+        {
           "title": "Ohio Governor Halves Data Center Sales Tax Exemption After Pause - Bloomberg Law News",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcjlZLVZGTzBRTlltYWFaWDE5R2VSRE1LRU51REZIem9FRjdMS2xOUDdfQVpzcXlLNm00c19LM1FKZ3A5X09vOHZhRUFlYTV6NzA1WXlEdGM5aFFTVzB6cmtWOE9ocDB3alczMEdVdjgyZ2NfZG5FdU1QR1VtajlYMWhYU29qQ1c0SkhhNjBkUWtpLWtlOE1zdlA2N1daeU9Rd216UjNsYTY5dWU0ZVA4S3FMT3pNVXo4cmc?oc=5",
           "description": "Ohio Governor Halves Data Center Sales Tax Exemption After Pause Bloomberg Law News",
@@ -8365,21 +8591,6 @@
           "summary": "Ohio Governor Halves Data Center Sales Tax Exemption After Pause Bloomberg Law News"
         },
         {
-          "title": "DeWine OKs major data center law. What it means for Ohioans, Big Tech - The Columbus Dispatch",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYlVhcldkVWYzNmtSZzVvRWNpZVZwMG9mTmJEYVE3N1I2YU9qbUxqR2p2Ml9xTFAtQUNCRy1ZQnAtSWpscEFDYU9CbDdKVGxwQnBDekR3cEdfbURyX3ZMMXI5SmQ3cjVNd2dkZHhEaExZYTBNQ3Q2S1d5NWtubXNXVVU1VHRwc2NWUnBhYWlNTC15dHZlQ0V3QTdjZ2xNXzQ2cHFsVEVBdzhJSTdmYS0zZXNWRi1uTXV5OERsWmFqNHRhTFdndEZ6d0FrV2J4N1VMWWNj?oc=5",
-          "description": "DeWine OKs major data center law. What it means for Ohioans, Big Tech The Columbus Dispatch",
-          "domain": "dispatch.com",
-          "publisher": "The Columbus Dispatch",
-          "published_at": "2026-12-31T20:48:00+00:00",
-          "provider": "Google News RSS",
-          "score": 7.0,
-          "tags": [],
-          "tier": "Discovery",
-          "date_display": "Dec 31, 2026",
-          "age_days": 1,
-          "summary": "DeWine OKs major data center law. What it means for Ohioans, Big Tech The Columbus Dispatch"
-        },
-        {
           "title": "Data center regulations among bills signed by outgoing Ohio Gov. DeWine - News 5 Cleveland WEWS",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRi1QeWtBOG42eHpfdzhfN0l5TEdReUNrR3F4cEtjcjkzNnV0NEg5dy1XaFRwckRZNEt5VVB4cEdKSmRRYTdXT1I0OWFEVUREUURGRnZtQzV3Z2VUVGhCMFV6Xy1VUXVlRDRaY3A5bHZ2SElVZTlLS1dGbmNsdzFtS3VBd0xDWVpWR2lFeWVLRXpZYjRSTW44bnprd3NUbDc3X3RaNy1kZThoaE41TXc?oc=5",
           "description": "Data center regulations among bills signed by outgoing Ohio Gov. DeWine News 5 Cleveland WEWS",
@@ -8393,21 +8604,6 @@
           "date_display": "Dec 31, 2026",
           "age_days": 1,
           "summary": "Data center regulations among bills signed by outgoing Ohio Gov. DeWine News 5 Cleveland WEWS"
-        },
-        {
-          "title": "Ohio Gov. DeWine signs major data center regulations - NBC4 WCMH-TV",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONzFxbTNIR3Y5VDlBRkl5cVFJUkRLY0ZVUVJ1aUZrUER5dnh1aHN1WElKaktIUlI5bDYzZS1GaHFNQi1lUjBZS19ZamNhcFBPazV0QlFsU0JrQ2dWS19NRGVCMERvZ1oxWU92anpfRmYxTWtKRFdSdGRrcmxmTThfX2pCWmZUNUtpazc4MFhuRFcwd9IBlwFBVV95cUxPc19UeGM1RXR2YndnVnJMeGFTWEN2Mms4YXpUb3BCWk44aXltUkxyZC03djdSaXlnbVdlOV9vTmJoOV8tSF8zeGhOcnM0b256NHBmX3cyZDloakV6cEJEYnJPX0VOMkZtS1cyODNvbGpONFo2elJ3WnZ4RnpkemhUSDRTMkFYNHNDQzRRc2RMNTVsekZjUlZv?oc=5",
-          "description": "Ohio Gov. DeWine signs major data center regulations NBC4 WCMH-TV",
-          "domain": "nbc4i.com",
-          "publisher": "NBC4 WCMH-TV",
-          "published_at": "2026-12-31T20:40:54+00:00",
-          "provider": "Google News RSS",
-          "score": 7.0,
-          "tags": [],
-          "tier": "Discovery",
-          "date_display": "Dec 31, 2026",
-          "age_days": 1,
-          "summary": "Ohio Gov. DeWine signs major data center regulations NBC4 WCMH-TV"
         },
         {
           "title": "Everything you need to know about the 'world’s largest' AI data center coming to Ohio - The Business Journals",
@@ -8618,40 +8814,23 @@
           "date_display": "Dec 29, 2026",
           "age_days": 3,
           "summary": "Massive Ohio data center project remains on track despite IPO pause, officials say The Columbus Dispatch"
-        },
-        {
-          "title": "Masayoshi Son’s $500 Billion Data Center Bet Tested by Unit IPO Pause - Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdU54bVloa3NGQmdHblQtTWNnS3NnMlNrbDdseXBxdHhCRkxiQkZTeWxIOXdJRXJhVU15TG1CSGd5M2dVUDJrYnZiUmo2LWlmY3BZSWZ4aUp2T2czUnFGOUs1RnpsbVk0eXdqd0xORTFhbTJFY2F2bTJDdHdNQU1hVlhsXzY4VWxsMU5BYjhHTlM5RkY5NVdyVDhrbk85Q041cEl1VHdkQmpLR29Bby1xVE5OTFQyZl9RM21Vc0Iwcl9LbFdERmQ2Mw?oc=5",
-          "description": "Masayoshi Son’s $500 Billion Data Center Bet Tested by Unit IPO Pause Bloomberg",
-          "domain": "bloomberg.com",
-          "publisher": "Bloomberg",
-          "published_at": "2026-12-25T02:03:00+00:00",
-          "provider": "Google News RSS",
-          "score": 6.5,
-          "tags": [
-            "Pause / Ban"
-          ],
-          "tier": "Discovery",
-          "date_display": "Dec 25, 2026",
-          "age_days": 7,
-          "summary": "Masayoshi Son’s $500 Billion Data Center Bet Tested by Unit IPO Pause Bloomberg"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
         "direction": "Friction rising",
         "tone": "rising",
         "confidence": "High",
-        "restrictive_points": 8.5,
+        "restrictive_points": 7.5,
         "supportive_points": 0.0,
         "dominant_themes": [
           "Power",
           "Litigation",
-          "Pause / Ban",
-          "Politics"
+          "Politics",
+          "Pause / Ban"
         ],
         "evidence": [
           {
@@ -8801,7 +8980,7 @@
           "description": "Beltline Energy files federal lawsuit following Yukon’s data center moratorium KFOR",
           "domain": "kfor.com",
           "publisher": "KFOR",
-          "published_at": "2026-12-22T23:41:12+00:00",
+          "published_at": "2026-12-22T08:00:00+00:00",
           "provider": "Google News RSS",
           "score": 10.0,
           "tags": [
@@ -8866,6 +9045,23 @@
           "summary": "Yukon halts data center permits, risking lawsuit from Beltline Energy The Oklahoman"
         },
         {
+          "title": "Oklahoma Data Center Projects Include Long-Term Tax Incentives - Hoodline",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM2d5WVBHeUFkMDQ5U0hyWFMtV0xWNFViOFFrRmY1YnRiZEFSZGdNRkNTWDlCQXpOdmUxSXZWbGRvNXp3ZkwtUGxWQ2pQSWVwdWhwbHpoM1VEVFJNTWZRc25WWjdPTUFONUY4dUlHSW1GbXJlSFRuSjlWQ3R2SFJnQzZYVFhZTHdGS2Vac1FnNkx1bHlOSXgyZlplMFRuaGM?oc=5",
+          "description": "Oklahoma Data Center Projects Include Long-Term Tax Incentives Hoodline",
+          "domain": "hoodline.com",
+          "publisher": "Hoodline",
+          "published_at": "2026-12-18T18:41:54+00:00",
+          "provider": "Google News RSS",
+          "score": 8.5,
+          "tags": [
+            "Economics"
+          ],
+          "tier": "Discovery",
+          "date_display": "Dec 18, 2026",
+          "age_days": 14,
+          "summary": "Oklahoma Data Center Projects Include Long-Term Tax Incentives Hoodline"
+        },
+        {
           "title": "Yukon officials approves moratorium on data center applications - KFOR",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYmVudjBwWjFvNFN1amRwUUdLZ2xJWTR2d0lyWmdtd2Z0d3h3NjhSNmtrQVcwc0VPMVFCTHA5NXRsdUpxRFk2MmlsVUxJal91cTJncGM0eVl0NXd1Vjg1TFVSV2J2RkpNVnRocHpPeFc1VS0xQ2prYVdhOVUxRHpWWm5SQlhHOVl1Zl8weFpuOXhDOTBQYkxN0gGcAUFVX3lxTE1mWWxBZkVGODQycXVvVVl1YklMWFBDQVllckU5RVdVV3ZYc0FTYTRsclc4WktDWTVHYVVWOUZGclhRS2dtTFhBRVJDTXE0bWd6NFBmd2dOZHRjRnpDWTZJMkU3UEEzZ3M1anhwNjQ4MzludjNESkcwdTZmVEMxYlM2N3I1Y0lPQzlyMG9tbkxJQ0loQkFfYjR6SVkwSQ?oc=5",
           "description": "Yukon officials approves moratorium on data center applications KFOR",
@@ -8883,23 +9079,6 @@
           "summary": "Yukon officials approves moratorium on data center applications KFOR"
         },
         {
-          "title": "Oklahoma Data Center Projects Include Long-Term Tax Incentives - Hoodline",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM2d5WVBHeUFkMDQ5U0hyWFMtV0xWNFViOFFrRmY1YnRiZEFSZGdNRkNTWDlCQXpOdmUxSXZWbGRvNXp3ZkwtUGxWQ2pQSWVwdWhwbHpoM1VEVFJNTWZRc25WWjdPTUFONUY4dUlHSW1GbXJlSFRuSjlWQ3R2SFJnQzZYVFhZTHdGS2Vac1FnNkx1bHlOSXgyZlplMFRuaGM?oc=5",
-          "description": "Oklahoma Data Center Projects Include Long-Term Tax Incentives Hoodline",
-          "domain": "hoodline.com",
-          "publisher": "Hoodline",
-          "published_at": "2026-12-18T08:00:00+00:00",
-          "provider": "Google News RSS",
-          "score": 8.5,
-          "tags": [
-            "Economics"
-          ],
-          "tier": "Discovery",
-          "date_display": "Dec 18, 2026",
-          "age_days": 14,
-          "summary": "Oklahoma Data Center Projects Include Long-Term Tax Incentives Hoodline"
-        },
-        {
           "title": "Beale Infrastructure tops out data center outside Tulsa, Oklahoma - Data Center Dynamics",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNempjNmRpSXU2UUJBdHFnN0xNNU5rMUlVYnI4TVN2bWYwNTZuNlpVZ3JLd2tCVnNzT3pMUTNWWl9NSjRhQ3NXLVZPeGllZ2huSWRHUU44b1JBaWVmZHI0b0JxUS1lUnFTTWhlakpWT2NYTnJRdWdZSkp0dlVvcXMxUGNTRHo4ZXZvWTBqN3JGYkNQeDBzak0tVHhmaFIzVVBqbmRIakJ1MUx4cW5Z?oc=5",
           "description": "Beale Infrastructure tops out data center outside Tulsa, Oklahoma Data Center Dynamics",
@@ -8913,25 +9092,10 @@
           "date_display": "Dec 17, 2026",
           "age_days": 15,
           "summary": "Beale Infrastructure tops out data center outside Tulsa, Oklahoma Data Center Dynamics"
-        },
-        {
-          "title": "Data Centers and Their Implications for Rural Communities - Oklahoma Farm Report",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2ZOTnRVZmNlOGd0dWI2X0VXMG5QZFRlWGJzTTUxamFWemZxVFdUZ3lCWDBfYzlFU0ptSDFETFVfNWVKRHVvVlRtcUJKdWcwMTBzd0Z2U0Exb1M5Tmpwa2ExSVF6Q0xjeXdubzhxVmstbGJ0NHJQSzJyX1pxRTgzN3NhbGhpa0pPU1JOaWZCLUJ2dE56dU5pZlNCZDVPa1MwRkd5WVJZZzh4RmQ0?oc=5",
-          "description": "Data Centers and Their Implications for Rural Communities Oklahoma Farm Report",
-          "domain": "oklahomafarmreport.com",
-          "publisher": "Oklahoma Farm Report",
-          "published_at": "2026-12-17T06:17:24+00:00",
-          "provider": "Google News RSS",
-          "score": 7.0,
-          "tags": [],
-          "tier": "Discovery",
-          "date_display": "Dec 17, 2026",
-          "age_days": 15,
-          "summary": "Data Centers and Their Implications for Rural Communities Oklahoma Farm Report"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -8979,7 +9143,7 @@
         "confidence": "Low",
         "evidence": []
       },
-      "article_count": 14,
+      "article_count": 13,
       "latest_article_date": "2026-12-30T20:25:25+00:00"
     },
     "Oregon": {
@@ -9081,14 +9245,14 @@
           "summary": "Oregon Leaders Differ on Need for Statewide Data Center Ban RTO Insider"
         },
         {
-          "title": "Gov’s data center permit pause puts Hermiston, Amazon in pinch - Hermiston Herald",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS3VIbWE2dW15NExxOVVza0xqTDFuMDBXU2hjNzk3Wnh2ZHI4bTRuVHZQME83U3czWl9fRmVPaXh1MTVUWTZOZWg5TklpUV9yazVLcFk2Q3NMYy1kM3RaanU2SFJGMmlWTnNlN1BsUHdjOTRIcVExb2dITk5UcEd5LUgwV1JOazJRQmFDZ1dXZVgwcGdrb3lkeTdiYVgyaTczU1g2VWc0NTVkUQ?oc=5",
-          "description": "Gov’s data center permit pause puts Hermiston, Amazon in pinch Hermiston Herald",
-          "domain": "hermistonherald.com",
-          "publisher": "Hermiston Herald",
+          "title": "Gov’s data center permit pause puts Hermiston, Amazon in pinch - East Oregonian",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR1QxTjAtaWZacWRaZjVkRlZPcVkxUFpMZjNGMVRHYlphNzNmQUgxeU5uZGk3cHl0RzF1U1hLSUt5cFJDUjd2eEpzLWFJVFJLQWdLci1CTWk1czE4bmphTlVRN1l4TFVtaFFBbnBWWEJ4c1ZTNHlRYjlzUEJ3XzZaYnVRSlpnZVRfZ29NZm1XVGpkaFhzZi1YRXhCem1GUWNOVThSY3YxWQ?oc=5",
+          "description": "Gov’s data center permit pause puts Hermiston, Amazon in pinch East Oregonian",
+          "domain": "eastoregonian.com",
+          "publisher": "East Oregonian",
           "published_at": "2026-12-18T08:00:00+00:00",
           "provider": "Google News RSS",
-          "score": 10.0,
+          "score": 12.0,
           "tags": [
             "Pause / Ban",
             "Permitting"
@@ -9096,7 +9260,7 @@
           "tier": "Discovery",
           "date_display": "Dec 18, 2026",
           "age_days": 14,
-          "summary": "Gov’s data center permit pause puts Hermiston, Amazon in pinch Hermiston Herald"
+          "summary": "Gov’s data center permit pause puts Hermiston, Amazon in pinch East Oregonian"
         },
         {
           "title": "Incoming Oregon lawmakers propose 3-year pause on data centers - KPTV",
@@ -9121,7 +9285,7 @@
           "description": "Oregon lawmakers advance bill for three-year data center moratorium KTVZ",
           "domain": "ktvz.com",
           "publisher": "KTVZ",
-          "published_at": "2026-12-17T20:06:07+00:00",
+          "published_at": "2026-12-17T08:00:00+00:00",
           "provider": "Google News RSS",
           "score": 10.5,
           "tags": [
@@ -9133,8 +9297,8 @@
           "summary": "Oregon lawmakers advance bill for three-year data center moratorium KTVZ"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -9162,8 +9326,8 @@
             "tier": "Discovery"
           },
           {
-            "title": "Gov’s data center permit pause puts Hermiston, Amazon in pinch - Hermiston Herald",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS3VIbWE2dW15NExxOVVza0xqTDFuMDBXU2hjNzk3Wnh2ZHI4bTRuVHZQME83U3czWl9fRmVPaXh1MTVUWTZOZWg5TklpUV9yazVLcFk2Q3NMYy1kM3RaanU2SFJGMmlWTnNlN1BsUHdjOTRIcVExb2dITk5UcEd5LUgwV1JOazJRQmFDZ1dXZVgwcGdrb3lkeTdiYVgyaTczU1g2VWc0NTVkUQ?oc=5",
+            "title": "Gov’s data center permit pause puts Hermiston, Amazon in pinch - East Oregonian",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR1QxTjAtaWZacWRaZjVkRlZPcVkxUFpMZjNGMVRHYlphNzNmQUgxeU5uZGk3cHl0RzF1U1hLSUt5cFJDUjd2eEpzLWFJVFJLQWdLci1CTWk1czE4bmphTlVRN1l4TFVtaFFBbnBWWEJ4c1ZTNHlRYjlzUEJ3XzZaYnVRSlpnZVRfZ29NZm1XVGpkaFhzZi1YRXhCem1GUWNOVThSY3YxWQ?oc=5",
             "date": "2026-12-18T08:00:00+00:00",
             "tier": "Discovery"
           },
@@ -9284,8 +9448,8 @@
           "summary": "Amazon partners with Vistra and X-energy on 960MW SMR project at Beaver Valley nuclear plant in Pennsylvania Data Center Dynamics"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -9344,8 +9508,8 @@
           "summary": "Data Center Electricity Tax Could Raise $13.6 Billion Nationwide Uprise RI"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -9475,21 +9639,6 @@
           "summary": "Spartanburg County Council passes 7th data center in weeks during public hearing FOX Carolina News"
         },
         {
-          "title": "Spartanburg County approves three data centers sized under 65 MW cap - MLQ.ai",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbVNBcGotaHJUZm5NNW94UEN0cTlSU0JBcWd2dGI1WEMtX2ptWHo0WHlVRG1vSG4xWHNLcldscGdlM0N6WURkVnczdXdubld2UFpZS1FBbndGbE9mTWtsTEt1YjJRekliQ2dfQ0F4SnlBVWpkY3F3MkY0TnF2UFBVU09YeGphMDdrWllMYXZicHp5b1hqSVBKVFBKbXlpWi1aSFE?oc=5",
-          "description": "Spartanburg County approves three data centers sized under 65 MW cap MLQ.ai",
-          "domain": "mlq.ai",
-          "publisher": "MLQ.ai",
-          "published_at": "2026-12-21T08:00:00+00:00",
-          "provider": "Google News RSS",
-          "score": 7.0,
-          "tags": [],
-          "tier": "Discovery",
-          "date_display": "Dec 21, 2026",
-          "age_days": 11,
-          "summary": "Spartanburg County approves three data centers sized under 65 MW cap MLQ.ai"
-        },
-        {
           "title": "Data centers are booming in Brazil. A climate fight is brewing - South Carolina Public Radio",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUEd2MHhFdUtYRmpiY3pCR2V4bmhscjlNQXlmbHRIbDRDQnZTXzNib2ljcl92aUstOS1lMjJheVE4Rm5KNEEzTlQtZTJmZnlGMjVyV2JmVmxEZGw3UlVtTUJXOXRWa1BmaHZNRWhoYlhZQUVpd2EzR3dCTWlVLXR6c1RfdGFqSkwtUVd0cE4wLUhXTVRIa190UUtCdXFRNFB2cFBud0Q1S08xdmVYRGNpUVl0dzg3WGRGQlE?oc=5",
           "description": "Data centers are booming in Brazil. A climate fight is brewing South Carolina Public Radio",
@@ -9522,16 +9671,16 @@
           "summary": "Beaufort Co. is one step away from a data center pause. Here’s what that means Hilton Head Island Packet"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
         "direction": "Friction rising",
         "tone": "rising",
-        "confidence": "High",
+        "confidence": "Medium",
         "restrictive_points": 4.0,
-        "supportive_points": 3.0,
+        "supportive_points": 2.0,
         "dominant_themes": [
           "Pause / Ban",
           "Politics",
@@ -9558,9 +9707,9 @@
             "tier": "Discovery"
           },
           {
-            "title": "Spartanburg County approves three data centers sized under 65 MW cap - MLQ.ai",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbVNBcGotaHJUZm5NNW94UEN0cTlSU0JBcWd2dGI1WEMtX2ptWHo0WHlVRG1vSG4xWHNLcldscGdlM0N6WURkVnczdXdubld2UFpZS1FBbndGbE9mTWtsTEt1YjJRekliQ2dfQ0F4SnlBVWpkY3F3MkY0TnF2UFBVU09YeGphMDdrWllMYXZicHp5b1hqSVBKVFBKbXlpWi1aSFE?oc=5",
-            "date": "2026-12-21T08:00:00+00:00",
+            "title": "Beaufort Co. is one step away from a data center pause. Here’s what that means - Hilton Head Island Packet",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CWEJrMmc0dC1UX0hBMW5RcnhqczRCWjZXWEpubnpNVURpSlhYOHd2X2d5ZnlTZE1oVTdvbTdoSEx3RTRPWVBIMjk0M2ZCQi1helVzR01pNWNDY0x1LUZOSGE4ZFVnSmZQN0pjSEZn0gFuQVVfeXFMTzNWMVdZQzRmTXJ0RGhxLXpwM2pyOUhIamlNdFJaS2VZNlVieGdEV1FRY0M1QnlNQnRjU3RMSTVJbXh3NWE3ZUhweXBlUm5uUnRONzhxN1JBZXNsZ3hTR2V1SHJGNk9ERXplMTlIeVE?oc=5",
+            "date": "2026-12-17T08:00:00+00:00",
             "tier": "Discovery"
           }
         ]
@@ -9571,7 +9720,7 @@
         "confidence": "Low",
         "evidence": []
       },
-      "article_count": 9,
+      "article_count": 8,
       "latest_article_date": "2026-12-28T14:50:00+00:00"
     },
     "South Dakota": {
@@ -9624,8 +9773,8 @@
           "summary": "Before Granting Permits to Data Centers – Community Leaders & Citizens Need to Know What They Want American Ag Network"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -9792,8 +9941,8 @@
           "summary": "Williamson County takes steps to tackle data center zoning regulations News Channel 5 Nashville"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -9862,6 +10011,23 @@
           "summary": "Xcel Energy signs 20-year power deal to support US hyperscale data center with $8 billion investment Construction Review"
         },
         {
+          "title": "Fermi Extends Key Deadline for Texas Data Center Project - Energy Intelligence",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzdzBnLU9kMnlnRlZIQ0ZkZ2JYR2xPdERRRmozZkxzZmpPYkZxeWczbm5qWVRqclhISkxxSl82dVNMbVF0UG9HVFdYOUozY3BoSHN1bXNCeXhfeVhRN0wyYnNBVzB3WUpmNE5fd0FrZnV0UQ?oc=5",
+          "description": "Fermi Extends Key Deadline for Texas Data Center Project Energy Intelligence",
+          "domain": "energyintel.com",
+          "publisher": "Energy Intelligence",
+          "published_at": "2026-12-31T20:08:03+00:00",
+          "provider": "Google News RSS",
+          "score": 8.5,
+          "tags": [
+            "Project"
+          ],
+          "tier": "Discovery",
+          "date_display": "Dec 31, 2026",
+          "age_days": 1,
+          "summary": "Fermi Extends Key Deadline for Texas Data Center Project Energy Intelligence"
+        },
+        {
           "title": "Texas’s Governor-Elect Vows to Block Data Center Permits. That’s a Risk for SpaceX’s $24 Billion Starbase Campus - TIKR.com",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUFRqLWQtbU9IVV9ycmtydU8tZ09iaHAwRWtJVmdhazB4dWZPdzlaNzJOTnU4Mlp3UEMtbjRQZC1XSGdpX19qMVdlaVZ3aFFwbTJNTUNNN28tYkFoVVNCYTM1anNsZGN1dUx0bGdIcHBfd0dTNF92b2plV1BuV3diYjd6SHRxUGtGLW9OUERqVmRvRDdEX3JRbWU3NlpWZWtfVkxlY0hfcTkxVHFIeDlVemh1Wi1qbDdPMDN0NElMTXpnOVBwR2VINXZHSUZfTjQ?oc=5",
           "description": "Texas’s Governor-Elect Vows to Block Data Center Permits. That’s a Risk for SpaceX’s $24 Billion Starbase Campus TIKR.com",
@@ -9877,23 +10043,6 @@
           "date_display": "Dec 31, 2026",
           "age_days": 1,
           "summary": "Texas’s Governor-Elect Vows to Block Data Center Permits. That’s a Risk for SpaceX’s $24 Billion Starbase Campus TIKR.com"
-        },
-        {
-          "title": "Fermi Extends Key Deadline for Texas Data Center Project - Energy Intelligence",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzdzBnLU9kMnlnRlZIQ0ZkZ2JYR2xPdERRRmozZkxzZmpPYkZxeWczbm5qWVRqclhISkxxSl82dVNMbVF0UG9HVFdYOUozY3BoSHN1bXNCeXhfeVhRN0wyYnNBVzB3WUpmNE5fd0FrZnV0UQ?oc=5",
-          "description": "Fermi Extends Key Deadline for Texas Data Center Project Energy Intelligence",
-          "domain": "energyintel.com",
-          "publisher": "Energy Intelligence",
-          "published_at": "2026-12-31T17:02:24+00:00",
-          "provider": "Google News RSS",
-          "score": 8.5,
-          "tags": [
-            "Project"
-          ],
-          "tier": "Discovery",
-          "date_display": "Dec 31, 2026",
-          "age_days": 1,
-          "summary": "Fermi Extends Key Deadline for Texas Data Center Project Energy Intelligence"
         },
         {
           "title": "2026 Review: The Texas Data Center Debate - The Texan",
@@ -9958,21 +10107,6 @@
           "date_display": "Dec 31, 2026",
           "age_days": 1,
           "summary": "Texas-Size: PA, OH, WV & VA Match Texas in Data Center Power Marcellus Drilling News"
-        },
-        {
-          "title": "Democrats' promises to get tough on data centers face a big test in booming Texas - huntingdondailynews.com",
-          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQSFlsYjVwQmJKajRGTmFWQjBQYmJjeHpQRm15bVZNa3pEZjlBMjMxWkctTjdTdlhIQnRqNHZQVEJOMXM2MHA0MnR1N1pZTDN4SGZadWNXX0lFclhGQktXSjlodXFvcVpWelpNS2dXWVBweTh1eURWODhiSnBFNWdINVBsZUpmUXVMMHRzVmlBOUl5SEtlRWtxQWhwbUxIQ0hpQWF5QnJLcjh5Tl9DRFliZmZGY1RCeS1uM3VZWnoySlZ4cFNPR1Z4NGtiVFZmam9FNVZ6Vlp1b01OMXplUEJqODN2Vml1b2pkTWo4dF91OFRhb0RqMERFak1RMEhVS1R4aWdqQXE4RTNHUQ?oc=5",
-          "description": "Democrats' promises to get tough on data centers face a big test in booming Texas huntingdondailynews.com",
-          "domain": "huntingdondailynews.com",
-          "publisher": "huntingdondailynews.com",
-          "published_at": "2026-12-31T13:00:00+00:00",
-          "provider": "Google News RSS",
-          "score": 7.0,
-          "tags": [],
-          "tier": "Discovery",
-          "date_display": "Dec 31, 2026",
-          "age_days": 1,
-          "summary": "Democrats' promises to get tough on data centers face a big test in booming Texas huntingdondailynews.com"
         },
         {
           "title": "NRG Plans $3.2 Billion Texas Gas Plant to Power AI Data Center - Yahoo Finance",
@@ -10186,6 +10320,21 @@
           "summary": "More details revealed on NRG Energy's $3.2 billion power plant, its first for data centers The Business Journals"
         },
         {
+          "title": "Texas just got flooded with $8.17B in data center filings in one month - Chron",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNek9qUUpXdF9BbzZTYkM1RnRVMjNWcnctY2lMNTZnRVY3dDNpcllINTZoOVNSZDBtMjJydGRZUXllTERRV3dzUDdnT2k1NzJPa0hCZ2xRYUNWRWlCRjNUcVdpSXBXYlRlVWxQQ1RENlNCU2FHd19YdkVDcmRJcEJFYVpQOGNhSnc?oc=5",
+          "description": "Texas just got flooded with $8.17B in data center filings in one month Chron",
+          "domain": "chron.com",
+          "publisher": "Chron",
+          "published_at": "2026-12-30T18:45:06+00:00",
+          "provider": "Google News RSS",
+          "score": 7.0,
+          "tags": [],
+          "tier": "Discovery",
+          "date_display": "Dec 30, 2026",
+          "age_days": 2,
+          "summary": "Texas just got flooded with $8.17B in data center filings in one month Chron"
+        },
+        {
           "title": "Texas Lawmakers Push to Repeal Data Center Tax Breaks After Estimate Doubles to $6.6 Billion - Latin Times",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PMWFEMElEbGJIZGZLUVVZOHR1SVFvX3NWSmUwN1VxaVpWbVZfWnhyNXRucDNJZzRWTnNJeW83aEY3T2VyM3VxdDU4cjd2ZEt3YmZSSTFBWjhodmZSeWhWSkluRkptSlVVX3NwWFFMaGZtN2FTOFhwTjc4YUNJdnc?oc=5",
           "description": "Texas Lawmakers Push to Repeal Data Center Tax Breaks After Estimate Doubles to $6.6 Billion Latin Times",
@@ -10220,8 +10369,8 @@
           "summary": "NRG Energy Backs $3.2 Billion Texas Gas Plant With 15-Year AI Data Center Power Deal BigGo Finance"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -10651,8 +10800,8 @@
           "summary": "Here’s how a Utah couple are fighting back against a new data center planned next door — on LDS Church-owned land The Salt Lake Tribune"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -10753,8 +10902,8 @@
           "summary": "Pownal petition seeks town vote on a data center moratorium VTDigger"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -10786,6 +10935,40 @@
     },
     "Virginia": {
       "articles": [
+        {
+          "title": "Neighbors file class action lawsuit against Virginia data center - NBC4 Washington",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSl95ZXBQUC1uVWxueEM0b0RyeG1ldTVidzJ3enowcEllWE5lUFN6RmVVN2dDZW5qVmdoaHdJbUlnbzhIY25JOVBkY1lyOHFrWWt0cjd6dFZXYlVDM0V0UGo3WDRjdzQ0c3htU2NsNFZHSEgwM1lSZC0wNFF0RTdockNuU1UxUmx5c004dzdRUzJfaFZOMnlCUThTTHpEdS1nLW5velFSSmZ1djEyUlNRYnk3UjM1ekMtYUw1LVRHY1J2RU5SdmU3bkp4cG4yTHY2MHBRTDYyaGNYUERweTlCa2pfZ9IB6wFBVV95cUxPbHhjaHlkdEJMRFVOa3lxT09rQnBTbVVMSVhUSDZxeGZiRnBxdEh1REg3d3dRZ2ljY21Tbm1naEJia2JNZ2Zya0xodzFfMEI3TURMaFYxemxPamJhNzhLeW5YWi1BeW9FNEpSSTR4X3NjaXBtSHQxT2JON0M3YWRXYkdWSGczTFUtQy1aakFVZC1mbWE4ZFh5S0R0SGJ4NjVJUG5WZmtKWlMzUkdkVnVTTHQxdFpLOHY0SDlRaXdkYjRDdjIyczVZbzNYUVcwVjFPM01OLU4xM1Q5d3ozanAtLTNLLUF5MzVWc1Qw?oc=5",
+          "description": "Neighbors file class action lawsuit against Virginia data center NBC4 Washington",
+          "domain": "nbcwashington.com",
+          "publisher": "NBC4 Washington",
+          "published_at": "2027-01-01T04:02:16+00:00",
+          "provider": "Google News RSS",
+          "score": 8.5,
+          "tags": [
+            "Litigation"
+          ],
+          "tier": "Discovery",
+          "date_display": "Jan 01, 2027",
+          "age_days": 0,
+          "summary": "Neighbors file class action lawsuit against Virginia data center NBC4 Washington"
+        },
+        {
+          "title": "One Virginia county accounts for a third of US data center permits as board pauses new project votes - The Cool Down",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZlpjQnUyTV9nRGlIZ2dZNXlULUhoUG5PUmJlQnA0TV9FQ19ZdTdSS2tlSkU4TFRDX25zQVRFVXptckd3aHdxaHEzeElGQUVpczdOQTBQeWM5M1BfMTRwZEtEc3ptLVFUSGVyVUIzX3RJVkd5ZXo5TDdlVjlybDBSemlUUV82UQ?oc=5",
+          "description": "One Virginia county accounts for a third of US data center permits as board pauses new project votes The Cool Down",
+          "domain": "thecooldown.com",
+          "publisher": "The Cool Down",
+          "published_at": "2027-01-01T03:48:00+00:00",
+          "provider": "Google News RSS",
+          "score": 10.5,
+          "tags": [
+            "Project"
+          ],
+          "tier": "Discovery",
+          "date_display": "Jan 01, 2027",
+          "age_days": 0,
+          "summary": "One Virginia county accounts for a third of US data center permits as board pauses new project votes The Cool Down"
+        },
         {
           "title": "Google’s Botetourt County data center: A 2026 recap of the project and debate - WSLS",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE96VFA3UjJtUWhOdUp1RG5kRHNnMkV6VEF2UlQwcUg5ZmJrV3pCc2x2SUcxT2ctWmdMWFNyU3JCS3F6bEY2RFd0V25vaGYwWFJwNl9saElfX1RVVlZITWhhUHQwOXBRZUVBQ1I3U2F5clJOTno2M0ttWQ?oc=5",
@@ -10935,6 +11118,23 @@
           "summary": "Why America’s Data Centers Should Have Their Own Power Plants The National Interest"
         },
         {
+          "title": "Virginia Data Centers: 558 Facilities Across 43 Counties - Electric Choice",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBNDNMc01DVFRnNnh4R2ZYZ2I0LTliV25hQzA3bWZTLXF4V0d0amxDeGY4WjFJS05tQmpfSHBac3l6clpWRFJtdzhMaUNXcFdDUV9tVEhJN1hrbUVlZUNzSEtn?oc=5",
+          "description": "Virginia Data Centers: 558 Facilities Across 43 Counties Electric Choice",
+          "domain": "electricchoice.com",
+          "publisher": "Electric Choice",
+          "published_at": "2026-12-29T22:31:33+00:00",
+          "provider": "Google News RSS",
+          "score": 8.5,
+          "tags": [
+            "Power"
+          ],
+          "tier": "Discovery",
+          "date_display": "Dec 29, 2026",
+          "age_days": 3,
+          "summary": "Virginia Data Centers: 558 Facilities Across 43 Counties Electric Choice"
+        },
+        {
           "title": "U.S. Data Center Tracker: Power, Facilities & Growth (2026) - Electric Choice",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9acDEzM3A0SWNlUWl6NjN3UXUyZkxpRE9hZ3BtNVJkMUZ2M2dyVWkyQ0RESC1OLWZHY2oxYzlXMW1vSHdXUjNHWjZIMmNLRjhtU2d4dk53?oc=5",
           "description": "U.S. Data Center Tracker: Power, Facilities & Growth (2026) Electric Choice",
@@ -11017,21 +11217,6 @@
           "summary": "US data center permits jumped 83% to 2,080 in 2026, tracker says — nearly half were in Virginia, where the busiest county has paused votes on new projects Tom's Hardware"
         },
         {
-          "title": "Virginia weighing new rules for data center generators - WVTF",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR2JtbTdCOVlpOVVEdlU3VW9yX1NHcHVoWlRUOHBFRTRjNUFuSlRlYm14ODVkemR5UUtGbU1CYXZTNml5alI0RmYwckdwRjVWX1ZBeFJsZ25TR2pSaUp4ci1aV3hlbVQyRERBc2JNZGRTQUhaa0QxY1VsQmZMR0IzUmZ1aEk3ZmVITFJLWEYtZ3BsUE1kTHc?oc=5",
-          "description": "Virginia weighing new rules for data center generators WVTF",
-          "domain": "wvtf.org",
-          "publisher": "WVTF",
-          "published_at": "2026-12-28T10:49:00+00:00",
-          "provider": "Google News RSS",
-          "score": 7.0,
-          "tags": [],
-          "tier": "Discovery",
-          "date_display": "Dec 28, 2026",
-          "age_days": 4,
-          "summary": "Virginia weighing new rules for data center generators WVTF"
-        },
-        {
           "title": "Public Hearing Scheduled For Mason County Data Center Water Permit - West Virginia Public Broadcasting",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM0lybVV3X2xCRTNsLW9Xc1NTRkJ2LWZiZXlkcm9oaFlUQVpRT0QwakhJQ2NhT0EzcFFmOXNNaFl5VmlSWlZTMTY2Y0JyVDRnLTZVc05ZVXlqdDN5cU83NERCVGdUT253bVl1Q0piNUJ6RV9KTmdqLU1qLUhDNExBTGVQOHlxb2MxSGg2ZUxxeDFUQVNpYkVJQzBuV01UbEx4RTNTM0paUk1fYm1LMXJsWFBXMA?oc=5",
           "description": "Public Hearing Scheduled For Mason County Data Center Water Permit West Virginia Public Broadcasting",
@@ -11080,42 +11265,31 @@
           "date_display": "Dec 18, 2026",
           "age_days": 14,
           "summary": "Hearings scheduled for Mason County data centers West Virginia Watch"
-        },
-        {
-          "title": "Virginia Data Centers: 558 Facilities Across 43 Counties - Electric Choice",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBNDNMc01DVFRnNnh4R2ZYZ2I0LTliV25hQzA3bWZTLXF4V0d0amxDeGY4WjFJS05tQmpfSHBac3l6clpWRFJtdzhMaUNXcFdDUV9tVEhJN1hrbUVlZUNzSEtn?oc=5",
-          "description": "Virginia Data Centers: 558 Facilities Across 43 Counties Electric Choice",
-          "domain": "electricchoice.com",
-          "publisher": "Electric Choice",
-          "published_at": "2026-12-18T08:00:00+00:00",
-          "provider": "Google News RSS",
-          "score": 8.5,
-          "tags": [
-            "Power"
-          ],
-          "tier": "Discovery",
-          "date_display": "Dec 18, 2026",
-          "age_days": 14,
-          "summary": "Virginia Data Centers: 558 Facilities Across 43 Counties Electric Choice"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
         "direction": "Friction rising",
         "tone": "rising",
         "confidence": "Medium",
-        "restrictive_points": 5.0,
+        "restrictive_points": 6.0,
         "supportive_points": 0.0,
         "dominant_themes": [
           "Power",
+          "Litigation",
           "Pause / Ban",
-          "Politics",
-          "Litigation"
+          "Project"
         ],
         "evidence": [
+          {
+            "title": "Neighbors file class action lawsuit against Virginia data center - NBC4 Washington",
+            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSl95ZXBQUC1uVWxueEM0b0RyeG1ldTVidzJ3enowcEllWE5lUFN6RmVVN2dDZW5qVmdoaHdJbUlnbzhIY25JOVBkY1lyOHFrWWt0cjd6dFZXYlVDM0V0UGo3WDRjdzQ0c3htU2NsNFZHSEgwM1lSZC0wNFF0RTdockNuU1UxUmx5c004dzdRUzJfaFZOMnlCUThTTHpEdS1nLW5velFSSmZ1djEyUlNRYnk3UjM1ekMtYUw1LVRHY1J2RU5SdmU3bkp4cG4yTHY2MHBRTDYyaGNYUERweTlCa2pfZ9IB6wFBVV95cUxPbHhjaHlkdEJMRFVOa3lxT09rQnBTbVVMSVhUSDZxeGZiRnBxdEh1REg3d3dRZ2ljY21Tbm1naEJia2JNZ2Zya0xodzFfMEI3TURMaFYxemxPamJhNzhLeW5YWi1BeW9FNEpSSTR4X3NjaXBtSHQxT2JON0M3YWRXYkdWSGczTFUtQy1aakFVZC1mbWE4ZFh5S0R0SGJ4NjVJUG5WZmtKWlMzUkdkVnVTTHQxdFpLOHY0SDlRaXdkYjRDdjIyczVZbzNYUVcwVjFPM01OLU4xM1Q5d3ozanAtLTNLLUF5MzVWc1Qw?oc=5",
+            "date": "2027-01-01T04:02:16+00:00",
+            "tier": "Discovery"
+          },
           {
             "title": "Loudoun County faces lawsuit looking to overturn data center pause - WJLA",
             "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObFpfTlp3VFdMMC1PNWx5R3RPR3laVElkeVFBYUFwTXJEak5SRzcwRVh6Z2JJaGtyMnJaT2EyWXBwbTRnWkx5QThGS082V2JuLWhRQTBVaGk4dFcwSVFCbFpabWlWNENycWdsSmVsZVBVMHJWdmw3bWVZekNRWXhTRXhxazZvWENaclgxcGRLdlE2Y2RPNWRJMENB?oc=5",
@@ -11142,11 +11316,28 @@
         "confidence": "Low",
         "evidence": []
       },
-      "article_count": 19,
-      "latest_article_date": "2027-01-01T00:10:08+00:00"
+      "article_count": 20,
+      "latest_article_date": "2027-01-01T04:02:16+00:00"
     },
     "Washington": {
       "articles": [
+        {
+          "title": "Neighbors file class action lawsuit against Virginia data center - NBC4 Washington",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSl95ZXBQUC1uVWxueEM0b0RyeG1ldTVidzJ3enowcEllWE5lUFN6RmVVN2dDZW5qVmdoaHdJbUlnbzhIY25JOVBkY1lyOHFrWWt0cjd6dFZXYlVDM0V0UGo3WDRjdzQ0c3htU2NsNFZHSEgwM1lSZC0wNFF0RTdockNuU1UxUmx5c004dzdRUzJfaFZOMnlCUThTTHpEdS1nLW5velFSSmZ1djEyUlNRYnk3UjM1ekMtYUw1LVRHY1J2RU5SdmU3bkp4cG4yTHY2MHBRTDYyaGNYUERweTlCa2pfZ9IB6wFBVV95cUxPbHhjaHlkdEJMRFVOa3lxT09rQnBTbVVMSVhUSDZxeGZiRnBxdEh1REg3d3dRZ2ljY21Tbm1naEJia2JNZ2Zya0xodzFfMEI3TURMaFYxemxPamJhNzhLeW5YWi1BeW9FNEpSSTR4X3NjaXBtSHQxT2JON0M3YWRXYkdWSGczTFUtQy1aakFVZC1mbWE4ZFh5S0R0SGJ4NjVJUG5WZmtKWlMzUkdkVnVTTHQxdFpLOHY0SDlRaXdkYjRDdjIyczVZbzNYUVcwVjFPM01OLU4xM1Q5d3ozanAtLTNLLUF5MzVWc1Qw?oc=5",
+          "description": "Neighbors file class action lawsuit against Virginia data center NBC4 Washington",
+          "domain": "nbcwashington.com",
+          "publisher": "NBC4 Washington",
+          "published_at": "2027-01-01T04:02:16+00:00",
+          "provider": "Google News RSS",
+          "score": 8.5,
+          "tags": [
+            "Litigation"
+          ],
+          "tier": "Discovery",
+          "date_display": "Jan 01, 2027",
+          "age_days": 0,
+          "summary": "Neighbors file class action lawsuit against Virginia data center NBC4 Washington"
+        },
         {
           "title": "Washington issues new policy guidance for data centers and other large energy users - Dailyfly News",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb2N3U0xBTVN2SXN6eGdVckZpaEh4cDNHZjMwdnNuMkM1T1Z3UG9PY1RuLUVXTDlKZllPdXVkRVc3enJIWHpaSzdWUno1VVRObEQ3TzVwR3Y2endMV0Z0SU5KQXhVa05oM0JZd0hLbWdDNWVkTlpqT1NuSlFDOTdNLUNkWGhYZXFJdldIOU5ua2N6SlFwU3k4MklEUi11QWZDbzRFUWV2Nk5XUndTTzhfeWQwMGNGckVuWU9aZw?oc=5",
@@ -11244,6 +11435,23 @@
           "date_display": "Dec 30, 2026",
           "age_days": 2,
           "summary": "Data Center Developers Are Recalibrating for 2027’s New Political Reality NOTUS"
+        },
+        {
+          "title": "Data Center Moratoriums (2026) — Which States Are Restricting Data Centers? - Electric Choice",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50QXY4N21nUVZ3TEZKY0tSNVhvOGpGNkpyelNfNnl1S0pFNEVkNTVxTlpJMzZNYUp6REwzalNmOFo1RzQ5THVVRVJ4dDBaSVU3Znd2ejhsd2lnOGQwVWF0UlVmaXExdw?oc=5",
+          "description": "Data Center Moratoriums (2026) — Which States Are Restricting Data Centers? Electric Choice",
+          "domain": "electricchoice.com",
+          "publisher": "Electric Choice",
+          "published_at": "2026-12-29T22:31:33+00:00",
+          "provider": "Google News RSS",
+          "score": 8.5,
+          "tags": [
+            "Power"
+          ],
+          "tier": "Discovery",
+          "date_display": "Dec 29, 2026",
+          "age_days": 3,
+          "summary": "Data Center Moratoriums (2026) — Which States Are Restricting Data Centers? Electric Choice"
         },
         {
           "title": "2026 IN REVIEW: Data center dialogue dominates west Washington County meetings - Your Oregon News",
@@ -11363,23 +11571,29 @@
           "summary": "Washington County Commission hears concern from Waterford resident on road use agreement for data center project News and Sentinel"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
         "direction": "Friction rising",
         "tone": "rising",
         "confidence": "High",
-        "restrictive_points": 6.0,
+        "restrictive_points": 7.0,
         "supportive_points": 2.0,
         "dominant_themes": [
           "Litigation",
           "Pause / Ban",
           "Politics",
-          "Economics"
+          "Power"
         ],
         "evidence": [
+          {
+            "title": "Neighbors file class action lawsuit against Virginia data center - NBC4 Washington",
+            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSl95ZXBQUC1uVWxueEM0b0RyeG1ldTVidzJ3enowcEllWE5lUFN6RmVVN2dDZW5qVmdoaHdJbUlnbzhIY25JOVBkY1lyOHFrWWt0cjd6dFZXYlVDM0V0UGo3WDRjdzQ0c3htU2NsNFZHSEgwM1lSZC0wNFF0RTdockNuU1UxUmx5c004dzdRUzJfaFZOMnlCUThTTHpEdS1nLW5velFSSmZ1djEyUlNRYnk3UjM1ekMtYUw1LVRHY1J2RU5SdmU3bkp4cG4yTHY2MHBRTDYyaGNYUERweTlCa2pfZ9IB6wFBVV95cUxPbHhjaHlkdEJMRFVOa3lxT09rQnBTbVVMSVhUSDZxeGZiRnBxdEh1REg3d3dRZ2ljY21Tbm1naEJia2JNZ2Zya0xodzFfMEI3TURMaFYxemxPamJhNzhLeW5YWi1BeW9FNEpSSTR4X3NjaXBtSHQxT2JON0M3YWRXYkdWSGczTFUtQy1aakFVZC1mbWE4ZFh5S0R0SGJ4NjVJUG5WZmtKWlMzUkdkVnVTTHQxdFpLOHY0SDlRaXdkYjRDdjIyczVZbzNYUVcwVjFPM01OLU4xM1Q5d3ozanAtLTNLLUF5MzVWc1Qw?oc=5",
+            "date": "2027-01-01T04:02:16+00:00",
+            "tier": "Discovery"
+          },
           {
             "title": "Wisconsin Data Center Lawsuit Challenges Secret NDAs - Hoodline",
             "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcExMR3RwWU5EUWRhQThfSE9LZkxnRDg0eW82NFZhS3lZVm5JdE0xQlVucll1NENqbnluZUZrY2d3QXo0eFRNMWJjT2ZTYlQ5eE05a0FvSDNxRDdoYXA4eXpiVDFTNTJ0aUNid0F5LXB5T3NXYng0TF80RHRYQ2dKWUQ1Z2N2VVBfYkZET3Y4blZ0TXFmOS1pUDJKRnJ1c2NBSVktZFhseG05RXpXcl9R?oc=5",
@@ -11397,12 +11611,6 @@
             "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWndadEZZQkdpQ1d2aVJYMm5BMllLXzd2TVFHOHdTeUM3VWFxSk9NUVg5S1pPLVZWWWhsTVhQaEdPdWVTb2kzWm1scVB4MWJrM1BNLV80NmJ5ZG94S2hDWGlMekJlamxfZXBCOG9XaXhRdnR5UDJiUE04QUtxNk5rQ05RbVppS3RHUnVuZXdXdVFCcTIwX2FER2xhNTNqSFFBeUxGcEdYQQ?oc=5",
             "date": "2026-12-30T20:26:23+00:00",
             "tier": "Discovery"
-          },
-          {
-            "title": "Group pushes for statewide data center moratorium at Washington's capitol - AppleValleyNewsNow.com",
-            "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMTJfa1lSSC1kR2NuQktEOG13SDdvdjFhMk9aeDZFRmo0VjJGalk4OTI1Y2JFQ01OZVNjeFpmRzR5bjAwc2RTUXdqZGpOTXhsU1VjdW1KcXE2MmotUjE4ZElXTEw4MWpIcjB2RVNZUTdDTWI5SUd4VS05eEp6SExTSGtOb0U1c2QzYk9ZTHAtRExLNXBPMjVoOHFIMU1mSXNHTkdlb1NRd0xMMFZuVXFYTUJDdTFlMTU4YlR1UXZWQWpXWUViTUdfMk8xVjlwaGF1aTk4cF84c0hCczFYY0tnZ0FuRHZMU3lEbzJtWTk2Yk9TaFJt?oc=5",
-            "date": "2026-12-21T22:08:38+00:00",
-            "tier": "Discovery"
           }
         ]
       },
@@ -11412,8 +11620,8 @@
         "confidence": "Low",
         "evidence": []
       },
-      "article_count": 13,
-      "latest_article_date": "2026-12-31T20:43:30+00:00"
+      "article_count": 15,
+      "latest_article_date": "2027-01-01T04:02:16+00:00"
     },
     "West Virginia": {
       "articles": [
@@ -11612,8 +11820,8 @@
           "summary": "WSAZ Investigates | Gov. Morrisey addresses Nscale data center pause WSAZ"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -11955,8 +12163,8 @@
           "summary": "Wisconsin Rapids sued over data center permit denials wjfw.com"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -12014,7 +12222,7 @@
           "description": "Gordon Announces Recommendations for Advancing Data Centers in Wyoming Sheridan Media",
           "domain": "sheridanmedia.com",
           "publisher": "Sheridan Media",
-          "published_at": "2026-12-31T21:44:03+00:00",
+          "published_at": "2026-12-31T22:16:38+00:00",
           "provider": "Google News RSS",
           "score": 7.0,
           "tags": [],
@@ -12165,8 +12373,8 @@
           "summary": "Casper residents slam data center zoning request ahead of vote WyomingNews.com"
         }
       ],
-      "refreshed_at": "2027-01-01T02:33:57.555904+00:00",
-      "refreshed_at_display": "Jan 01, 2027 02:33 UTC",
+      "refreshed_at": "2027-01-01T06:47:05.518827+00:00",
+      "refreshed_at_display": "Jan 01, 2027 06:47 UTC",
       "provider": "Google News RSS",
       "stale": false,
       "signal": {
@@ -12207,7 +12415,7 @@
         "evidence": []
       },
       "article_count": 10,
-      "latest_article_date": "2026-12-31T21:44:03+00:00"
+      "latest_article_date": "2026-12-31T22:16:38+00:00"
     }
   }
 }
